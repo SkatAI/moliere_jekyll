@@ -103,7 +103,7 @@ Le français est peut être la langue de Molière, mais depuis 400 ans, le fran�
             <div class="col-md-6 pt-6 pb-6 pr-lg-4 align-self-center">
                 <h1 class="mb-3">{{post.title}}</h1>
                 <p class="mb-3 lead">
-                    {{ post.summary | strip_html | strip_newlines | truncate: 136 }}
+                    {{ post.summary | strip_html | strip_newlines | truncate: 139 }}
                 </p>
                 <a href="{{site.baseurl}}{{post.url}}" class="btn btn-warning">🙀 OMG! La suite vite!</a>
             </div>
@@ -114,9 +114,6 @@ Le français est peut être la langue de Molière, mais depuis 400 ans, le fran�
 </div>
 {% endif %}
 {% endfor %}
-
-
-
 
 
 {% endif %} <!--endif page url is / -->

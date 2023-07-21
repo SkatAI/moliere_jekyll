@@ -1,22 +1,27 @@
 - name:           Sganarelle
   avatar:         /assets/images/mml/sganarelle_circle.png
   bio:            "Bucheron et faiseur de fagots, il est rusé, beau parleur et sans vergogne. Mari de Martine."
+  actor:          "Luis de Funes, Reda Kateb"
 
 - name:           Martine
   avatar:         /assets/images/mml/martine_circle.png
   bio:            "Femme de Sganarelle, Martine ne lui pardonne pas de l'avoir battue. Elle va chercher à se venger."
+  actor:          "Isabelle Huppert"
 
 - name:           Lucinde
   avatar:         /assets/images/mml/lucinde_circle.png
   bio:            "Lucinde veut épouser xxx et fais  semblant  d'etre muette poiur ne pas obeir a  son pere "
+  actor:          "Clotilde Hesme"
 
 - name:           Géronte
   avatar:         /assets/images/mml/geronte_circle.png
   bio:            "Père de Lucinde, il insiste pour qu'elle épouse un certain Horace, plus riche de Léandre"
+  actor:          "Bernard Blier, Lino Ventura"
 
 - name:           Léandre
   avatar:         /assets/images/mml/leandre_circle.png
   bio:            "Amoureux de Lucinde, il n'ose la demander en marriage car il n'a pas d'argent."
+  actor:          "Vincent Cassel"
 
 - name:           Valere
   avatar:         /assets/images/mml/valere_circle.png
@@ -29,6 +34,7 @@
 - name:           Jacqueline
   avatar:         /assets/images/mml/jacqueline_circle.png
   bio:            "Nourrice chez Géronte et femme de Lucas. Son corsage déchaîne les apétits de Sganarelle mais elle ne se laisse pas faire."
+  actor:          "Léa Seydoux, Audrey Fleurot"
 
 # - name:           Monsieur Robert
 #   avatar:         /assets/images/mml/lucas_circle.png

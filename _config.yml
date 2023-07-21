@@ -19,30 +19,14 @@ plugins:
   - jekyll-seo-tag
 
 authors:
-    sal:
-      name:           Sal
-      site:           https://www.wowthemes.net
-      avatar:         /assets/images/avatar1.jpg
-      bio:            "Hi, I am Sal, the author of Mundana, the theme you're currently previewing. I hope you like it!"
-      email:          wowthemesnet@gmail.com
-      twitter:        https://twitter.com/wowthemesnet
-
-    jane:
-      name:           Jane
-      site:           https://www.wowthemes.net
-      avatar:         /assets/images/avatar2.jpg
-      bio:            "Blogger, fashionista, love to explore new ideas and write on my morning coffee!"
-      email:          fakemail@gmail.com
-      twitter:        https://twitter.com/wowthemesnet
-
 
     moliere:
       name:           Molière
       site:           https://moliere.love
-      avatar:         /assets/images/avatar2.jpg
+      avatar:         assets/images/mml/sganarelle_doctor_circle.png
       bio:            "Molière, l'as du théâtre du XVIIe siècle!"
       email:          jean-baptiste@moliere.love
-      twitter:        https://twitter.com/wowthemesnet
+      twitter:        https://twitter.com/moliere.love
 
 # Defaults
 defaults:
@@ -66,9 +50,17 @@ markdown: kramdown
 highlighter: rouge
 
 # Paginate
-paginate: 10
+# paginate: 2
 
-
+# Pagination Settings
+pagination:
+  enabled: true
+  per_page: 3
+  permalink: '/page/:num/'
+  title: ' - page :num'
+  limit: 0
+  sort_field: 'date'
+  sort_reverse: true
 
 # Exclude metadata and development time dependencies (like Grunt plugins)
 exclude: [README.markdown, package.json, grunt.js, Gruntfile.js, Gruntfile.coffee, node_modules]

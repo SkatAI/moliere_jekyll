@@ -1,0 +1,39 @@
+{% assign structure = site.data.structure  %}
+{% assign acte_int = page.acte | plus: -1  %}
+{% assign scenes = structure[acte_int]['scenes'] | split: ","  %}
+{% assign actes_array = structure[3]['actes_arr'] | split: ","  %}
+<nav aria-label="...">
+  <ul class="pagination">
+    <li class="page-item disabled">
+      <a class="page-link" href="#" tabindex="-1"> Actes :</a>
+    </li>
+    {% for acte_idx in actes_array  %}
+            {% assign acte_int =  acte_idx | plus: 0 %}
+            {% if acte_int == page.acte %}
+                <li class="page-item active">
+                  <a class="page-link" href="/mml_acte_{{page.acte}}_scene_1">{{acte_idx }}<span class="sr-only">(current)</span></a>
+                </li>
+            {% else %}
+                <li class="page-item"><a class="page-link" href="/mml_acte_{{acte_idx}}_scene_1">{{acte_idx}}</a></li>
+            {% endif %}
+    {% endfor %}
+
+
+  </ul>
+  <ul class="pagination">
+    <li class="page-item disabled">
+      <a class="page-link" href="#" tabindex="-1">Scènes :</a>
+    </li>
+    {% for scene_idx in scenes  %}
+            {% assign scene_int =  scene_idx | plus: 0 %}
+            {% if scene_int == page.scene %}
+                <li class="page-item active">
+                  <a class="page-link" href="/mml_acte_{{page.acte}}_scene_{{scene_idx}}">{{scene_idx }}<span class="sr-only">(current)</span></a>
+                </li>
+            {% else %}
+                <li class="page-item"><a class="page-link" href="/mml_acte_{{page.acte}}_scene_{{scene_idx}}">{{scene_idx}}</a></li>
+            {% endif %}
+    {% endfor %}
+  </ul>
+
+</nav>
