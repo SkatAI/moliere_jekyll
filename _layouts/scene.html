@@ -15,45 +15,48 @@ layout: default
 				</div>
 			</div>
 
-			<div class="row {% if page.image %} justify-content-between {% else %} justify-content-center {% endif %}" >
+			<div class="row {% if page.image %} justify-content-between {% else %} justify-content-center {% endif %}">
 
 				{% if page.image %}
 				<div class="col-md-6 pr-0 align-self-right">
-					<img class="rounded" src="/{{ page.image }}" alt="{{ page.title }} {{page.location}}" style = "width: 500px; padding: 10px; ">
+					<img class="rounded" src="/{{ page.image }}" alt="{{ page.title }} {{page.location}}" style = "width: 500px; height: 500px;  ">
 				</div>
                 {% endif %}
 
-				<div class="{% if page.image %} col-md-6 {% else %} col-md-8 {% endif %} pr-0 pr-md-4 pt-4 pb-4 align-self-center">
+				<!-- <div class="col-md-6  pr-0 pr-md-4 pt-4 pb-4 "  style = "margin:0px; padding:0px; border: dashed green"> -->
+				<div class="col-md-6  pr-0 pr-md-4 pb-4"  >
+				<div class="align-self-start" >
+					{% include pagination.html %}
+				</div>
 
-					<!-- <h1 class="display-4 mb-4 article-headline">{{ page.title }}</h1> -->
-					<p class="display-4 mb-4 scene-location">{{ page.location }}</p>
+				<div class="align-self-center"  style = " height : 50%; margin-top: 3rem;">
+
+					<!-- navigation -->
 
 					<!-- summary -->
-					<div class="d-flex align-items-center"  >
+					<div class="d-flex align-items-center">
                         {% if page.summary %}
 							<p class ="scene-summary" > {{ page.summary }} </p>
                         {% endif %}
 					</div>
+				</div>
 
 					<!-- character vignette -->
-					<div class="d-flex align-items-center" >
+					<!-- <div class="d-flex align-items-center" > -->
+					<div class="d-flex  align-self-end" >
                         {% if page.personnages %}
 						<div class="scene-character-vignettes">
-						{% for character in page.personnages %}
+						{% for character_name in page.personnages %}
 	  						<div class="character-vignette">
-								<img src="/assets/images/mml/{{character  | downcase}}_circle.png" alt="{{character}}" style = "width: 120px; height: 120px; padding: 10px; ">
+								<img src="/assets/images/mml/personnages/{{character_name  | downcase}}_circle.png" alt="{{character_name}}" style = "width: 120px; height: 120px; padding: 10px; ">
 								<div style="text-align: center">
-									{{character}}
+									{{character_name}}
 								</div>
 							</div>
 						{% endfor %}
 						</div>
                         {% endif %}
 					</div>
-
-					<!-- navigation -->
-					{% include pagination.html %}
-
 
 				</div>
 
@@ -68,8 +71,7 @@ layout: default
 	<div class="row justify-content-center">
 		<div class="col-md-10 col-lg-10">
 
-
-			<div class="row justify-content-left"  style="margin-bottom:10px">
+			<div class="row justify-content-left"  style="margin:20px 10px; ">
 				<div class="justify-content-left" style="width: 45%;  margin-right:2.2rem;">
 				<h3>
 					Version Moderne
@@ -111,41 +113,33 @@ layout: default
 			{{ content }}
 			</article>
 
-             <!-- Author Box -->
-				<div class="row mt-4">
+			<div class="row mt-4" >
+					<!-- Author Box -->
 					{% if page.author %}
 					<div class="col-md-2 align-self-center">
                          {% if author.avatar %}
                         <img class="rounded-circle" src="{{site.baseurl}}/{{author.avatar}}" alt="{{author.name}}" width="90"/>
                         {% endif %}
 					</div>
-					<div class="col-md-4">
-                        <h5 class="font-weight-bold">Written by {{ author.name }} {% if author.twitter %}<span><a target="_blank" href="{{ author.twitter }}" class="btn btn-outline-success btn-sm btn-round ml-2">Follow</a></span>{% endif %}</h5>
+					<div class="col-md-4  align-self-end">
+                        <h5 class="font-weight-bold">Écrit par {{ author.name }} {% if author.twitter %}<span><a target="_blank" href="{{ author.twitter }}" class="btn btn-outline-success btn-sm btn-round ml-2">Follow</a></span>{% endif %}</h5>
 					</div>
 					{% endif %}
 
+					<!-- Next scene / acte -->
+					<div class="col-md-3 pr-0 pr-md-4 pt-4 pb-4 justify-content-end ">
+					    {% if page.scene < scenes_array.size  %}
+					        <a class="page-link btn btn-lg btn-primary" href="/mml_acte_{{page.acte}}_scene_{{page.scene | plus: 1}}">Scène suivante</a>
+					    {% else %}
+					        {% if page.acte < actes_array.size  %}
+					            <a class="next page-link btn btn-lg btn-primary" href="/mml_acte_{{page.acte | plus: 1}}_scene_1">
+					                Acte suivant</a>
 
-			<div class="col-md-3  pr-0 pr-md-4 pt-4 pb-4 ">
-				<nav>
-				<ul class="pagination">
-			    {% if page.scene < scenes.size  %}
-			    <li class="page-item">
-			        <a class="page-link" href="/mml_acte_{{page.acte}}_scene_{{page.scene | plus: 1}}">Scène suivante</a>
-			    </li>
-			    {% else %}
-			        {% if page.acte < actes_array.size  %}
-			        <li class="page-item">
-			            <a class="next page-link" href="/mml_acte_{{page.acte | plus: 1}}_scene_1">
-			                Acte suivant</a>
-			        </li>
+					        {% endif %}
+					    {% endif %}
 
-			        {% endif %}
-			    {% endif %}
-			  </ul>
-			  </nav>
-
+					</div>
 			</div>
-		</div>
 
 
 	</div>
@@ -155,7 +149,7 @@ layout: default
 
 
 
-<!-- Aletbar Prev/Next -->
+<!-- Alertbar Prev/Next -->
 <div class="alertbar">
     <div class="container">
         <div class="row prevnextlinks small font-weight-bold">

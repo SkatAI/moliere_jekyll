@@ -1,13 +1,15 @@
 
 .scene-character-vignettes {
   display: flex;
-  justify-content: center; /* Horizontally aligns items in the center */
+  justify-content: bottom; /* Horizontally aligns items in the center */
   width: 100%;
-  margin-bottom:2rem;
+  /* margin-bottom:0rem; */
+  margin: 0 ;
+  padding: 0;
 }
 
 .character-vignette {
-  margin: 0 10px; /* Adjust the margin as needed */
+  /* margin: 0 10px; */
 }
 
 .scene-summary {
