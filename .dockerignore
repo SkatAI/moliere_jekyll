@@ -1,6 +1,5 @@
 Gemfile.lock
 .git/
-_site/
 .jekyll_cache/
 
 notes.md

@@ -10,9 +10,11 @@ ruby RUBY_VERSION
 # gem 'sass-embedded'
 
 # If you have any plugins, put them here!
-gem 'wdm', '>= 0.1.0' if Gem.win_platform?
+# gem 'wdm', '>= 0.1.0' if Gem.win_platform?
 
-gem 'sass-embedded'
+# gem 'bundler', '>=2.3.22'
+
+# gem 'sass-embedded'
 
 group :jekyll_plugins do
     gem 'jekyll-feed'
