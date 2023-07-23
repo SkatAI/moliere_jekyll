@@ -11,7 +11,7 @@ layout: default
 
 			<div class="row justify-content-between" >
 				<div class="col-md-12  pr-0 pr-md-4 pt-4 pb-4 align-self-center">
-					<h1 class="display-4 mb-4 article-headline text-dark">{{ page.title }} - {{page.location]}}</h1>
+					<h1 class="display-4 mb-4 article-headline text-dark">{{ page.title }} - {{page.location}}</h1>
 				</div>
 			</div>
 
@@ -73,17 +73,7 @@ layout: default
 
 		<div class="col-md-10 col-lg-10" >
 			<div class="row justify-content-center" >
-				<div class="col-md-1"
-				style = "border-bottom: 4px double #ccc;
-		  border-bottom-color: rgb(204, 204, 204);
-		  border-bottom-style: double;
-		  border-bottom-width: 4px;
-		  margin: 4rem;
-		  width: 20%;
-		  "
-
-				 >
-
+				<div class="col-md-1" style = "border-bottom: 4px double #ccc; border-bottom-color:  margin: 4rem;width: 20%;">
 				</div>
 
 			</div>
@@ -142,21 +132,30 @@ layout: default
 			{{ content }}
 			</article>
 
+			<div class="row mt-12 justify-content-center" >
+				<div class="col-md-1 " style = "border-bottom: 4px double #ccc;  margin: 2rem;width: 20%;">
+				</div>
+			</div>
+
+
 			<div class="row mt-4" >
 					<!-- Author Box -->
 					{% if page.author %}
-					<div class="col-md-2 align-self-center">
+					<div class="col-md-2 align-self-center" >
                          {% if author.avatar %}
                         <img class="rounded-circle" src="{{site.baseurl}}/{{author.avatar}}" alt="{{author.name}}" width="90"/>
                         {% endif %}
 					</div>
-					<div class="col-md-4  align-self-end">
+					<div class="col-md-4  align-self-center" >
                         <h5 class="font-weight-bold">Écrit par {{ author.name }} {% if author.twitter %}<span><a target="_blank" href="{{ author.twitter }}" class="btn btn-outline-success btn-sm btn-round ml-2">Follow</a></span>{% endif %}</h5>
 					</div>
 					{% endif %}
+					<div class="col-md-3" >
+					</div>
 
 					<!-- Next scene / acte -->
-					<div class="col-md-3 pr-0 pr-md-4 pt-4 pb-4 justify-content-end ">
+					<!-- <div class="col-md-3 pr-0 pr-md-4 pt-4 pb-4 justify-content-end "> -->
+					<div class="col-md-3  align-self-center" >
 					    {% if page.scene < scenes_array.size  %}
 					        <a class="page-link btn btn-lg btn-primary" href="/mml_acte_{{page.acte}}_scene_{{page.scene | plus: 1}}">Scène suivante</a>
 					    {% else %}
