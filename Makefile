@@ -12,7 +12,6 @@ help:
 	$(call find.functions)
 .PHONY: help
 
-
 .PHONY: build run clean
 build:
 	docker build --tag $(DOCKER_USERNAME)/$(IMAGE_NAME):latest  .
