@@ -1,1 +1,1 @@
-Sitemap: /https://moliere.love/sitemap.xml
+Sitemap: https://moliere.love/sitemap.xml

@@ -1,11 +1,14 @@
 # Site
 name: 'Moliere.love'
 description: 'Moliere.love, Molière en français moderne'
+tagline: 'Moliere.love, Molière en français moderne'
 logo: 'assets/images/logo.png'
 favicon: 'assets/images/favicon.ico'
-baseurl: 'https://moliere.love'
+url: 'https://moliere.love'
+# baseurl: 'https://moliere.love'
 email: 'jean-baptiste@moliere.love'
-
+locale: 'fr_FR'
+author: moliere
 include: ["_pages"]
 permalink: /:title/
 
@@ -34,8 +37,8 @@ defaults:
       path: "_posts"
     values:
       layout: post
-      author: sal
-      avatar: /assets/images/avatar1.jpg
+      author: moliere
+      avatar: /assets/images/personnages/sganarelle_circle.png
 
   # all pages
   - scope:
