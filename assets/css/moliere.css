@@ -13,7 +13,6 @@
 }
 
 .scene-summary {
-    color: #AAA;
     font-style: oblique;
     font-size: 1.0rem;
 
@@ -37,4 +36,18 @@
 	display:inline-block;
 	padding-bottom:5px;
 	margin-bottom:-1px;
+}
+
+.text-modern {
+    font-family: Lora, serif;
+    color: #212529 !important;
+}
+
+.text-original {
+    font-family: Lora, serif;
+    text-align:right;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #6c757d !important;
+    font-style: italic !important;     
 }

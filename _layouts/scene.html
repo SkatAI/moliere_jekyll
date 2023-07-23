@@ -10,8 +10,8 @@ layout: default
 		<div class="h-100 tofront">
 
 			<div class="row justify-content-between" >
-				<div class="col-md-8  pr-0 pr-md-4 pt-4 pb-4 align-self-center">
-					<h1 class="display-4 mb-4 article-headline">{{ page.title }}</h1>
+				<div class="col-md-12  pr-0 pr-md-4 pt-4 pb-4 align-self-center">
+					<h1 class="display-4 mb-4 article-headline text-dark">{{ page.title }} - {{page.location]}}</h1>
 				</div>
 			</div>
 
@@ -36,7 +36,7 @@ layout: default
 					<!-- summary -->
 					<div class="d-flex align-items-center">
                         {% if page.summary %}
-							<p class ="scene-summary" > {{ page.summary }} </p>
+							<p class ="scene-summary text-muted" > {{ page.summary }} </p>
                         {% endif %}
 					</div>
 				</div>
@@ -68,40 +68,69 @@ layout: default
 
 
 <div class="container-lg pt-4 pb-4">
-	<div class="row justify-content-center">
-		<div class="col-md-10 col-lg-10">
+	<div class="row justify-content-center" >
 
-			<div class="row justify-content-left"  style="margin:20px 10px; ">
-				<div class="justify-content-left" style="width: 45%;  margin-right:2.2rem;">
-				<h3>
-					Version Moderne
-				</h3>
+
+		<div class="col-md-10 col-lg-10" >
+			<div class="row justify-content-center" >
+				<div class="col-md-1"
+				style = "border-bottom: 4px double #ccc;
+		  border-bottom-color: rgb(204, 204, 204);
+		  border-bottom-style: double;
+		  border-bottom-width: 4px;
+		  margin: 4rem;
+		  width: 20%;
+		  "
+
+				 >
+
 				</div>
-				<div class="justify-content-right"
-					style="width: 40%;  margin-left:10px;  font-style: italic; color: #999;"
-				>
-				<h3>
+
+			</div>
+			<div class="row justify-content-left" >
+				<div class = "col-md-1" >
+				</div>
+				<div class="col-md-5 justify-content-left text-dark" >
+				<h4  style="margin-left: -1rem; ">
+					Version Moderne
+				</h4>
+				</div>
+				<div class = "col-md-1 align-self-center" >
+				</div>
+
+				<div class="col-md-5 justify-content-right font-weight-bold text-muted font-italic" >
+				<h5 style=" text-align:right;   ">
 					Version Originale
-				</h3>
+				</h5>
 				</div>
 			</div>
 
 
 			{% for verse in verses %}
 
-			<div class="row justify-content-left">
-				<span style="font-weight: bold; color: #33A;">
+			<div class="row justify-content-left" style="margin-top: 1rem" >
+				<div class = "col-md-1 text-gray small" >
+					{{verse.verse_id}}
+				</div>
+
+				<div class = "col-md-8" >
+				<span  class="font-weight-bold text-dark" style="margin-left: -1rem; font-family: Lora, sans-serif; ">
 				{{ verse.char }}
 				</span>
+				</div>
 			</div>
 
-			<div class="row justify-content-left"  style="margin-bottom:10px">
-				<div class="justify-content-left"
-					style="width: 45%;  padding-right:3.2rem; border-right: 1px dashed #BBB; ">
+			<div class="row justify-content-left"  >
+				<div class = "col-md-1" >
+				</div>
+				<div class="col-md-5 justify-content-left text-modern" >
 				{{ verse.modern }}
 				</div>
-				<div class="justify-content-right"
-					style="width: 40%;  padding-left:1.2rem;  color: #999; font-style: italic; text-align:right">
+				<div class = "col-md-1 align-self-center" >
+				<div  style=" border-right: 1px dashed #BBB; height: 1rem;">
+				</div>
+				</div>
+				<div class="col-md-5 justify-content-right text-original">
 				{{ verse.text }}
 				</div>
 			</div>
@@ -109,7 +138,7 @@ layout: default
 			{% endfor %}
 
             <!-- Article -->
-			<article class="article-post">
+			<article class="article-post ">
 			{{ content }}
 			</article>
 
@@ -155,12 +184,12 @@ layout: default
         <div class="row prevnextlinks small font-weight-bold">
           {% if page.previous.url %}
             <div class="col-md-6 rightborder pl-0">
-                <a class="text-dark" href="{{ site.baseurl }}{{ page.previous.url }}">{% if page.previous.image %} <img height="30px" class="mr-1" src="{{site.baseurl}}/{{page.previous.image}}"> {% endif %} {{page.previous.location}}</a>
+                <a class="text-dark" href="{{ site.baseurl }}{{ page.previous.url }}">{% if page.previous.image %} <img height="30px" class="mr-1" src="{{site.baseurl}}/{{page.previous.image}}"> {% endif %} {{page.previous.location}} &laquo; </a>
             </div>
           {% endif %}
           {% if page.next.url %}
             <div class="col-md-6 text-right pr-0">
-                <a class="text-dark" href="{{ site.baseurl }}{{ page.next.url }}"> {{page.next.location}} {% if page.next.image %} <img height="30px" class="ml-1" src="{{site.baseurl}}/{{page.next.image}}"> {% endif %}</a>
+                <a class="text-dark" href="{{ site.baseurl }}{{ page.next.url }}">&raquo; {{page.next.location}} {% if page.next.image %} <img height="30px" class="ml-1" src="{{site.baseurl}}/{{page.next.image}}"> {% endif %}</a>
             </div>
           {% endif %}
         </div>
