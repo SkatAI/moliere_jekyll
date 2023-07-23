@@ -12,14 +12,23 @@ help:
 	$(call find.functions)
 .PHONY: help
 
+.PHONY: build_local
+jekyll_build_local:
+	JEKYLL_ENV=production bundle exec jekyll build
+
+.PHONY: serve_local
+jekyll_serve_local:
+	bundle exec jekyll serve --port 4000
+	@echo 'go to:   http://0.0.0.0:4000'
+
 .PHONY: build run clean
 build:
 	docker build --tag $(DOCKER_USERNAME)/$(IMAGE_NAME):latest  .
 
 run:
-	docker run --rm -it -p 4000:4000 -v ${PWD}:/app/ --name ubiquitus-haragon $(DOCKER_USERNAME)/$(IMAGE_NAME):latest
-	# docker run --rm -it -p 4000:4000 --name ubiquitus-haragon $(DOCKER_USERNAME)/$(IMAGE_NAME):latest
-	
+	@echo 'go to:   http://0.0.0.0'
+	docker run --rm -it -p 80:80 -v ${PWD}/_site:/usr/share/nginx/html/ --name ubiquitus-haragon $(DOCKER_USERNAME)/$(IMAGE_NAME):latest
+
 clean:
 	docker rmi $(DOCKER_USERNAME)/$(IMAGE_NAME):latest
 

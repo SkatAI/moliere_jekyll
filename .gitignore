@@ -1,4 +1,5 @@
 .sass-cache
 .jekyll-metadata
+.jekyll_cache/
 node_modules
 Gemfile.lock
