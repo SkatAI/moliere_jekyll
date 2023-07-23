@@ -17,7 +17,8 @@ build:
 	docker build --tag $(DOCKER_USERNAME)/$(IMAGE_NAME):latest  .
 
 run:
-	docker run --rm -it -p 4000:4000 -v ${PWD}:/app/ --name ubiquitus-haragon $(DOCKER_USERNAME)/$(IMAGE_NAME):latest
+	docker run --rm -it -p 8080:8080 -v ${PWD}:/app/ --name ubiquitus-haragon $(DOCKER_USERNAME)/$(IMAGE_NAME):latest
+	# docker run --rm -it -p 4000:4000 --name ubiquitus-haragon $(DOCKER_USERNAME)/$(IMAGE_NAME):latest
 
 clean:
 	docker rmi $(DOCKER_USERNAME)/$(IMAGE_NAME):latest
