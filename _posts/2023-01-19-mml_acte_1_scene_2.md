@@ -9,5 +9,5 @@ location: [ "Acte 1, Scène 2" ]
 image: assets/images/mml/scenes/acte_1_scene_2.png
 tags: []
 personnages: [Sganarelle, Martine, M. Robert]
-summary: " Sganarelle bat sa femme à coup de baton. M. Robert, un voisin, cherche à s'interposer. Marine lui dit de partir et de les laisser tranquille. "
+summary: "M. Robert, un voisin, intervient pour empecher Sganarelle de battre sa femme. Martine, en colère, défend son mari, Sganarelle repousse M. Robert. Sganarelle s'excuse ensuite auprès de Martine. Ellelui fais croire qu'elle le pardonne tout en murmurant qu'il le regrettera. "
 ---

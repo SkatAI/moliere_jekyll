@@ -9,5 +9,5 @@ location: [ "Acte 1, Scène 5" ]
 image: assets/images/mml/scene_default.png
 tags: [featured]
 personnages: [Sganarelle, Lucas, Valère]
-summary: "Sganarelle, un bûcheron, se dispute avec sa femme Martine. Pour se venger, Martine le convainc de se faire passer pour un médecin capable de guérir un homme muet, en le menaçant de le dénoncer aux autorités. À contrecœur, Sganarelle accepte le rôle et est conduit auprès de Lucinde, le patient muet. Entre quiproquos et malentendus, la scène se termine avec Sganarelle tentant maladroitement de jouer le rôle du médecin, déclenchant des situations comiques."
+summary: "Sganarelle entre sur scène en chantant avec une bouteille à la main. Valère et Lucas lui demandent s'il est bien Sganarelle le célèbre médecin. Il répond d'abord vaguement avant d'admettre qu'il est médecin quand ils le menacent de le frapper avec un baton. Valère et Lucas insistent pour qu'il les accompagne pour soigner Lucinde qui a perdu sa voix. Sganarelle joue le jeu, demande une blouse de médecin et en fait des gestes théâtraux, déclenchant des situations comiques."
 ---

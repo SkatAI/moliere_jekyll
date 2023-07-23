@@ -9,5 +9,5 @@ location: [ "Acte 3, Scène 11" ]
 image: assets/images/mml/scenes/acte_3_scene_11.png
 tags: [featured]
 personnages: [Sganarelle]
-summary: " La confusion atteint son paroxysme lorsque Sganarelle improvise des explications médicales hilarantes pour justifier la situation."
+summary: "Léandre annonce à Géronte qu'il renonce à fuir avec sa fille et souhaite l'épouser de manière honorable car il vient de  faire un riche héritage. Géronte accepte avec joie. Sganarelle et Martine quant à eux, discutent de la chance de Sganarelle d'être devenu médecin. Sganarelle pardonne les coups de bâton que Léandre lui a donnés au début de l'acte 2."
 ---

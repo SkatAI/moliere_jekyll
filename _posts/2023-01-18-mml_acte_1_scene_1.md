@@ -9,5 +9,5 @@ location: [ "Acte 1, Scène 1" ]
 image: assets/images/mml/scenes/acte_1_scene_1.png
 tags: [sticky, featured]
 personnages: [Sganarelle, Martine]
-summary: "La pièce s'ouvre sur une scène de ménage. Martine reproche à Sganarelle d'être paresseux et de ne pas subvenir aux besoins de la famille. En guise de représailles, Sganarelle répond en se moquant d'elle et en la frappant avec un baton. "
+summary: "La pièce s'ouvre sur une scène de ménage. Sganarelle et Martine se disputent violemment, échangeant des insultes et des menaces, jusqu'à ce que Sganarelle finisse par frapper Martine avec un bâton pour la faire taire."
 ---

@@ -9,5 +9,5 @@ location: [ "Acte 1, Scène 3" ]
 image: assets/images/mml/scenes/acte_1_scene_3.png
 tags: []
 personnages: [Martine]
-summary: "Martine cherche à se venger de son mari."
+summary: "Martine seule, exprime sa colère et sa frustration envers son mari pour les violences qu'il lui inflige. Elle est déterminée à se venger."
 ---

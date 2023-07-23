@@ -9,5 +9,5 @@ location: [ "Acte 3, Scène 3" ]
 image: assets/images/mml/scenes/acte_3_scene_3.png
 tags: [featured]
 personnages: [Sganarelle]
-summary: " La confusion atteint son paroxysme lorsque Sganarelle improvise des explications médicales hilarantes pour justifier la situation."
+summary: "Sganarelle est ravi de voir Jacqueline, la nourrice, qu'il drague lourdement. Ils se plaignent tous les deux de Lucas, son mari jaloux et ennuyeux. Ils sont interrompus par l'arrivée de celui-ci qui les écoutait."
 ---

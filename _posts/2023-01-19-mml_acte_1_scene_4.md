@@ -9,5 +9,7 @@ location: [ "Acte 1, Scène 4" ]
 image: assets/images/mml/scenes/acte_1_scene_4.png
 tags: []
 personnages: [Martine, Lucas, Valère]
-summary: " Lucas et Valère cherchent un médecin. Martine les convaincs d'aller trouver Sganarelle, qu'elle prétend être un grand médecin un peu fou. Pendant ce temps il coupe du bois dans la foret. "
+summary: "
+Lucas et Valère discutent de la maladie de Lucinde, la fille de leur maître. Ils cherchent un médecin pour la guérir.
+Martine, qui veut se venger de son mari Sganarelle, prétend qu'il est en effet médecin certes un peu fou mais capable de miracles. D'ailleurs il faudrait le battre pour qu'il avoue sa profession."
 ---

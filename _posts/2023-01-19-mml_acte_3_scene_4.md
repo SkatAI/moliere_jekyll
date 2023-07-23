@@ -9,5 +9,5 @@ location: [ "Acte 3, Scène 4" ]
 image: assets/images/mml/scenes/acte_3_scene_4.png
 tags: []
 personnages: [Sganarelle]
-summary: " La confusion atteint son paroxysme lorsque Sganarelle improvise des explications médicales hilarantes pour justifier la situation."
+summary: "Géronte demande à Lucas s'il a vu Sganarelle, le médecin de la famille, à quoi Lucas répond qu'il l'a vu, ainsi que sa femme. Géronte se demande alors où il peut bien être et demande à Lucas d'aller voir ce que fait sa fille."
 ---
