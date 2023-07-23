@@ -11,10 +11,10 @@ COPY ./ ./app
 WORKDIR ./app
 
 RUN bundle install
-CMD /bin/bash
+# CMD /bin/bash
 
 RUN JEKYLL_ENV=production bundle exec jekyll build
 
 # Start Jekyll server
 # bundle exec jekyll serve --host  0.0.0.0  --port 4000
-# CMD ["bundle", "exec", "jekyll", "serve", "--host", "0.0.0.0", "--port", "4000"]
+CMD ["bundle", "exec", "jekyll", "serve", "--host", "0.0.0.0", "--port", "4000"]
