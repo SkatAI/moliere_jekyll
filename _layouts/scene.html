@@ -11,7 +11,15 @@ layout: default
 
 			<div class="row justify-content-between" >
 				<div class="col-md-12  pr-0 pr-md-4 pt-4 pb-4 align-self-center">
-					<h1 class="display-4 mb-4 article-headline text-dark">{{ page.title }} - {{page.location}}</h1>
+					<h1 class="display-4 mb-4 article-headline text-dark">{{ page.title }} : <span style="color:#999; margin-left: 3%"> {{page.location}}<span></h1>
+				</div>
+			</div>
+
+			<div class="col-md-12 ">
+			<div class="row justify-content-center" >
+					<div class="align-self-start" style="margin-bottom:3%" >
+						{% include pagination.html %}
+					</div>
 				</div>
 			</div>
 
@@ -25,21 +33,17 @@ layout: default
 
 				<!-- <div class="col-md-6  pr-0 pr-md-4 pt-4 pb-4 "  style = "margin:0px; padding:0px; border: dashed green"> -->
 				<div class="col-md-6  pr-0 pr-md-4 pb-4"  >
-				<div class="align-self-start" >
-					{% include pagination.html %}
-				</div>
+					<div class="align-self-center" >
 
-				<div class="align-self-center"  style = " height : 45%; margin-top: 3rem;">
+						<!-- navigation -->
 
-					<!-- navigation -->
-
-					<!-- summary -->
-					<div class="d-flex align-items-center">
-                        {% if page.summary %}
-							<p class ="scene-summary text-muted" > {{ page.summary }} </p>
-                        {% endif %}
+						<!-- summary -->
+						<div class="d-flex align-items-center">
+	                        {% if page.summary %}
+								<p class ="scene-summary text-muted" > {{ page.summary }} </p>
+	                        {% endif %}
+						</div>
 					</div>
-				</div>
 
 					<!-- character vignette -->
 					<!-- <div class="d-flex align-items-center" > -->

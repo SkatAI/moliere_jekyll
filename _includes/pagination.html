@@ -2,9 +2,11 @@
 {% assign acte_int = page.acte | plus: 0  %}
 {% assign scenes_array = structure[acte_int]['scenes'] | split: ","  %}
 {% assign actes_array = structure[0]['actes_arr'] | split: ","  %}
+
+
 <nav aria-label="...">
   <ul class="pagination" style="padding: 0">
-    <li class="page-item disabled" style="width:16%">
+    <li class="page-item disabled" >
       <a class="page-link" href="#" tabindex="-1"> Acte </a>
     </li>
     {% for acte_idx in actes_array  %}
@@ -17,10 +19,8 @@
                 <li class="page-item"><a class="page-link" href="/mml_acte_{{acte_idx}}_scene_1">{{acte_idx}}</a></li>
             {% endif %}
     {% endfor %}
-  </ul>
 
-  <ul class="pagination">
-    <li class="page-item disabled" style="width:16%">
+    <li class="page-item disabled" style="margin-left: 5%">
       <a class="page-link" href="#" tabindex="-1">Scène</a>
     </li>
     {% for scene_idx in scenes_array  %}
