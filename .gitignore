@@ -3,3 +3,4 @@
 .jekyll_cache/
 node_modules
 Gemfile.lock
+.DS_Store
