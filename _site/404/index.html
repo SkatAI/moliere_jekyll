@@ -58,7 +58,7 @@
     <!-- Navbar -->
     <nav id="MagicMenu" class="topnav navbar navbar-expand-lg navbar-light bg-white fixed-top">
     <div class="container">
-        <a class="navbar-brand text-indigo" href="/index.html"><strong>Moliere.love</strong></a>
+        <a class="navbar-brand text-indigo" href="/"><strong>Moliere.love</strong></a>
         <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
         </button>
@@ -66,24 +66,13 @@
             <ul class="navbar-nav mr-auto d-flex align-items-center">
                <!--  Replace menu links here -->
 
-<!-- <li class="nav-item">
-<a class="nav-link" href="/index.html">Home</a>
-</li>
 <li class="nav-item">
-<a class="nav-link" href="/authors-list.html">Authors</a>
+<a class="nav-link" href="/l-avare/">l'Avare</a>
 </li>
+
 <li class="nav-item">
-<a class="nav-link" href="/contact.html">Contact</a>
+<a class="nav-link" href="/le-medecin-malgre-lui/">le Médecin Malgré Lui</a>
 </li>
-<li class="nav-item">
-<a target="_blank" class="nav-link" href="https://www.wowthemes.net/themes/mundana-wordpress/">WP</a>
-</li>
-<li class="nav-item">
-<a target="_blank" class="nav-link" href="https://www.wowthemes.net/themes/mundana-ghost/">Ghost</a>
-</li>
-<li class="nav-item">
-<a target="_blank" class="nav-link" href="https://www.wowthemes.net/donate/">Buy me a coffee <i class="fa fa-coffee text-danger"></i></a>
-</li> -->
 
             </ul>
             <ul class="navbar-nav ml-auto d-flex align-items-center">
@@ -122,12 +111,12 @@ var documents = [{
     "id": 4,
     "url": "https://moliere.love/categories.html",
     "title": "Categories",
-    "body": "          Categories          {% for category in site. categories %}     {{ category[0] }}:           {% assign pages_list = category[1] %}    {% for post in pages_list %}    {% if post. title != null %}     {% if group == null or group == post. group %}           {% include main-loop-card. html %}     {% endif %}    {% endif %}    {% endfor %}    {% assign pages_list = nil %}    {% assign group = nil %}    {% endfor %}                  {% include sidebar-featured. html %}          "
+    "body": "          Categories    {% for category in site. categories %}    {{ category[0] }}:     {% assign pages_list = category[1] %}    {% for post in pages_list %}    {% if post. title != null %}     {% if group == null or group == post. group %}      {% include main-loop-card. html %}     {% endif %}    {% endif %}    {% endfor %}    {% assign pages_list = nil %}    {% assign group = nil %}    {% endfor %}              {% include scenes-featured. html %}      "
     }, {
     "id": 5,
     "url": "https://moliere.love/",
     "title": "Moliere en français moderne | Moliere.love",
-    "body": "{% if page. url ==  /  %}    {% assign latest_post = site. posts[0] %}                          Tu adores Molière?*      :               Oh Molière firmament de la culture française 🇫🇷, &lt;/br&gt;Alpha et oméga des arts 🎨 du divertissement 🎭.                 &lt;/br&gt;Startupeur vérulent de la critique sociale!.         &lt;/br&gt;        Molière, au théâtre, c'est sympa. &lt;/br&gt;En classe, c'est pas la joie! 🙀        &lt;/br&gt;        &lt;/br&gt;        Le français est la langue de Molière, &lt;/br&gt;mais en 400 ans il a bien évolué.                                                      Il était grand temps de rafraîchir Molière!               Voici donc 🥁 Moliere. love 🥁 &lt;/br&gt;le site où tu trouveras:             Les pièces de Molière &lt;/br&gt;en français&lt;/br&gt;moderne!*    :                               *En fait, t'as pas le choix, Molière c'est au programme de la 6e a la terminale!                          *Pour l'instant il n'y a que le Médecin Malgré Lui, mais les autres suivent, promis      {% for post in site. posts %}{% if post. tags contains  sticky  %}                    {{post. title}}                  {{ post. summary | strip_html | strip_newlines | truncate: 139 }}                 🙀 OMG! La suite vite!                        {% endif %}{% endfor %}{% endif %} {% assign personnages = site. data. personnages %}      Les Principaux Personnages :     {% for char in personnages %}      {% include liste_personnages. html %}    {% endfor %}        {% include sidebar-featured. html %}  "
+    "body": "{% if page. url ==  /  %}    {% assign latest_post = site. posts[0] %}                          Tu adores Molière?*      :               Oh Molière firmament de la culture française 🇫🇷, &lt;/br&gt;Alpha et oméga des arts 🎨 du divertissement 🎭.                 &lt;/br&gt;Startupeur vérulent de la critique sociale!.         &lt;/br&gt;        Molière, au théâtre, c'est sympa. &lt;/br&gt;En classe, c'est pas la joie! 🙀        &lt;/br&gt;        &lt;/br&gt;        Le français est la langue de Molière, &lt;/br&gt;mais en 400 ans il a bien évolué.                                                      Il était grand temps de rafraîchir Molière!               Voici donc 🥁 Moliere. love 🥁 &lt;/br&gt;le site où tu trouveras:             Les pièces de Molière &lt;/br&gt;en français&lt;/br&gt;moderne!*    :                               *En fait, t'as pas le choix, Molière c'est au programme de la 6e a la terminale!                          *Pour l'instant il n'y a que le Médecin Malgré Lui, mais les autres suivent, promis      {% for post in site. posts %}{% if post. tags contains  sticky  %}                    {{post. title}}                  {{ post. summary | strip_html | strip_newlines | truncate: 139 }}                 🙀 OMG! La suite vite!                        {% endif %}{% endfor %}{% endif %} {% assign play = page. categories | first %}{% if play == 'medecin-malgre-lui' %}  {% assign personnages = site. data. personnages-medecin-malgre-lui %}{% elsif play == 'avare' %}  {% assign personnages = site. data. personnages-avare %}{% endif %}      Les Principaux Personnages :     {% for char in personnages %}      {% include liste_personnages. html %}    {% endfor %}        {% include scenes-featured. html %}  "
     }, {
     "id": 6,
     "url": "https://moliere.love/privacy-policy.html",
@@ -137,7 +126,7 @@ var documents = [{
     "id": 7,
     "url": "https://moliere.love/tags.html",
     "title": "Tags",
-    "body": "          Tags          {% for tag in site. tags %}     {{ tag[0] }}:           {% assign pages_list = tag[1] %}    {% for post in pages_list %}    {% if post. title != null %}     {% if group == null or group == post. group %}           {% include main-loop-card. html %}     {% endif %}    {% endif %}    {% endfor %}    {% assign pages_list = nil %}    {% assign group = nil %}    {% endfor %}                  {% include sidebar-featured. html %}          "
+    "body": "          Tags    {% for tag in site. tags %}    {{ tag[0] }}:     {% assign pages_list = tag[1] %}    {% for post in pages_list %}    {% if post. title != null %}     {% if group == null or group == post. group %}      {% include main-loop-card. html %}     {% endif %}    {% endif %}    {% endfor %}    {% assign pages_list = nil %}    {% assign group = nil %}    {% endfor %}              {% include scenes-featured. html %}    "
     }, {
     "id": 8,
     "url": "https://moliere.love/robots.txt",
@@ -145,109 +134,169 @@ var documents = [{
     "body": "      Sitemap: {{ “sitemap. xml”   absolute_url }}   "
     }, {
     "id": 9,
-    "url": "https://moliere.love/mml_acte_3_scene_9/",
-    "title": "Le Médecin Malgré lui",
-    "body": "2023/01/19 - "
+    "url": "https://moliere.love/avare/acte_1_scene_9/",
+    "title": "L'avare",
+    "body": "2023/02/18 - "
     }, {
     "id": 10,
-    "url": "https://moliere.love/mml_acte_3_scene_8/",
-    "title": "Le Médecin Malgré lui",
-    "body": "2023/01/19 - "
+    "url": "https://moliere.love/avare/acte_1_scene_8/",
+    "title": "L'avare",
+    "body": "2023/02/18 - "
     }, {
     "id": 11,
-    "url": "https://moliere.love/mml_acte_3_scene_7/",
-    "title": "Le Médecin Malgré lui",
-    "body": "2023/01/19 - "
+    "url": "https://moliere.love/avare/acte_1_scene_7/",
+    "title": "L'avare",
+    "body": "2023/02/18 - "
     }, {
     "id": 12,
-    "url": "https://moliere.love/mml_acte_3_scene_6/",
-    "title": "Le Médecin Malgré lui",
-    "body": "2023/01/19 - "
+    "url": "https://moliere.love/avare/acte_1_scene_6/",
+    "title": "L'avare",
+    "body": "2023/02/18 - "
     }, {
     "id": 13,
-    "url": "https://moliere.love/mml_acte_3_scene_5/",
-    "title": "Le Médecin Malgré lui",
-    "body": "2023/01/19 - "
+    "url": "https://moliere.love/avare/acte_1_scene_5/",
+    "title": "L'avare",
+    "body": "2023/02/18 - "
     }, {
     "id": 14,
-    "url": "https://moliere.love/mml_acte_3_scene_4/",
-    "title": "Le Médecin Malgré lui",
-    "body": "2023/01/19 - "
+    "url": "https://moliere.love/avare/acte_1_scene_4/",
+    "title": "L'avare",
+    "body": "2023/02/18 - "
     }, {
     "id": 15,
-    "url": "https://moliere.love/mml_acte_3_scene_3/",
-    "title": "Le Médecin Malgré lui",
-    "body": "2023/01/19 - "
+    "url": "https://moliere.love/avare/acte_1_scene_3/",
+    "title": "L'avare",
+    "body": "2023/02/18 - "
     }, {
     "id": 16,
-    "url": "https://moliere.love/mml_acte_3_scene_2/",
-    "title": "Le Médecin Malgré lui",
-    "body": "2023/01/19 - "
+    "url": "https://moliere.love/avare/acte_1_scene_2/",
+    "title": "L'avare",
+    "body": "2023/02/18 - "
     }, {
     "id": 17,
-    "url": "https://moliere.love/mml_acte_3_scene_11/",
-    "title": "Le Médecin Malgré lui",
-    "body": "2023/01/19 - "
+    "url": "https://moliere.love/avare/acte_1_scene_10/",
+    "title": "L'avare",
+    "body": "2023/02/18 - "
     }, {
     "id": 18,
-    "url": "https://moliere.love/mml_acte_3_scene_10/",
-    "title": "Le Médecin Malgré lui",
-    "body": "2023/01/19 - "
+    "url": "https://moliere.love/avare/acte_1_scene_1/",
+    "title": "L'avare",
+    "body": "2023/02/18 - "
     }, {
     "id": 19,
-    "url": "https://moliere.love/mml_acte_3_scene_1/",
+    "url": "https://moliere.love/medecin-malgre-lui/acte_3_scene_9/",
     "title": "Le Médecin Malgré lui",
     "body": "2023/01/19 - "
     }, {
     "id": 20,
-    "url": "https://moliere.love/mml_acte_2_scene_5/",
+    "url": "https://moliere.love/medecin-malgre-lui/acte_3_scene_8/",
     "title": "Le Médecin Malgré lui",
     "body": "2023/01/19 - "
     }, {
     "id": 21,
-    "url": "https://moliere.love/mml_acte_2_scene_4/",
+    "url": "https://moliere.love/medecin-malgre-lui/acte_3_scene_7/",
     "title": "Le Médecin Malgré lui",
     "body": "2023/01/19 - "
     }, {
     "id": 22,
-    "url": "https://moliere.love/mml_acte_2_scene_3/",
+    "url": "https://moliere.love/medecin-malgre-lui/acte_3_scene_6/",
     "title": "Le Médecin Malgré lui",
     "body": "2023/01/19 - "
     }, {
     "id": 23,
-    "url": "https://moliere.love/mml_acte_2_scene_2/",
+    "url": "https://moliere.love/medecin-malgre-lui/acte_3_scene_5/",
     "title": "Le Médecin Malgré lui",
     "body": "2023/01/19 - "
     }, {
     "id": 24,
-    "url": "https://moliere.love/mml_acte_2_scene_1/",
+    "url": "https://moliere.love/medecin-malgre-lui/acte_3_scene_4/",
     "title": "Le Médecin Malgré lui",
     "body": "2023/01/19 - "
     }, {
     "id": 25,
-    "url": "https://moliere.love/mml_acte_1_scene_5/",
+    "url": "https://moliere.love/medecin-malgre-lui/acte_3_scene_3/",
     "title": "Le Médecin Malgré lui",
     "body": "2023/01/19 - "
     }, {
     "id": 26,
-    "url": "https://moliere.love/mml_acte_1_scene_4/",
+    "url": "https://moliere.love/medecin-malgre-lui/acte_3_scene_2/",
     "title": "Le Médecin Malgré lui",
     "body": "2023/01/19 - "
     }, {
     "id": 27,
-    "url": "https://moliere.love/mml_acte_1_scene_3/",
+    "url": "https://moliere.love/medecin-malgre-lui/acte_3_scene_11/",
     "title": "Le Médecin Malgré lui",
     "body": "2023/01/19 - "
     }, {
     "id": 28,
-    "url": "https://moliere.love/mml_acte_1_scene_2/",
+    "url": "https://moliere.love/medecin-malgre-lui/acte_3_scene_10/",
     "title": "Le Médecin Malgré lui",
     "body": "2023/01/19 - "
     }, {
     "id": 29,
-    "url": "https://moliere.love/mml_acte_1_scene_1/",
+    "url": "https://moliere.love/medecin-malgre-lui/acte_3_scene_1/",
+    "title": "Le Médecin Malgré lui",
+    "body": "2023/01/19 - "
+    }, {
+    "id": 30,
+    "url": "https://moliere.love/medecin-malgre-lui/acte_2_scene_5/",
+    "title": "Le Médecin Malgré lui",
+    "body": "2023/01/19 - "
+    }, {
+    "id": 31,
+    "url": "https://moliere.love/medecin-malgre-lui/acte_2_scene_4/",
+    "title": "Le Médecin Malgré lui",
+    "body": "2023/01/19 - "
+    }, {
+    "id": 32,
+    "url": "https://moliere.love/medecin-malgre-lui/acte_2_scene_3/",
+    "title": "Le Médecin Malgré lui",
+    "body": "2023/01/19 - "
+    }, {
+    "id": 33,
+    "url": "https://moliere.love/medecin-malgre-lui/acte_2_scene_2/",
+    "title": "Le Médecin Malgré lui",
+    "body": "2023/01/19 - "
+    }, {
+    "id": 34,
+    "url": "https://moliere.love/medecin-malgre-lui/acte_2_scene_1/",
+    "title": "Le Médecin Malgré lui",
+    "body": "2023/01/19 - "
+    }, {
+    "id": 35,
+    "url": "https://moliere.love/medecin-malgre-lui/acte_1_scene_5/",
+    "title": "Le Médecin Malgré lui",
+    "body": "2023/01/19 - "
+    }, {
+    "id": 36,
+    "url": "https://moliere.love/medecin-malgre-lui/acte_1_scene_4/",
+    "title": "Le Médecin Malgré lui",
+    "body": "2023/01/19 - "
+    }, {
+    "id": 37,
+    "url": "https://moliere.love/medecin-malgre-lui/acte_1_scene_3/",
+    "title": "Le Médecin Malgré lui",
+    "body": "2023/01/19 - "
+    }, {
+    "id": 38,
+    "url": "https://moliere.love/medecin-malgre-lui/acte_1_scene_2/",
+    "title": "Le Médecin Malgré lui",
+    "body": "2023/01/19 - "
+    }, {
+    "id": 39,
+    "url": "https://moliere.love/medecin-malgre-lui/acte_1_scene_1/",
     "title": "Le Médecin Malgré lui",
     "body": "2023/01/18 - "
+    }, {
+    "id": 40,
+    "url": "https://moliere.love/l-avare/",
+    "title": "L'avare",
+    "body": "1698/01/01 - "
+    }, {
+    "id": 41,
+    "url": "https://moliere.love/le-medecin-malgre-lui/",
+    "title": "Le Médecin Malgré Lui",
+    "body": "1693/01/01 - "
     }];
 
 var idx = lunr(function () {

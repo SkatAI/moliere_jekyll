@@ -1,0 +1,49 @@
+- name:           Sganarelle
+  avatar:         /assets/images/medecin-malgre-lui/characters/sganarelle_circle.png
+  bio:            "Bucheron et faiseur de fagots, il est rusé, beau parleur et sans vergogne. Mari de Martine."
+  actor:          "Luis de Funes, Reda Kateb"
+
+- name:           Martine
+  avatar:         /assets/images/medecin-malgre-lui/characters/martine_circle.png
+  bio:            "Femme de Sganarelle, Martine ne lui pardonne pas de l'avoir battue. Elle va chercher à se venger."
+  actor:          "Isabelle Huppert"
+
+- name:           Lucinde
+  avatar:         /assets/images/medecin-malgre-lui/characters/lucinde_circle.png
+  bio:            "Lucinde veut épouser xxx et fais  semblant  d'etre muette poiur ne pas obeir a  son pere "
+  actor:          "Clotilde Hesme"
+
+- name:           Géronte
+  avatar:         /assets/images/medecin-malgre-lui/characters/géronte_circle.png
+  bio:            "Père de Lucinde, il insiste pour qu'elle épouse un certain Horace, plus riche de Léandre"
+  actor:          "Bernard Blier, Lino Ventura"
+
+- name:           Léandre
+  avatar:         /assets/images/medecin-malgre-lui/characters/léandre_circle.png
+  bio:            "Amoureux de Lucinde, il n'ose la demander en marriage car il n'a pas d'argent."
+  actor:          "Vincent Cassel"
+
+- name:           Valere
+  avatar:         /assets/images/medecin-malgre-lui/characters/valère_circle.png
+  bio:            "Un homme simple, domestique de Géronde"
+
+- name:           Lucas
+  avatar:         /assets/images/medecin-malgre-lui/characters/lucas_circle.png
+  bio:            "Domestique de Géronde, et mari de Jacqueline"
+
+- name:           Jacqueline
+  avatar:         /assets/images/medecin-malgre-lui/characters/jacqueline_circle.png
+  bio:            "Nourrice chez Géronte et femme de Lucas. Son corsage déchaîne les apétits de Sganarelle mais elle ne se laisse pas faire."
+  actor:          "Léa Seydoux, Audrey Fleurot"
+
+- name:           Monsieur Robert
+  avatar:         /assets/images/medecin-malgre-lui/characters/m_robert_circle.png
+  bio:            "Voisin de Sganarelle, qui essaye de s'interposer quand il bat sa femme Martine"
+
+- name:           Thibaut
+  avatar:         /assets/images/medecin-malgre-lui/characters/thibaut_circle.png
+  bio:            "Un paysan, fils de Thibault qui avec son fils, Thibault croise Sganarelle et lui demande un remède pour leur mère mourrante."
+
+- name:           Perrin
+  avatar:         /assets/images/medecin-malgre-lui/characters/perrin_circle.png
+  bio:            "Un paysan, père de Perrin."

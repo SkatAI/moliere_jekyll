@@ -10,7 +10,7 @@ email: 'jean-baptiste@moliere.love'
 locale: 'fr_FR'
 author: moliere
 include: ["_pages"]
-permalink: /:title/
+permalink: /:categories/:title/
 
 # Plugins
 plugins:
@@ -24,7 +24,7 @@ authors:
     moliere:
       name:           Molière
       site:           https://moliere.love
-      avatar:         assets/images/mml/personnages/moliere_circle.png
+      avatar:         assets/images/medecin-malgre-lui/characters/moliere_circle.png
       bio:            "Molière, l'as du théâtre du XVIIe siècle!"
       email:          jean-baptiste@moliere.love
       twitter:        https://twitter.com/moliere.love
@@ -38,7 +38,7 @@ defaults:
     values:
       layout: post
       author: moliere
-      avatar: /assets/images/personnages/sganarelle_circle.png
+      avatar: /assets/images/characters/sganarelle_circle.png
 
   # all pages
   - scope:

@@ -1,0 +1,69 @@
+- name:           Harpagon
+  avatar:         /assets/images/avare/characters/harpagon_circle.png
+  bio:            "Harpagon, père d'Elise et de Cléante est un vieil homme riche, dans la soixantaine. Veuf fortuné obsédé par son argent. Ses dix mille écus d'or sont dans une cassette enfouie dans son jardin. Il veut marier ses enfants son fils, Cléante, et sa fille, Élise. Il est amoureux de Mariane."
+  actor:          "Luis de Funes"
+
+- name:           Cléante
+  avatar:         /assets/images/avare/characters/cléante_circle.png
+  bio:            "Cléante, fils d'Harpagon et frère d'Elise, aime Mariane qui est pauvre. Il est contrarié que son père refuse d'aider Mariane financièrement. Avec Élise et Frosine, il tente d'empêcher le mariage entre Mariane et son père. Ce personnage de Molière est sensible, compatissant, et en conflit constant avec son pèr."
+  actor:          ""
+
+- name:           Élise
+  avatar:         /assets/images/avare/characters/élise_circle.png
+  bio:            "Élise, fille d'Harpagon et sœur de Cléante, aime Valère, mais son père égoïste souhaite la marier à un riche vieil homme pour économiser. Elle se rallie à son frère pour défendre leur amour et s'opposer aux desseins avares de leur père. Leur objectif commun est de privilégier l'amour plutôt que la cupidité."
+  actor:          ""
+
+- name:           Valère
+  avatar:         /assets/images/avare/characters/valère_circle.png
+  bio:            "Valère, gentilhomme napolitain et amant d'Élise, s'engage comme valet d'Harpagon pour obtenir sa main. Ils réalisent qu'Anselme, le prétendant d'Élise, est son propre père. Malgré cela, Valère s'efforce de gagner la faveur d'Harpagon pour rester dévoué à Élise."
+  actor:          ""
+
+- name:           Mariane
+  avatar:         /assets/images/avare/characters/mariane_circle.png
+  bio:            "Mariane, fille unique, vit avec sa mère malade et a des problèmes d'argent. Cléante, son amant, veut l'épouser et l'aider. Mais, Harpagon, veut aussi l'épouser. Mariane est amoureuse de Cléante et dégoûtée par son harpagon."
+  actor:          ""
+
+- name:           Anselme
+  avatar:         /assets/images/avare/characters/anselme_circle.png
+  bio:            "Anselme est le riche homme que Harpagon a voulu marier à Elise. On apprend qu'il est en fait Dom Thomas d'Albury, le père de Valère et Mariane. Il accepte de financer les mariages de ses enfants."
+  actor:          ""
+
+- name:           Frosine
+  avatar:         /assets/images/avare/characters/frosine_circle.png
+  bio:            "Frosine, personnage atypique de la pièce de Molière, est une femme d'intrigue. Elle pousse Harpagon à croire que Mariane aime les hommes plus âgés et pourrait l'épouser. Elle s'allie aussi à Cléante et Elise pour empêcher ce mariage."
+  actor:          ""
+
+- name:           La Flèche
+  avatar:         /assets/images/avare/characters/la_fleche_circle.png
+  bio:            "La Flèche, valet de Cléante, dérobe la cassette de dix mille écus d'or d'Harpagon. Ce dernier le soupçonne du vol et le renvoie immédiatement."
+  actor:          ""
+
+- name:           Dame Claude
+  avatar:         /assets/images/avare/characters/dame_claude_circle.png
+  bio:            "Dame Claude est la servante d’Harpagon."
+  actor:          ""
+
+- name:           Maître Jacques
+  avatar:         /assets/images/avare/characters/maitre_jacques_circle.png
+  bio:            "Maître Jacques, cuisinier et cocher de Harpagon, est chargé par ce dernier d'organiser un buffet de mariage le plus économique possible."
+  actor:          ""
+
+- name:           Maître Simon
+  avatar:         /assets/images/avare/characters/maitre_simon_circle.png
+  bio:            "Maitre Simon, est responsable des finances d'Harpagon, il est son courtier."
+  actor:          ""
+
+- name:           Brindavoine
+  avatar:         /assets/images/avare/characters/brindavoine_circle.png
+  bio:            "Brindavoine est le serviteur d'Harpagon"
+  actor:          ""
+
+- name:           La Merluche
+  avatar:         /assets/images/avare/characters/la_merluche_circle.png
+  bio:            "La Merluche est le serviteur d'Harpagon"
+  actor:          ""
+
+- name:           Le commissaire
+  avatar:         /assets/images/avare/characters/commissaire_circle.png
+  bio:            "Un commissaire de police"
+  actor:          ""

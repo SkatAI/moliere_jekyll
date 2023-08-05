@@ -1,14 +1,23 @@
 ---
 layout: default
 ---
-<!-- {% assign author = site.authors[page.author] %} -->
-{% assign acte_scenes = site.data.medecin-malgre-lui | where: "acte", page.acte %}
+{% assign play = page.categories | first  %}
+
+{% if play == 'medecin-malgre-lui' %}
+	{% assign acte_scenes = site.data.medecin-malgre-lui | where: "acte", page.acte %}
+	{% assign structure = site.data.structure-medecin-malgre-lui  %}
+
+{% elsif play == 'avare' %}
+	{% assign acte_scenes = site.data.avare | where: "acte", page.acte %}
+	{% assign structure = site.data.structure-avare  %}
+
+{% endif %}
+
 {% assign verses = acte_scenes | where: "scene", page.scene %}
 
 <div class="container">
 <div class="jumbotron jumbotron-fluid mb-3 pl-0 pt-0 pb-0 bg-white position-relative">
 		<div class="h-100 tofront">
-
 			<div class="row justify-content-between" >
 				<div class="col-md-12  pr-0 pr-md-4 pt-4 pb-4 align-self-center">
 					<h1 class="display-4 mb-4 article-headline text-dark">{{ page.title }} : <span style="color:#999; margin-left: 3%"> {{page.location}}<span></h1>
@@ -52,7 +61,7 @@ layout: default
 						<div class="scene-character-vignettes">
 						{% for character_name in page.personnages %}
 	  						<div class="character-vignette">
-								<img src="/assets/images/mml/personnages/{{character_name  | downcase}}_circle.png" alt="{{character_name}}" style = "width: 120px; height: 120px; padding: 10px; ">
+								<img src="/assets/images/{{play}}/characters/{{character_name  | downcase}}_circle.png" alt="{{character_name}}" style = "width: 120px; height: 120px; padding: 10px; ">
 								<div style="text-align: center">
 									{{character_name}}
 								</div>
@@ -161,10 +170,10 @@ layout: default
 					<!-- <div class="col-md-3 pr-0 pr-md-4 pt-4 pb-4 justify-content-end "> -->
 					<div class="col-md-3  align-self-center" >
 					    {% if page.scene < scenes_array.size  %}
-					        <a class="page-link btn btn-lg btn-primary" href="/mml_acte_{{page.acte}}_scene_{{page.scene | plus: 1}}">Scène suivante</a>
+					        <a class="page-link btn btn-lg btn-primary" href="/{{page.categories}}/acte_{{page.acte}}_scene_{{page.scene | plus: 1}}">Scène suivante</a>
 					    {% else %}
 					        {% if page.acte < actes_array.size  %}
-					            <a class="next page-link btn btn-lg btn-primary" href="/mml_acte_{{page.acte | plus: 1}}_scene_1">
+					            <a class="next page-link btn btn-lg btn-primary" href="/{{page.categories}}/acte_{{page.acte | plus: 1}}_scene_1">
 					                Acte suivant</a>
 
 					        {% endif %}

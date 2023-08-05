@@ -91,7 +91,6 @@ Le français est peut être la langue de Molière, mais depuis 400 ans, le fran�
         </small>
     </div>
 
-
 </div>
 
 <!-- Sticky - add sticky tag to the post you want to highlight here - tags: [sticky] -->
@@ -121,7 +120,14 @@ Le français est peut être la langue de Molière, mais depuis 400 ans, le fran�
 
 
 <!-- Now the rest of the posts with the usual loop but with an offset:4 on the first page so we can skeep the first 4 posts displayed above -->
-{% assign personnages = site.data.personnages %}
+{% assign play = page.categories | first  %}
+
+{% if play == 'medecin-malgre-lui' %}
+    {% assign personnages = site.data.personnages-medecin-malgre-lui %}
+{% elsif play == 'avare' %}
+    {% assign personnages = site.data.personnages-avare %}
+{% endif %}
+
 
 <div class="row mt-3" >
 
@@ -138,7 +144,7 @@ Le français est peut être la langue de Molière, mais depuis 400 ans, le fran�
     </div>
 
     <div class="col-md-4">
-        {% include sidebar-featured.html %}
+        {% include scenes-featured.html %}
     </div>
 
 </div>
