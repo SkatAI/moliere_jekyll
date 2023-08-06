@@ -13,9 +13,10 @@
                 <span class="d-block text-muted">
                     <span class="catlist">
 
-                    <a class="text-capitalize text-muted smoothscroll" href="{{site.baseurl}}/categories.html#{{ category | downcase }}">
-                        {{ post.summary  | truncate 25  0 }}
-                    </a><span class="sep">, </span>
+                    <!-- <a class="text-capitalize text-muted smoothscroll" href="{{site.baseurl}}/categories.html#{{ category | downcase }}"> -->
+                        {{ post.summary  | truncatewords: 20  }}
+                    <!-- </a> -->
+                    <span class="sep">, </span>
 
                     </span>
                 </span>

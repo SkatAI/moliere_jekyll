@@ -49,5 +49,12 @@
     font-size: 0.95rem;
     line-height: 1.5;
     color: #6c757d !important;
-    font-style: italic !important;     
+    font-style: italic !important;
+}
+
+/* link in exerptcs */
+a.link_play {
+  font-weight: bold;
+  color: #e8f3ec;
+  !important;
 }
