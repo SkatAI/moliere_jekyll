@@ -64,6 +64,6 @@
   actor:          ""
 
 - name:           Le commissaire
-  avatar:         /assets/images/avare/characters/commissaire_circle.png
+  avatar:         /assets/images/avare/characters/le_commissaire_circle.png
   bio:            "Un commissaire de police"
   actor:          ""

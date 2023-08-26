@@ -20,7 +20,6 @@ plugins:
   - jekyll-seo-tag
 
 authors:
-
     moliere:
       name:           Molière
       site:           https://moliere.love
@@ -28,6 +27,8 @@ authors:
       bio:            "Molière, l'as du théâtre du XVIIe siècle!"
       email:          jean-baptiste@moliere.love
       twitter:        https://twitter.com/moliere.love
+
+
 
 # Defaults
 defaults:

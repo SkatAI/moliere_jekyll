@@ -61,7 +61,7 @@
     <!-- Navbar -->
     <nav id="MagicMenu" class="topnav navbar navbar-expand-lg navbar-light bg-white fixed-top">
     <div class="container">
-        <a class="navbar-brand text-indigo" href=""><strong>Moliere.love</strong></a>
+        <a class="navbar-brand text-indigo" href="/"><strong> | Moliere.love</strong></a>
         <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
         </button>
@@ -78,7 +78,10 @@
 </li>
 
             </ul>
-            <ul class="navbar-nav ml-auto d-flex align-items-center">
+            <p>
+        base    
+        </p>
+            <!-- <ul class="navbar-nav ml-auto d-flex align-items-center">
                 <script src="/assets/js/lunr.js"></script>
 
 <script>
@@ -119,7 +122,7 @@ var documents = [{
     "id": 5,
     "url": "https://moliere.love/",
     "title": "Moliere en français moderne | Moliere.love",
-    "body": "{% if page. url ==  /  %}    {% assign latest_post = site. posts[0] %}                          Tu adores Molière?*      :               Oh Molière firmament de la culture française 🇫🇷, &lt;/br&gt;Alpha et oméga des arts 🎨 du divertissement 🎭.                 &lt;/br&gt;Startupeur vérulent de la critique sociale!.         &lt;/br&gt;        Molière, au théâtre, c'est sympa. &lt;/br&gt;En classe, c'est pas la joie! 🙀        &lt;/br&gt;        &lt;/br&gt;        Le français est la langue de Molière, &lt;/br&gt;mais en 400 ans il a bien évolué.                                                      Il était grand temps de rafraîchir Molière!               Voici donc 🥁 Moliere. love 🥁 &lt;/br&gt;le site où tu trouveras:             Les pièces de Molière &lt;/br&gt;en français&lt;/br&gt;moderne!*    :                               *En fait, t'as pas le choix, Molière c'est au programme de la 6e a la terminale!                          *Pour l'instant il n'y a que le Médecin Malgré Lui, mais les autres suivent, promis      {% for post in site. posts %}{% if post. tags contains  sticky  %}                    {{post. title}}                  {{ post. summary | strip_html | strip_newlines | truncate: 139 }}                 🙀 OMG! La suite vite!                        {% endif %}{% endfor %}{% endif %} {% assign play = page. categories | first %}{% if play == 'medecin-malgre-lui' %}  {% assign personnages = site. data. personnages-medecin-malgre-lui %}{% elsif play == 'avare' %}  {% assign personnages = site. data. personnages-avare %}{% endif %}      Les Principaux Personnages :     {% for char in personnages %}      {% include liste_personnages. html %}    {% endfor %}        {% include scenes-featured. html %}  "
+    "body": "{% if page. url ==  /  %}    {% assign latest_post = site. posts[0] %}                          Tu adores Molière?*      :               Oh Molière firmament de la culture française 🇫🇷, &lt;/br&gt;Alpha et oméga des arts 🎨 du divertissement 🎭.                 &lt;/br&gt;Startupeur vérulent de la critique sociale!.         &lt;/br&gt;        Molière, au théâtre, c'est sympa. &lt;/br&gt;En classe, c'est pas la joie! 🙀        &lt;/br&gt;        &lt;/br&gt;        Le français est la langue de Molière, &lt;/br&gt;mais en 400 ans il a bien évolué.                                                      Il était grand temps de rafraîchir Molière!               Voici donc 🥁 Moliere. love 🥁 &lt;/br&gt;le site où tu trouveras:             Les pièces de Molière &lt;/br&gt;en français&lt;/br&gt;moderne!*    :                               *En fait, t'as pas le choix, Molière c'est au programme de la 6e à la terminale!                          *Pour l'instant, il y a l'Avare et le Médecin Malgré Lui. Les autres suivent, promis!      {% for post in site. posts %}{% if post. tags contains  sticky  %}                    {{post. title}}                  {{ post. summary | strip_html | strip_newlines | truncate: 139 }}                 🙀 OMG! La suite vite!                        {% endif %}{% endfor %}{% endif %} {% assign play = page. categories | first %}{% if play == 'medecin-malgre-lui' %}  {% assign personnages = site. data. personnages-medecin-malgre-lui %}{% elsif play == 'avare' %}  {% assign personnages = site. data. personnages-avare %}{% endif %}"
     }, {
     "id": 6,
     "url": "https://moliere.love/privacy-policy.html",
@@ -525,7 +528,7 @@ function lunr_search(term) {
 <form class="bd-search hidden-sm-down" onSubmit="return lunr_search(document.getElementById('lunrsearch').value);">
 <input type="text" class="form-control text-small"  id="lunrsearch" name="q" value="" placeholder="Type keyword and enter..."> 
 </form>
-            </ul>
+            </ul> -->
         </div>
     </div>
     </nav>
@@ -1426,13 +1429,17 @@ Apprenez que vous êtes un mauvais railleur.
 			<div class="row mt-4" >
 					<!-- Author Box -->
 					
+					
 					<div class="col-md-2 align-self-center" >
                          
+                        <img class="rounded-circle" src="/assets/images/medecin-malgre-lui/characters/moliere_circle.png" alt="Molière" width="90"/>
+                        
 					</div>
 					<div class="col-md-4  align-self-center" >
-                        <h5 class="font-weight-bold">Écrit par  </h5>
+                        <h5 class="font-weight-bold">Écrit par Molière <span><a target="_blank" href="https://twitter.com/moliere.love" class="btn btn-outline-success btn-sm btn-round ml-2">Follow</a></span></h5>
 					</div>
 					
+
 					<div class="col-md-3" >
 					</div>
 
