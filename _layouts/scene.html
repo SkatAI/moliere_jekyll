@@ -170,10 +170,10 @@ layout: default
 					<!-- <div class="col-md-3 pr-0 pr-md-4 pt-4 pb-4 justify-content-end "> -->
 					<div class="col-md-3  align-self-center" >
 					    {% if page.scene < scenes_array.size  %}
-					        <a class="page-link btn btn-lg btn-primary" href="/{{page.categories}}/acte_{{page.acte}}_scene_{{page.scene | plus: 1}}">Scène suivante</a>
+					        <a class="page-link btn btn-lg btn-primary" href="/{{page.categories}}/acte_{{page.acte}}_scene_{{page.scene | plus: 1}}/">Scène suivante</a>
 					    {% else %}
 					        {% if page.acte < actes_array.size  %}
-					            <a class="next page-link btn btn-lg btn-primary" href="/{{page.categories}}/acte_{{page.acte | plus: 1}}_scene_1">
+					            <a class="next page-link btn btn-lg btn-primary" href="/{{page.categories}}/acte_{{page.acte | plus: 1}}_scene_1/">
 					                Acte suivant</a>
 
 					        {% endif %}
