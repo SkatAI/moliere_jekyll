@@ -61,7 +61,7 @@ layout: default
 						<div class="scene-character-vignettes">
 						{% for character_name in page.personnages %}
 	  						<div class="character-vignette">
-								<img src="/assets/images/{{play}}/characters/{{character_name  | downcase}}_circle.png" alt="{{character_name}}" style = "width: 120px; height: 120px; padding: 10px; ">
+								<img src="/assets/images/{{play}}/characters/{{character_name  | downcase | replace: ' ', '_'}}_circle.png" alt="{{character_name}}" style = "width: 120px; height: 120px; padding: 10px; ">
 								<div style="text-align: center">
 									{{character_name}}
 								</div>
