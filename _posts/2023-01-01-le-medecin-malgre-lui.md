@@ -2,7 +2,8 @@
 layout: play
 acte: 1
 scene: 1
-title:  "Le Médecin Malgré Lui"
+title:  "Résumé, personnages et principales scènes du Médecin malgré lui"
+page_title:  "Le Médecin malgré lui"
 author: moliere
 categories: [ ]
 play: "medecin-malgre-lui"
