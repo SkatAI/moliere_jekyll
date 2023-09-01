@@ -34,12 +34,6 @@ layout: default
 
 			<div class="row {% if page.image %} justify-content-between {% else %} justify-content-center {% endif %}">
 
-				{% if page.image %}
-				<div class="col-md-6 pr-0 align-self-right">
-					<img class="rounded" src="/{{ page.image }}" alt="{{ page.title }} {{page.location}}" style = "width: 500px; height: 500px;  ">
-				</div>
-                {% endif %}
-
 				<!-- <div class="col-md-6  pr-0 pr-md-4 pt-4 pb-4 "  style = "margin:0px; padding:0px; border: dashed green"> -->
 				<div class="col-md-6  pr-0 pr-md-4 pb-4"  >
 					<div class="align-self-center" >
@@ -73,7 +67,15 @@ layout: default
 
 				</div>
 
+				{% if page.image %}
+				<div class="col-md-6 pr-0 align-self-right">
+					<img class="rounded" src="/{{ page.image }}" alt="{{ page.title }} {{page.location}}" style = "width: 500px; height: 500px;  ">
+				</div>
+				{% endif %}
+
 			</div>
+
+
 		</div>
 	</div>
 </div>
