@@ -11,6 +11,7 @@
 https://manage.cookiebot.com/en/manage
 
 see also: https://www.osano.com/cookieconsent/download/
+https://gist.github.com/Chuvisco88/2b446a5c9190b77b41eaafab358223ec
 
 
 
