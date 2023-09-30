@@ -1,4 +1,4 @@
-# Loliere.love
+# Moliere.love
 
 ## deploy new content
 
@@ -14,6 +14,25 @@ see also: https://www.osano.com/cookieconsent/download/
 https://gist.github.com/Chuvisco88/2b446a5c9190b77b41eaafab358223ec
 
 
+## New play
+
+* Content in  _data_
+   - <play>.json
+   - personnages- <play>.json
+   - structure- <play>.json
+
+* images in assets/images/<play>
+   - play image
+   - characters
+   - scenes
+
+* Folders in 
+   - assets/images/<play>
+   - posts/<play> 
+
+* pages:
+   - posts/<play>/ 1 file per scene with summary
+   - posts/<play>.md
 
 
 ### Documentation

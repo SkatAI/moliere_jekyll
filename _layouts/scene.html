@@ -11,6 +11,10 @@ layout: default
 	{% assign acte_scenes = site.data.avare | where: "acte", page.acte %}
 	{% assign structure = site.data.structure-avare  %}
 
+{% elsif play == 'fourberies-scapin' %}
+	{% assign acte_scenes = site.data.fourberies-scapin | where: "acte", page.acte %}
+	{% assign structure = site.data.structure-fourberies-scapin  %}
+
 {% endif %}
 
 {% assign verses = acte_scenes | where: "scene", page.scene %}

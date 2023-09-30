@@ -15,6 +15,7 @@ help:
 .PHONY: build_local
 jekyll_build_local:
 	JEKYLL_ENV=production bundle exec jekyll build
+# 	JEKYLL_ENV=production bundle exec jekyll build --watch
 
 .PHONY: serve_local
 jekyll_serve_local:
