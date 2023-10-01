@@ -2,20 +2,53 @@
 layout: play
 acte: 1
 scene: 1
-title:  "Personnages, résumé et principales scènes - Les Fourberies de Scapin"
-page_title:  "Les Fourberies de Scapin"
+title: "Personnages, résumé et principales scènes - Les Fourberies de Scapin"
+page_title: "Les Fourberies de Scapin"
 author: moliere
 categories: [ ]
 image: assets/images/avare/fourberies-scapin.png
 tags: [sticky]
 play: "fourberies-scapin"
 summary: "
-<a href='/fourberies-scapin/acte_1_scene_1/'>Acte I</a>: mise en place des personnages principaux et des intrigues. 
-Résumé de la pièce
+Les Fourberies de Scapin pièce comique en 3 actes a pour principaux personnages Scapin un valet rusé et revanchard, deux pères, Géronte et Argante, qui veulent marier leur fils respectifs, Léandre et Octave ainsi que comme second rôles les amoureuses des jeunes gens: Hyacinthe et Zerbinette.<br />
+L'histoire repose sur le fait que les deux jeunes gens fougueux n'ont pas attendu leur père. Léandre s'est déjà marié avec Hyacinth et Octave a déclaré son amour à Zerbinette.
+<br />
+Ils craignent la réaction de leur père et demandent à Scapin de les aider pour leur soutirer une forte somme d'argent.<br />
+Scapin, habitué de ce genre de plan, élabore ruses et stratagèmes et réussit à extorquer à Géronte, 500 écus pour Léandre et à Argante, 200 pistoles pour Octave, ceci malgré l'avarice prononcée des deux paternels.<br />
+Insulté par Géronte dans une des scènes, Scapin va ensuite se venger de lui en le cachant dans un sac afin de le bastonner. Une <a href='/fourberies-scapin/acte_3_scene_2'>scène</a> épique et très drôle.<br />
+La pièce se finit par un Happy end quand on apprend que Hyacinthe n'est autre que la fille de Géronte tandis que Zerbinette est la fille présumée morte de Argante. Les pères sont soulagés et se réconcilient avec leurs fils respectifs.<br />
+Dans une dernière fourberie dont il a le secret, Scapin cherche à se faire pardonner de Géronte en prétendant qu'il est a l'article de la mort après un accident. Mais Géronte lui refuse son pardon.
+
 "
 
 sticky_quote: "À vous dire la vérité, il y a peu de choses qui me soient impossibles, quand je m’en veux mêler. J’ai sans doute reçu du ciel un génie assez beau pour toutes les fabriques de ces gentillesses d’esprit, de ces galanteries ingénieuses à qui le vulgaire ignorant donne le nom de fourberies ; et je puis dire, sans vanité, qu’on n’a guère vu d’homme qui fût plus habile ouvrier de ressorts et d’intrigues, qui ait acquis plus de gloire que moi dans ce noble métier. Mais, ma foi, le mérite est trop maltraité aujourd’hui ; et j’ai renoncé à toutes choses depuis certain chagrin d’une affaire qui m’arriva. "
-left_text: "Presentation de la piece"
-right_text: "Presentation de la piece, suite
+left_text: "
+Les personnages sont extrêmement symétriques. On a de part et d'autre un père qui veut marier son fils qui est est déjà amoureux d'une fille et qui a un valet. Les différences résidant dans le rôle principale de Scapin alors que son double Sylvestre a un rôle réduit. Et dans la relation des fils avec leur amoureuses. Léandre est l'époux de Hyacinthe alors que Octave n'a pas encore épousé Zerbinette. 
+<br /><br />
+La pièce alterne scènes longues et scènes courtes, ce qui lui confère un certain rythme. Scapin a 277 répliques, viennent ensuite Géronte et Argante avec  130 repliques puis les filles avec 70. Les 2 filles sont des second rôles (20 répliques) tandis que Carle et Nerine ne sont là que pour faire avancer l'action (moins de 10 répliques). A noter que les filles, particulièrement Zerbinette, s'expriment avec des répliques plus longues que celles des autres personnages.
+<br /><br />
+Il y a 2 grandes scènes comiques.
+<ul>
+<li> 
+<a href = '/fourberies-scapin/acte_2_scene_11'>[Scène 11 acte 2]</a>, où Scapin prétend que Léandre, a été enlevé par des turcs et se trouve sur une galère et qu'il lui faut payer une rançon afin de le libérer. Géronte répète pas moins de 8 fois la phrase si connue \"Mais qu'allait il faire dans cette galère!\"
+</li> 
+<li> 
+<a href='/fourberies-scapin/acte_3_scene_2'>[Acte 3 scene 2]</a> La fameuse scène du sac et de la bastonnade. Scapin fait croire à Géronte que des gascons, amis du frère de Hyacinthe, veulent le tuer car il a essayé de faire annuler le mariage entre Hyacinthe et Octave. Géronte se cache dans un sac et Scapin fait semblant de se battre avec les gascons en question. Il en profite pour frapper Géronte et assouvir ainsi sa vengeance. Mais Géronte comprend la supercherie
+</li> 
+</ul> 
+
+"
+right_text: "
+On retrouve de nombreux thèmes chers à Molière dans cette pièce.<br />
+
+La caricature des deux pères tenant de l'autorité dont il est bon de se moquer; les enfants impulsifs et en révolte contre leur parents;et bien sûr le rôle central et récurrent du valet futé qui se venge des pères.
+<br /><br />
+On retrouve aussi l'avarice d' Harpagon chez Géronte. Dans la scène 11 de l'acte 2, Géronte fait tout ce qu'il peut pour ne pas donner son argent à Scapin alors qu'il s'agit de la vie de son fils. On retrouve aussi le gag où Géronte préfère vendre des vieux habits pour récolter la rançon plutôt que de se séparer de son argent. 
+<br /><br />
+Hyacinthe et Zerbinette ont des rôles très secondaires. On notera la similitude entre Hyacinthe ayant peur dela frivolite de son amant Léandre et Elise craignant l'instabilité de Valère dans la <a href = '/avare/acte_1_scene_1/'>scène d'ouverture</a> de l'avare \"<em>mais plus que tout, Valère, le changement de votre coeur, et cette froideur criminelle dont ceux de votre sexe payent le plus souvent les témoignages trop ardents d'un innocent amour. </em>\"
+<br /><br />
+Scapin, enfin, est un personnage complexe et pas si sympathique que ça au final. On apprend qu'il a passé 3 ans dans les galères. Il avoue aussi à Léandre son maître l'avoir battu et volé. Et il insiste aussi pour se venger de l'affront de Géronte en allant jusqu'à le battre violemment. Sa sagacité et son ingéniosité lui permettent de tromper les deux pères et d'aider les deux fils. Il est donc présenté comme un serviteur rusé et sûrement sympathique pour la foule des spectateurs.
+
+
 "
 ---

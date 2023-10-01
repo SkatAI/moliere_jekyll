@@ -5,8 +5,12 @@ layout: default
     {% assign personnages = site.data.personnages-medecin-malgre-lui %}
 {% elsif page.play == 'avare' %}
     {% assign personnages = site.data.personnages-avare %}
-{% elsif play == 'fourberies-scapin' %}
+{% elsif page.play == 'fourberies-scapin' %}
+    <!-- {% assign personnages = site.data.personnages-avare %} -->
     {% assign personnages = site.data.personnages-fourberies-scapin %}
+    {% assign debug = "fourberies-scapin"%}
+{% else %}
+    {% assign personnages = play %}
 {% endif %}
 
 <div class="container">
@@ -25,6 +29,9 @@ layout: default
                 <h1 >
                 {{page.page_title}}
                 </h1>
+                <h2>
+                Résumé
+                </h2>
 
                 <div class = excerpt >
                 {{page.summary}}
@@ -50,12 +57,13 @@ layout: default
 
     <div class="col-md-7 main-loop" style="margin-right: 2.2rem">
 
-        <h4 class="font-weight-bold spanborder"><span>Les Principaux Personnages  </span></h4>
+        <h2 class="font-weight-bold spanborder"><span>Les Principaux Personnages</span></h2>
+
+
 
         {% for char in personnages %}
             {% include liste_personnages.html %}
         {% endfor %}
-
 
     </div>
 
@@ -75,9 +83,9 @@ layout: default
         <div class="card-body px-0 pb-0 d-flex flex-column align-items-center">
             <div style=" margin-top: 2.2rem;">
 
-            <h1 >
-            {{page.page_title}}
-            </h1>
+            <h2 >
+            Analyse
+            </h2>
             <p class="excerpt" style="color: dark; text-align:left;">
                 {{page.left_text}}
             </p>

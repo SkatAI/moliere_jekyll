@@ -6,9 +6,9 @@ title:  "Résumé, personnages et principales scènes du Médecin malgré lui"
 page_title:  "Le Médecin malgré lui"
 author: moliere
 categories: [ ]
-play: "medecin-malgre-lui"
 image: assets/images/medecin-malgre-lui/scenes/acte_1_scene_1.png
 tags: [sticky]
+play: "medecin-malgre-lui"
 
 summary: "<a href='/medecin-malgre-lui/acte_1_scene_1/'>Acte I</a>: Sganarelle se dispute avec sa femme Martine et lui donne des coups de batons.
 Fachée, Martine promet de se venger. Entre temps, Valère et Lucas cherchent un médecin pour Lucinde, la fille de leur maître Géronde. Martine, en profite pour faire passer Sganarelle pour un grand médecin. Quand Sganarelle revient, les valets le forçent à admettre qu'il est médecin en lui donnant des coups de batons.
