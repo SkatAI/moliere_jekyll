@@ -17,6 +17,7 @@
 - name:           Léandre
   avatar:         /assets/images/fourberies-scapin/characters/léandre_circle.png
   bio:            "Fils de Géronte, amoureux de Zerbinette, et maître de Scapin."
+  long_bio:            "Fils de Géronte, amoureux de Zerbinette, et maître de Scapin. Il n'ose affronter son père et lui avouer  son engagement avec une  'égyptienne'. Après l'avoir battu, il supplie Scapin de l'aider."
 
 - name:           Octave
   avatar:         /assets/images/fourberies-scapin/characters/octave_circle.png
