@@ -1,0 +1,67 @@
+---
+layout: default
+---
+{% if page.play == 'medecin-malgre-lui' %}
+    {% assign personnages = site.data.personnages-medecin-malgre-lui %}
+{% elsif page.play == 'avare' %}
+    {% assign personnages = site.data.personnages-avare %}
+{% elsif page.play == 'fourberies-scapin' %}
+    {% assign personnages = site.data.personnages-fourberies-scapin %}
+{% else %}
+    {% assign personnages = play %}
+{% endif %}
+
+<div class="container">
+<h1 class="font-weight-bold spanborder"><span>{{page.title}}</span></h1>
+<div class="page-content">
+    {{ content }}
+    <!-- Comments -->
+
+<div class="row mt-3" >
+
+    <div class="col-md-10 main-loop" style="margin-right: 2.2rem">
+
+        <h2 class="font-weight-bold spanborder"><span>Résumé scène par scène</span></h2>
+        <p>Les scènes <span class="text-danger">importantes</span> sont entourées de <span class="text-danger">**</span>.</p>
+
+            {% for post in site.posts reversed %}
+                {% assign scene_play = post.categories | first  %}
+                {% if scene_play == page.play  %}
+                    {% if post.summary  %}
+                    <li class="mb-4">
+                    <span>
+                        {% assign tag = post.tags | first %}
+                        {% if tag  == 'featured'  %}
+                            ** <a href="{{site.baseurl}}{{ post.url }}" class="text-danger">{{ post.location }}</a> ** 
+
+                        {% else %}
+                            <a href="{{site.baseurl}}{{ post.url }}" class="text-dark">{{ post.location }}</a>
+                        {% endif %}
+                        <span class="d-block text-muted">
+                            <span class="catlist">
+                                {{ post.summary  }}
+                            <span class="sep">, </span>
+
+                            </span>
+                        </span>
+                    </span>
+                    </li>
+                {% endif %}
+                {% endif %}
+            {% endfor %}
+        </ol>
+    </div>
+
+
+</div>
+
+    <!-- Comments -->
+    {% if page.comments == true %}
+        {% include comments.html %}
+    {% endif %}
+
+
+</div>
+</div>
+
+

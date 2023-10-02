@@ -6,9 +6,7 @@ layout: default
 {% elsif page.play == 'avare' %}
     {% assign personnages = site.data.personnages-avare %}
 {% elsif page.play == 'fourberies-scapin' %}
-    <!-- {% assign personnages = site.data.personnages-avare %} -->
     {% assign personnages = site.data.personnages-fourberies-scapin %}
-    {% assign debug = "fourberies-scapin"%}
 {% else %}
     {% assign personnages = play %}
 {% endif %}
@@ -26,9 +24,16 @@ layout: default
             <div class="card-body px-0 pb-0 d-flex flex-column align-items-center">
                 <div style=" margin-top: 2.2rem;">
 
-                <h1 >
+                <h1 style=" margin-bottom: 2.2rem;">
                 {{page.page_title}}
                 </h1>
+
+
+                {% if page.play == 'fourberies-scapin' %}
+                    <a href="{{site.baseurl}}/{{page.play}}/resume/" class="btn btn-lg btn-block btn-info" >Le résumé de la pièce</a>
+                    <a href="{{site.baseurl}}/{{page.play}}/personnages/" class="btn btn-lg btn-block  btn-danger" >Les personnages</a>
+                    <a href="{{site.baseurl}}/{{page.play}}/acte_1_scene_1/" class="btn btn-lg  btn-block btn-warning" >Lire la première scène</a>
+                {% else %}
                 <h2>
                 Résumé
                 </h2>
@@ -36,7 +41,9 @@ layout: default
                 <div class = excerpt >
                 {{page.summary}}
                 </div>
+                
                 <a href="{{site.baseurl}}/{{page.play}}/acte_1_scene_1/" class="btn btn-warning" >Lire la première scène</a>
+                {% endif %}
 
                 </div>
             </div>
@@ -46,32 +53,6 @@ layout: default
     </div>
 <!-- Sticky - add sticky tag to the post you want to highlight here - tags: [sticky] -->
 
-
-
-<!-- Now the rest of the posts with the usual loop but with an offset:4 on the first page so we can skeep the first 4 posts displayed above -->
-
-
-
-
-<div class="row mt-3" >
-
-    <div class="col-md-7 main-loop" style="margin-right: 2.2rem">
-
-        <h2 class="font-weight-bold spanborder"><span>Les Principaux Personnages</span></h2>
-
-
-
-        {% for char in personnages %}
-            {% include liste_personnages.html %}
-        {% endfor %}
-
-    </div>
-
-    <div class="col-md-4">
-        {% include scenes-featured.html %}
-    </div>
-
-</div>
 
 <!-- Begin post excerpts, let's highlight the first 4 posts on top -->
 <div class="row remove-site-content-margin">
@@ -110,5 +91,31 @@ layout: default
     </div>
 
 </div>
+
+<!-- Now the rest of the posts with the usual loop but with an offset:4 on the first page so we can skeep the first 4 posts displayed above -->
+
+
+
+
+<div class="row mt-3" >
+
+    <div class="col-md-7 main-loop" style="margin-right: 2.2rem">
+
+        <h2 class="font-weight-bold spanborder"><span>Les Principaux Personnages</span></h2>
+
+
+
+        {% for char in personnages %}
+            {% include liste_personnages.html %}
+        {% endfor %}
+
+    </div>
+
+    <div class="col-md-4">
+        {% include scenes-featured.html %}
+    </div>
+
+</div>
+
 
 </div>

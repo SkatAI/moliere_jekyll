@@ -1,0 +1,72 @@
+---
+layout: default
+---
+{% if page.play == 'medecin-malgre-lui' %}
+    {% assign personnages = site.data.personnages-medecin-malgre-lui %}
+{% elsif page.play == 'avare' %}
+    {% assign personnages = site.data.personnages-avare %}
+{% elsif page.play == 'fourberies-scapin' %}
+    {% assign personnages = site.data.personnages-fourberies-scapin %}
+{% else %}
+    {% assign personnages = play %}
+{% endif %}
+
+<div class="container">
+<h1 class="font-weight-bold spanborder"><span>{{page.title}}</span></h1>
+
+
+<div class="row" >
+
+    <div class="col-md-6 main-loop" style="margin-right: 2.2rem">
+
+
+
+        {% for char in personnages %}
+        <div  style="margin-bottom: 2.2rem">
+            <h2 class="mb-1 h4 font-weight-bold">
+            {{ char.name }}
+            </h2>
+            <div class="row " >
+            {% if char.avatar %}
+            <div class="col-md-3 text-right">
+                <p class="excerpt">
+                <img class="w-100" src="{{ char.avatar }}" alt="{{ char.name }}">
+                </p>
+            </div>
+            {% endif %}
+
+            <div class="col-md-9 text-left">
+                <p class="excerpt">
+                    {% if char.long_bio %}
+                        {{ char.long_bio   }}
+                    {% else %}
+                        {{ char.bio   }}
+                    {% endif %}
+                </p>
+            </div>
+
+            </div>
+            </div>
+        {% endfor %}
+
+    </div>
+
+    <div class="col-md-4">
+        {{ content }}
+    </div>
+
+</div>
+
+
+
+
+<div class="page-content">
+    <div class="row remove-site-content-margin">
+    </div>
+</div>
+
+
+
+</div>
+
+

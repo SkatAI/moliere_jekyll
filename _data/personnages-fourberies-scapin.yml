@@ -1,36 +1,41 @@
 - name:           Scapin
   avatar:         /assets/images/fourberies-scapin/characters/scapin_circle.png
   bio:            "Héros de la pièce, Scapin est le valet de Léandre."
-  longue_bio:     "Scapin est non seulement un fourbe mais aussi un homme avide de vengeance, qui a passé trois ans dans une galère avant l’histoire des Fourberies de Scapin. https://fr.wikipedia.org/wiki/Scapin"
+  long_bio:     "Scapin est non seulement un voleur mais aussi un homme avide de vengeance, qui a passé trois ans dans une galère avant l’histoire des Fourberies de Scapin. https://fr.wikipedia.org/wiki/Scapin"
 
 - name:           Géronte
   avatar:         /assets/images/fourberies-scapin/characters/géronte_circle.png
   bio:            "Père de Léandre."
-  bio:            "Père de Léandre. Géronte incarne le personnage du vieux avare, tétu et sévère dans les pièces comiques de l'époque. \"Géron\"  en ancien grec signifie directement  \"viellard.\" https://fr.wikipedia.org/wiki/G%C3%A9ronte"
+  long_bio:       "Père de Léandre. Géronte incarne le personnage du vieux avare, tétu et sévère dans les pièces comiques de l'époque. <br />\"Géron\"  en ancien grec signifie directement  \"vieillard.\" <a href='https://fr.wikipedia.org/wiki/G%C3%A9ronte'>Wikipedia</a>  
+  "
 
 - name:           Argante
   avatar:         /assets/images/fourberies-scapin/characters/argante_circle.png
   bio:            "Père d'Octave. "
+  long_bio:       "Père d'Octave, Argante est un homme colérique mais avec un fond sympathique. "
+
+- name:           Léandre
+  avatar:         /assets/images/fourberies-scapin/characters/léandre_circle.png
+  bio:            "Fils de Géronte, amoureux de Zerbinette, et maître de Scapin."
 
 - name:           Octave
   avatar:         /assets/images/fourberies-scapin/characters/octave_circle.png
   bio:            "Fils d'Argante, et marié depuis peu avec Hyacinthe en cachette de son père."
 
-- name:           Léandre
-  avatar:         /assets/images/fourberies-scapin/characters/léandre_circle.png
-  bio:            "Fils de Géronte et amoureux de Zerbinette, Léandre est aussi le maître de Scapin."
-
 - name:           Sylvestre
   avatar:         /assets/images/fourberies-scapin/characters/sylvestre_circle.png
   bio:            "Valet d'Octave."
+  long_bio:       "Valet d'Octave. Sylvestre est un ancien galérien comme Scapin pour qui il éprouve une réelle admiration."
 
 - name:           Zerbinette
   avatar:         /assets/images/fourberies-scapin/characters/zerbinette_circle.png
-  bio:            "Amoureuse d'Octave et fille perdue d'Argante. Elle joue le rôle d'une bohémienne (égyptienne)"
+  bio:            "Amoureuse d'Octave et fille perdue d'Argante."
+  long_bio:       "Amoureuse d'Octave et fille perdue d'Argante. Elle joue le rôle d'une bohémienne (égyptienne). Elle rit et se moque de Géronte."
 
 - name:           Hyacinte
   avatar:         /assets/images/fourberies-scapin/characters/hyacinte_circle.png
-  bio:            "Hyacinthe est récemment mariée à Léandre. Elle est pauvre. Aussi fille de Géronte ce qu'on apprends à la fin."
+  bio:            "Épouse de Léandre et fille perdue de Géronte"
+  long_bio:       "Hyacinthe est mariée à Léandre. Fille pauvre qui pleure autant que Zerbinette rit. On apprends à la fin qu'elle est aussi la fille de Géronte."
 
 - name:           Carle
   avatar:         /assets/images/fourberies-scapin/characters/carle_circle.png
