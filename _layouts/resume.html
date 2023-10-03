@@ -22,7 +22,7 @@ layout: default
     <div class="col-md-10 main-loop" style="margin-right: 2.2rem">
 
         <h2 class="font-weight-bold spanborder"><span>Résumé scène par scène</span></h2>
-        <p>Les scènes <span class="text-danger">importantes</span> sont entourées de <span class="text-danger">**</span>.</p>
+        <!-- <p>Les scènes <span class="text-danger">importantes</span> sont entourées de <span class="text-danger">**</span>.</p> -->
 
             {% for post in site.posts reversed %}
                 {% assign scene_play = post.categories | first  %}
@@ -32,7 +32,7 @@ layout: default
                     <span>
                         {% assign tag = post.tags | first %}
                         {% if tag  == 'featured'  %}
-                            ** <a href="{{site.baseurl}}{{ post.url }}" class="text-danger">{{ post.location }}</a> ** 
+                            <a href="{{site.baseurl}}{{ post.url }}" class="text-danger" ><strong>{{ post.location }}</strong></a>
 
                         {% else %}
                             <a href="{{site.baseurl}}{{ post.url }}" class="text-dark">{{ post.location }}</a>
