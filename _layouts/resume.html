@@ -22,34 +22,46 @@ layout: default
     <div class="col-md-10 main-loop" style="margin-right: 2.2rem">
 
         <h2 class="font-weight-bold spanborder"><span>Résumé scène par scène</span></h2>
-        <!-- <p>Les scènes <span class="text-danger">importantes</span> sont entourées de <span class="text-danger">**</span>.</p> -->
-
+            <ul class = "list-inline">
+            {% assign current_acte = "0" %}
             {% for post in site.posts reversed %}
                 {% assign scene_play = post.categories | first  %}
                 {% if scene_play == page.play  %}
                     {% if post.summary  %}
+                        {% if current_acte != post.acte  %}
+                            {% assign current_acte =  post.acte  %}
+                            </ul>
+                            <h3 class = "spanborder">
+                                Acte {{ current_acte }}
+                            </h3>
+
+                            <ul class = "list-inline">
+
+
+                        {% endif %}
+
                     <li class="mb-4">
                     <span>
                         {% assign tag = post.tags | first %}
                         {% if tag  == 'featured'  %}
-                            <a href="{{site.baseurl}}{{ post.url }}" class="text-danger" ><strong>{{ post.location }}</strong></a>
+                            <a href="{{site.baseurl}}{{ post.url }}" class="text-danger" ><strong>Scène {{ post.scene }}</strong></a>
 
                         {% else %}
-                            <a href="{{site.baseurl}}{{ post.url }}" class="text-dark">{{ post.location }}</a>
+                            <a href="{{site.baseurl}}{{ post.url }}" class="text-dark">Scène {{ post.scene }}</a>
                         {% endif %}
                         <span class="d-block text-muted">
                             <span class="catlist">
-                                {{ post.summary  }}
+                                {{ post.summary }}
                             <span class="sep">, </span>
 
                             </span>
                         </span>
                     </span>
                     </li>
-                {% endif %}
+                    {% endif %}
                 {% endif %}
             {% endfor %}
-        </ol>
+        </ul>
     </div>
 
 

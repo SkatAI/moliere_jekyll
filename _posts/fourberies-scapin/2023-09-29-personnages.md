@@ -12,25 +12,29 @@ play: "fourberies-scapin"
 # Scapin
 
 
-Scapin, est un personnage complexe dont la  motivation reste un mystère. 
-
+Scapin est un personnage complexe. 
 
 - On apprend qu'il a un passé de criminel. Il a passé 3 ans dans les galères. 
 - Il avoue à Léandre l'avoir battu et volé. 
-- Il insiste pour se venger de l'affront de Géronte en allant jusqu'à le battre violemment. 
+- Il insiste pour se venger de Géronte en allant jusqu'à le battre violemment. 
 - Il est résolu et n'a pas peur de prendre des risques
+
 
 Sa sagacité et son ingéniosité lui permettent de tromper les deux pères et d'aider leur fils. Il est présenté comme un serviteur rusé et sûrement sympathique pour la foule des spectateurs. 
 
+Mais sa motivation reste un mystère. 
+
 Plusieurs répliques définissent son caractère
 
-- 3.9.713 Les menaces ne m’ont jamais fait mal ; et ce sont des nuées qui passent bien loin sur nos têtes. 
 
-- 1.7.227 Va, va, nous partagerons les périls en frères ; et trois ans de galère de plus ou de moins, ne sont pas pour arrêter un noble cœur. 
+- [Acte 1, scène 2](/fourberies-scapin/acte_1_scene_4/#v40) <br /> &laquo; <em> J’ai sans doute reçu du ciel un génie assez beau </em> &raquo;
+- [Acte 3, scène 9](/fourberies-scapin/acte_3_scene_9/#v713) <br /> &laquo; <em> Les menaces ne m’ont jamais fait mal ; et ce sont des nuées qui passent bien loin sur nos têtes. </em> &raquo;
 
-- 3.1.601 J’ai dans la tête certaine petite vengeance dont je vais goûter le plaisir. 
+- [Acte 1, scène 7](/fourberies-scapin/acte_1_scene_7/#v227) <br /> &laquo; <em> Va, va, nous partagerons les périls en frères ; et trois ans de galère de plus ou de moins, ne sont pas pour arrêter un noble cœur. </em> &raquo;
 
-- 3.1.611 Ces sortes de périls ne m’ont jamais arrêté; et je hais ces cœurs pusillanimes qui, pour trop prévoir les suites des choses, n’osent rien entreprendre. 
+- [Acte 3, scène 1](/fourberies-scapin/acte_3_scene_1/#v601) <br /> &laquo; <em> J’ai dans la tête certaine petite vengeance dont je vais goûter le plaisir. </em> &raquo;
+
+- [Acte 3, scène 1](/fourberies-scapin/acte_3_scene_1/#v611) <br /> &laquo; <em> Ces sortes de périls ne m’ont jamais arrêté; et je hais ces cœurs pusillanimes qui, pour trop prévoir les suites des choses, n’osent rien entreprendre. </em> &raquo;
 
 # Resources
 
