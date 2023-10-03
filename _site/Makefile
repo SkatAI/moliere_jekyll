@@ -12,9 +12,12 @@ help:
 	$(call find.functions)
 .PHONY: help
 
-.PHONY: build_local
+.PHONY: jekyll_build_local
 jekyll_build_local:
-# 	JEKYLL_ENV=production bundle exec jekyll build
+	JEKYLL_ENV=production bundle exec jekyll build
+
+.PHONY: jekyll_build_watch
+jekyll_build_watch:
 	JEKYLL_ENV=production bundle exec jekyll build --watch
 
 .PHONY: serve_local
