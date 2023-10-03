@@ -12,6 +12,57 @@ play: "medecin-malgre-lui"
 redirect_from:
   - /mml_acte_1_scene_4/
   - /mml_acte_2_scene_1/
+  - /mml_acte_1_scene_4/
+  - /mml_acte_2_scene_1/
+  - /mml_acte_1_scene_4
+  - /mml_acte_3_scene_6/
+  - /mml_acte_2_scene_2/
+  - http://moliere.love/mml_acte_1_scene_4/
+  - /mml_acte_2_scene_1
+  - http://moliere.love/mml_acte_2_scene_1/
+  - /mml_acte_2_scene_3/
+  - /mml_acte_1_scene_3/
+  - /mml_acte_1_scene_2/
+  - /mml_acte_3_scene_10/
+  - /mml_acte_2_scene_5/
+  - /mml_acte_1_scene_1/
+  - /mml_acte_1_scene_5/
+  - /mml_acte_2_scene_4/
+  - /mml_acte_3_scene_1/
+  - /mml_acte_3_scene_4/
+  - /mml_acte_3_scene_7/
+  - /mml_acte_3_scene_5/
+  - /mml_acte_1_scene_5
+  - /mml_acte_3_scene_9
+  - /mml_acte_3_scene_5
+  - /mml_acte_2_scene_3
+  - /mml_acte_3_scene_6
+  - /mml_acte_3_scene_4
+  - /mml_acte_3_scene_10
+  - /mml_acte_1_scene_2
+  - /mml_acte_3_scene_7
+  - /mml_acte_1_scene_3
+  - http://moliere.love/mml_acte_3_scene_5/
+  - http://moliere.love/mml_acte_2_scene_3/
+  - http://moliere.love/mml_acte_3_scene_6/
+  - /mml_acte_3_scene_1
+  - http://moliere.love/mml_acte_1_scene_3/
+  - http://moliere.love/mml_acte_1_scene_2/
+  - http://moliere.love/mml_acte_3_scene_4/
+  - /mml_acte_2_scene_4
+  - /mml_acte_1_scene_1
+  - http://moliere.love/mml_acte_2_scene_4/
+  - http://moliere.love/mml_acte_3_scene_7/
+  - http://moliere.love/mml_acte_3_scene_10/
+  - http://moliere.love/mml_acte_1_scene_1/
+  - http://moliere.love/mml_acte_3_scene_1/
+  - /mml_acte_2_scene_5
+  - /mml_acte_3_scene_11
+  - http://moliere.love/mml_acte_2_scene_5/
+  - /mml_acte_3_scene_2
+  - /mml_acte_2_scene_2
+  - http://moliere.love/mml_acte_2_scene_2/
+
 
 summary: "<a href='/medecin-malgre-lui/acte_1_scene_1/'>Acte I</a>: Sganarelle se dispute avec sa femme Martine et lui donne des coups de batons.
 Fachée, Martine promet de se venger. Entre temps, Valère et Lucas cherchent un médecin pour Lucinde, la fille de leur maître Géronde. Martine, en profite pour faire passer Sganarelle pour un grand médecin. Quand Sganarelle revient, les valets le forçent à admettre qu'il est médecin en lui donnant des coups de batons.
