@@ -21,7 +21,7 @@
 
 - name:           Octave
   avatar:         /assets/images/fourberies-scapin/characters/octave_circle.png
-  bio:            "Fils d'Argante, et marié depuis peu avec Hyacinthe en cachette de son père."
+  bio:            "Fils d'Argante, et marié depuis peu avec Hyacinte en cachette de son père."
 
 - name:           Sylvestre
   avatar:         /assets/images/fourberies-scapin/characters/sylvestre_circle.png
@@ -36,7 +36,7 @@
 - name:           Hyacinte
   avatar:         /assets/images/fourberies-scapin/characters/hyacinte_circle.png
   bio:            "Épouse de Léandre et fille perdue de Géronte"
-  long_bio:       "Hyacinthe est mariée à Léandre. Fille pauvre qui pleure autant que Zerbinette rit. On apprends à la fin qu'elle est aussi la fille de Géronte."
+  long_bio:       "Hyacinte est mariée à Léandre. Fille pauvre qui pleure autant que Zerbinette rit. On apprends à la fin qu'elle est aussi la fille de Géronte."
 
 - name:           Carle
   avatar:         /assets/images/fourberies-scapin/characters/carle_circle.png
@@ -44,4 +44,4 @@
 
 - name:           Nérine
   avatar:         /assets/images/fourberies-scapin/characters/nérine_circle.png
-  bio:            "Nourrice qui a élevé Hyacinthe."
+  bio:            "Nourrice qui a élevé Hyacinte."
