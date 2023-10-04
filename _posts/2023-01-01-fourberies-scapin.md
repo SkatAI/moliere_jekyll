@@ -6,7 +6,7 @@ title: "Personnages, résumé et principales scènes - Les Fourberies de Scapin"
 page_title: "Les Fourberies de Scapin"
 author: moliere
 categories: [ ]
-image: assets/images/avare/fourberies-scapin.png
+image: assets/images/fourberies-scapin/fourberies-scapin.png
 tags: [sticky]
 play: "fourberies-scapin"
 summary: "
