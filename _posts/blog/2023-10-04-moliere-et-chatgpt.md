@@ -12,7 +12,6 @@ image: assets/images/blog/moliere_steampunk_cyborg.png
 
 _Nous avons utilisé GPT4 pour générer des versions modernisées des œuvres de Molière. Une démarche de démocratisation qui vise à faciliter l'accès à ces œuvres omniprésentes dans le cursus scolaire français alors que le français vernaculaire évolue rapidement. En simplifiant la structure des phrases, en réduisant la longueur des répliques, en modernisant le vocabulaire nous obtenons des versions simplifiées tout en maintenant l'intégrité des œuvres originales._ 
 
-
 Les modèles de langues LLMs de type chatGPT ont en quelques mois chamboulé l'apprentissage et l'enseignement. 
 
 C'est chose connue, les LLMs hallucinent. Un LLM ne connaît pas l'objet dont il s'occupe. Le modèle peut écrire une recette de cuisine mais n'a jamais goûté de poulet. 
@@ -124,6 +123,7 @@ Par exemple:
 ou 
 
     Écrit ce texte en français en style simple et concis: 
+
     texte:
     {texte}
 
