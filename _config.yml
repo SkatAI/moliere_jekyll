@@ -1,5 +1,5 @@
 # Site
-name: 'Moliere.love'
+name: 'Moliere en français moderne'
 description: 'Les pièces de Molière en français moderne'
 tagline: 'Les pièces de Molière en français moderne'
 logo: 'assets/images/logo.png'
@@ -32,7 +32,7 @@ authors:
       name:           Alexis
       site:           https://alexisperrier.com
       avatar:         assets/images/alexis.png
-      bio:            "Alexis, apprenti sorcier"
+      bio:            "Alexis Perrier, apprenti sorcier"
       twitter:        https://twitter.com/alexip
 
 
