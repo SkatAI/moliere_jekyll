@@ -3,99 +3,87 @@ layout: default
 ---
 {% assign play = page.categories | first  %}
 
-{% if play == 'medecin-malgre-lui' %}
-	{% assign acte_scenes = site.data.medecin-malgre-lui | where: "acte", page.acte %}
-	{% assign structure = site.data.structure-medecin-malgre-lui  %}
+{% if play == 'le-medecin-malgre-lui' %}
+	{% assign acte_scenes = site.data.MML.le-medecin-malgre-lui | where: "acte", page.acte %}
+	{% assign structure = site.data.MML.structure-le-medecin-malgre-lui  %}
+	{% assign personnages = site.data.MML.personnages-le-medecin-malgre-lui %}
 
-{% elsif play == 'avare' %}
-	{% assign acte_scenes = site.data.avare | where: "acte", page.acte %}
-	{% assign structure = site.data.structure-avare  %}
+{% elsif play == 'l-avare' %}
+	{% assign acte_scenes = site.data.AVR.l-avare | where: "acte", page.acte %}
+	{% assign structure = site.data.AVR.structure-l-avare  %}
+	{% assign personnages = site.data.AVR.personnages-l-avare %}
 
-{% elsif play == 'fourberies-scapin' %}
-	{% assign acte_scenes = site.data.fourberies-scapin | where: "acte", page.acte %}
-	{% assign structure = site.data.structure-fourberies-scapin  %}
+{% elsif play == 'les-fourberies-de-scapin' %}
+	{% assign acte_scenes = site.data.FSC.les-fourberies-de-scapin | where: "acte", page.acte %}
+	{% assign structure = site.data.FSC.structure-les-fourberies-de-scapin  %}
+	{% assign personnages = site.data.FSC.personnages-les-fourberies-de-scapin %}
 
 {% endif %}
 
 {% assign verses = acte_scenes | where: "scene", page.scene %}
 
-<div class="container">
-<div class="jumbotron jumbotron-fluid mb-3 pl-0 pt-0 pb-0 bg-white position-relative">
-		<div class="h-100 tofront">
-			<div class="row justify-content-between" >
-				<div class="col-md-12  pr-0 pr-md-4 pt-4 pb-4 align-self-center">
-					<h1 class="display-4 mb-4 article-headline text-primary">{{ page.page_title }}<br /><span class='text-secondary'>{{page.location}}</span></h1>
+<div class="container-lg " >
+			<div class="row col-md-12" >
+					{% include pagination.html %}
 				</div>
+	<div style = "border: 1px dashed #AAA; background-color: #FEE;">
+			<div class="row col-md-12  pr-0 pr-md-4 pb-4 pt-4" >
+
+					<h1 class=" text-primary pl-2" ><a href="/{{play}}/" title='{{page.page_title}}'>{{ page.page_title }}</a> -  
+						<span class='text-secondary'>{{page.location}}</span>
+					</h1>
 			</div>
 
-			<div class="col-md-12 ">
-			<div class="row justify-content-center" >
-					<div class="align-self-start" style="margin-bottom:3%" >
-						{% include pagination.html %}
-					</div>
+			<div class="row ">
+				<div class = "col-md-1 " >
 				</div>
-			</div>
 
-			<div class="row {% if page.image %} justify-content-between {% else %} justify-content-center {% endif %}">
+				<div class="col-md-5  s  pr-0 pr-md-4 pb-4"  >
 
-				<!-- <div class="col-md-6  pr-0 pr-md-4 pt-4 pb-4 "  style = "margin:0px; padding:0px; border: dashed green"> -->
-				<div class="col-md-6  pr-0 pr-md-4 pb-4"  >
-					<div class="align-self-center" >
-
-						<!-- navigation -->
-
-						<!-- summary -->
-						<div class="d-flex align-items-center">
-	                        {% if page.summary %}
-								<p class ="scene-summary text-muted" > {{ page.summary }} </p>
-	                        {% endif %}
+						<div class="align-self-center" style = "">
+							<!-- summary -->
+							<!-- <h4>Résumé</h4> -->
+							<h4  class="text-dark" style="margin-left: -1rem; ">Résumé</h4>
+	                    	{% if page.summary %}
+								<p class ="scene-summary2 text-muted" > {{ page.summary }} </p>
+							{% endif %}
 						</div>
-					</div>
+				</div>
+				<div class = "col-md-1 " >
+				</div>
 
-					<!-- character vignette -->
-					<!-- <div class="d-flex align-items-center" > -->
-					<div class="d-flex  align-self-end" >
-                        {% if page.personnages %}
-						<div class="scene-character-vignettes">
-						{% for character_name in page.personnages %}
-	  						<div class="character-vignette">
-								<img src="/assets/images/{{play}}/characters/{{character_name  | downcase | replace: ' ', '_'}}_circle.png" alt="{{character_name}}" style = "width: 120px; height: 120px; padding: 10px; ">
-								<div style="text-align: center">
-									{{character_name}}
+				<div class="col-md-5 pr-0 ">
+	 						{% if page.personnages %}
+								<div class="scene-character-vignettes">
+								{% for character_name in page.personnages %}
+									{% assign char = personnages | where: "name", character_name | first %}
+			  						<div class="character-vignette">
+										<img src="{{char.avatar}}" alt="{{character_name}}" style = "width: 120px; height: 120px; padding: 10px; ">
+										<div style="text-align: center">
+											{{character_name}}
+										</div>
+									</div>
+								{% endfor %}
 								</div>
-							</div>
-						{% endfor %}
-						</div>
-                        {% endif %}
-					</div>
-
+	                        {% endif %}
 				</div>
-
-				{% if page.image %}
-				<div class="col-md-6 pr-0 align-self-right">
-					<img class="rounded" src="/{{ page.image }}" alt="{{ page.page_title }} {{page.location}}" style = "width: 500px; height: 500px;  ">
-				</div>
-				{% endif %}
 
 			</div>
-
-
 		</div>
-	</div>
+
 </div>
 
 
 
 <div class="container-lg pt-4 pb-4">
 	<div class="row justify-content-center" >
-
-
-		<div class="col-md-10 col-lg-10" >
-			<div class="row justify-content-center" >
-				<div class="col-md-1" style = "border-bottom: 4px double #ccc;   margin: 4rem; width: 20%;">
+			<div class="row mt-12 justify-content-center" >
+				<div class="col-md-8 " style = "border-bottom: 4px double #ccc;  margin: 2rem;width: 20%;">
 				</div>
 			</div>
 
+
+		<div class="col-md-12 col-lg-12" >
 			<div class="row justify-content-left" >
 				<div class = "col-md-1" >
 				</div>
@@ -107,7 +95,7 @@ layout: default
 				<div class = "col-md-1 align-self-center" >
 				</div>
 
-				<div class="col-md-5 justify-content-right font-weight-bold text-muted font-italic" >
+				<div class="col-md-5 justify-content-right font-weight-bold text-muted font-italic pr-4" >
 				<h5 style=" text-align:right;   ">
 					Version Originale
 				</h5>
@@ -118,14 +106,14 @@ layout: default
 			{% for verse in verses %}
 
 			<div class="row justify-content-left" style="margin-top: 1rem" >
-				<div class = "col-md-1 text-gray small" >
+				<div class = "col-md-1 text-gray small " >
 					<a id='v{{verse.verse_id}}'>
 					{{verse.verse_id}}
 					</a>
 				</div>
 
 				<div class = "col-md-8" >
-				<span  class="font-weight-bold text-dark" style="margin-left: -1rem; font-family: Lora, sans-serif; ">
+				<span  class="font-weight-bold text-success" style="margin-left: -1rem; ">
 				{{ verse.char }}
 				</span>
 				</div>
@@ -134,14 +122,14 @@ layout: default
 			<div class="row justify-content-left"  >
 				<div class = "col-md-1" >
 				</div>
-				<div class="col-md-5 justify-content-left text-modern" >
+				<div class="col-md-5 justify-content-left text-modern2" >
 				{{ verse.modern }}
 				</div>
 				<div class = "col-md-1 align-self-center" >
 				<div  style=" border-right: 1px dashed #BBB; height: 1rem;">
 				</div>
 				</div>
-				<div class="col-md-5 justify-content-right text-original">
+				<div class="col-md-5 justify-content-right text-original pr-4">
 				{{ verse.text }}
 				</div>
 			</div>
@@ -177,13 +165,12 @@ layout: default
 					</div>
 
 					<!-- Next scene / acte -->
-					<!-- <div class="col-md-3 pr-0 pr-md-4 pt-4 pb-4 justify-content-end "> -->
 					<div class="col-md-3  align-self-center" >
 					    {% if page.scene < scenes_array.size  %}
-					        <a class="page-link btn btn-lg btn-primary" href="/{{page.categories}}/acte_{{page.acte}}_scene_{{page.scene | plus: 1}}/">Scène suivante</a>
+					        <a class="page-link btn btn-lg btn-primary" href="/{{page.categories}}/acte-{{page.acte}}-scene-{{page.scene | plus: 1}}/">Scène suivante</a>
 					    {% else %}
 					        {% if page.acte < actes_array.size  %}
-					            <a class="next page-link btn btn-lg btn-primary" href="/{{page.categories}}/acte_{{page.acte | plus: 1}}_scene_1/">
+					            <a class="next page-link btn btn-lg btn-primary" href="/{{page.categories}}/acte-{{page.acte | plus: 1}}-scene-1/">
 					                Acte suivant</a>
 
 					        {% endif %}

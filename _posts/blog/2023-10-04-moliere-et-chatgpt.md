@@ -7,7 +7,7 @@ excerpt: "Nous avons utilisé GPT4 pour générer des versions modernisées des 
 author: alexis
 categories: [blog]
 tags: []
-image: assets/images/blog/moliere_steampunk_cyborg.png
+image: assets/images/blog/moliere-steampunk-cyborg.png
 ---
 
 _Nous avons utilisé GPT4 pour générer des versions modernisées des œuvres de Molière. Une démarche de démocratisation qui vise à faciliter l'accès à ces œuvres omniprésentes dans le cursus scolaire français alors que le français vernaculaire évolue rapidement. En simplifiant la structure des phrases, en réduisant la longueur des répliques, en modernisant le vocabulaire nous obtenons des versions simplifiées tout en maintenant l'intégrité des œuvres originales._ 
@@ -16,7 +16,7 @@ Les modèles de langues LLMs de type chatGPT ont en quelques mois chamboulé l'a
 
 C'est chose connue, les LLMs hallucinent. Un LLM ne connaît pas l'objet dont il s'occupe. Le modèle peut écrire une recette de cuisine mais n'a jamais goûté de poulet. 
 
-Quand on demande par exemple à chatGPT de résumer [les Fourberies de Scapin](/fourberies-scapin/), on obtient un texte certes inventif mais fondamentalement faux, avec semble-t-il des morceaux du [Médecin Malgré Lui](/le-medecin-malgre-lui/). 
+Quand on demande par exemple à chatGPT de résumer [les Fourberies de Scapin](/les-fourberies-de-scapin/), on obtient un texte certes inventif mais fondamentalement faux, avec semble-t-il des morceaux du [Médecin Malgré Lui](/le-medecin-malgre-lui/). 
 
 _Scapin se tient debout, au milieu de la cour, devant une grande caisse en bois, prétendant être un « médecin » ou un « sorcier » capable de guérir les maux des amoureux._
 
@@ -134,7 +134,7 @@ où le ```{texte}``` est remplacé par une réplique, la scène entière ou un e
 Traduire réplique par réplique, entraîne souvent **une perte de sens** car le modèle n'a pas connaissance du contexte.
 ou un résultat sous une **forme narrative**: Géronte parle à son fils et dit ceci au lieu du dialogue. Géronte: <la réplique>
 
-A contrario, soumettre chaque scène dans son intégralité entraîne une **réduction du nombre de répliques** dans la version traduite. On se heurte là à une des particularités des textes de Molière. Les dialogues **ping pong**, constitués par un échange rapide entre 2 personnages qui répètent les mêmes lignes. Par exemple dans [l'Acte II scène 4](/medecin-malgre-lui/acte_2_scene_4/#v411) du médecin malgré lui
+A contrario, soumettre chaque scène dans son intégralité entraîne une **réduction du nombre de répliques** dans la version traduite. On se heurte là à une des particularités des textes de Molière. Les dialogues **ping pong**, constitués par un échange rapide entre 2 personnages qui répètent les mêmes lignes. Par exemple dans [l'Acte II scène 4](/le-medecin-malgre-lui/acte-2-scene-4/#v411) du médecin malgré lui
 
 
     GÉRONTE: Vous donner de l'argent, Monsieur.
@@ -158,16 +158,16 @@ Nous avons finalement opté pour un juste milieu entre la traduction réplique �
 
 Par contre, cela implique de relire les différentes versions ainsi obtenues afin de pouvoir sélectionner pour chaque réplique celle qui sera la meilleure au sen évoqué précédemment. Il y a une dose de subjectivité dans ce processus de sélection qui redevient alors un travail de relecture et d'édition classique. 
 
-Au final, pour la pièce [les Fourberies de Scapin](/fourberies-scapin/) (771 répliques), nous avons gardé ⅓ (232 répliques) dans leur version originale, avons écrit manuellement 47 répliques (6%). Les 2 tiers restants étant à part égale le fait de GPT 3.5 (224) et GPT 4 (268). 
+Au final, pour la pièce [les Fourberies de Scapin](/les-fourberies-de-scapin/) (771 répliques), nous avons gardé ⅓ (232 répliques) dans leur version originale, avons écrit manuellement 47 répliques (6%). Les 2 tiers restants étant à part égale le fait de GPT 3.5 (224) et GPT 4 (268). 
 
 ## Résultat
 
 On obtient une version moderne des textes qui coche tous les objectifs precedemment enoncés: simplification et raccourcissement des phrases, rafraîchissement du vocabulaire, des tournures et des styles, tutoiement à la place du vouvoiement, tout en gardant le sens et l'équivalence 1-1.
 
 Les pieces traduites sont pour l'instant
-- [les fourberies de scapin](/fourberies-scapin/acte_1_scene_1/)
-- [le médecin malgré lui](/medecin-malgre-lui/acte_1_scene_1/)
-- [l'avare](/avare/acte_1_scene_1/)
+- [les fourberies de scapin](/les-fourberies-de-scapin/acte-1-scene-1/)
+- [le médecin malgré lui](/le-medecin-malgre-lui/acte-1-scene-1/)
+- [l'avare](/l-avare/acte-1-scene-1/)
 
 Les textes sont affichés en mode bilingue, avec le texte revisité côte à côte de l'original offrant ainsi la possibilité de comparer et de lire la version moderne sans toutefois perdre la version originale dans ce qu'elle a de rythmé et de drôle. 
 

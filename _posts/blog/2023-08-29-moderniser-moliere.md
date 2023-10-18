@@ -29,11 +29,11 @@ Ma boussole évolue au fil des pièces. Mais les grands principes sont les suiva
 - Garder le sens et conserver la structure de dialogues
 - Ne pas simplifier le vocabulaire contemporain mais remplacer les mots désuets par leur synonyme moderne: <em>apothicaire</em> devient <em>pharmacien<em>.
 - Simplifier les tournures des phrases.
-    - par exemple: "<em>Je suis bien aise de vous trouver seule, ma soeur ; et je brûlais de vous parler, pour m'ouvrir à vous d'un secret.</em>" [L'avare, acte 1, scène 2](https://moliere.love/avare/acte_1_scene_2/) devient: "<em>Je suis content de te trouver seule, ma sœur. J'ai un secret à te confier.</em>".
+    - par exemple: "<em>Je suis bien aise de vous trouver seule, ma soeur ; et je brûlais de vous parler, pour m'ouvrir à vous d'un secret.</em>" [L'avare, acte 1, scène 2](https://moliere.love/l-avare/acte-1-scene-2/) devient: "<em>Je suis content de te trouver seule, ma sœur. J'ai un secret à te confier.</em>".
 
 - Raccourcir les tirades trop longues.
     - N'est il pas plus aisé de lire: "<em>Pourquoi cette tristesse, Élise, après m'avoir assuré de ton amour ? Je te vois soupirer, est-ce du regret de m'avoir rendu heureux ? Regrettes-tu notre engagement ? </em>"
-    - plutôt que: "<em>Hé quoi ! charmante Élise, vous devenez mélancolique, après les obligeantes assurances que vous avez eu la bonté de me donner de votre foi ? Je vous vois soupirer, hélas ! au milieu de ma joie ! Est-ce du regret, dites-moi, de m'avoir fait heureux ? et vous repentez-vous de cet engagement où mes feux ont pu vous contraindre ? </em> " [L'avare, acte 1, scène 1](https://moliere.love/avare/acte_1_scene_1/)
+    - plutôt que: "<em>Hé quoi ! charmante Élise, vous devenez mélancolique, après les obligeantes assurances que vous avez eu la bonté de me donner de votre foi ? Je vous vois soupirer, hélas ! au milieu de ma joie ! Est-ce du regret, dites-moi, de m'avoir fait heureux ? et vous repentez-vous de cet engagement où mes feux ont pu vous contraindre ? </em> " [L'avare, acte 1, scène 1](https://moliere.love/l-avare/acte-1-scene-1/)
 
 Assurément, on y perd.
 

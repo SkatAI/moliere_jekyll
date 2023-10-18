@@ -1,12 +1,12 @@
 ---
 layout: default
 ---
-{% if page.play == 'medecin-malgre-lui' %}
-    {% assign personnages = site.data.personnages-medecin-malgre-lui %}
-{% elsif page.play == 'avare' %}
-    {% assign personnages = site.data.personnages-avare %}
-{% elsif page.play == 'fourberies-scapin' %}
-    {% assign personnages = site.data.personnages-fourberies-scapin %}
+{% if page.play == 'le-medecin-malgre-lui' %}
+    {% assign personnages = site.data.MML.personnages-le-medecin-malgre-lui %}
+{% elsif page.play == 'l-avare' %}
+    {% assign personnages = site.data.AVR.personnages-l-avare %}
+{% elsif page.play == 'les-fourberies-de-scapin' %}
+    {% assign personnages = site.data.FSC.personnages-les-fourberies-de-scapin %}
 {% else %}
     {% assign personnages = play %}
 {% endif %}

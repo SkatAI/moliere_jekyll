@@ -1,7 +1,7 @@
 # Site
 name: 'Moliere en français moderne'
-description: 'Les pièces de Molière en français moderne'
-tagline: 'Les pièces de Molière en français moderne'
+# description: 'Les pièces de Molière en français moderne'
+tagline: 'en français moderne'
 logo: 'assets/images/logo.png'
 favicon: 'assets/images/favicon.ico'
 url: 'https://moliere.love'
@@ -24,7 +24,7 @@ authors:
     moliere:
       name:           Molière
       site:           https://moliere.love
-      avatar:         assets/images/medecin-malgre-lui/characters/moliere_circle.png
+      avatar:         assets/images/le-medecin-malgre-lui/characters/moliere-circle.png
       bio:            "Molière, l'as du théâtre du XVIIe siècle!"
       email:          jean-baptiste@moliere.love
       twitter:        https://twitter.com/moliere_love
@@ -46,7 +46,7 @@ defaults:
     values:
       layout: post
       author: moliere
-      avatar: /assets/images/characters/sganarelle_circle.png
+      avatar: /assets/images/characters/sganarelle-circle.png
 
   # all pages
   - scope:

@@ -2,9 +2,9 @@
 
 requires
 
-- Structure: ./production/FSC/structure-fourberies-scapin.yml
-- Play: ./production/FSC/fourberies-scapin.json
-- Personnages: ./production/FSC/personnages-fourberies-scapin.yml
+- Structure: ./production/FSC/structure-les-fourberies-de-scapin.yml
+- Play: ./production/FSC/les-fourberies-de-scapin.json
+- Personnages: ./production/FSC/personnages-les-fourberies-de-scapin.yml
 
 ## Files to edit
 
