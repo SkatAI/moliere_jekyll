@@ -11,109 +11,50 @@ layout: default
     {% assign personnages = play %}
 {% endif %}
 
-<div class="container">
+<div class="container" >
 
 
     <!-- Begin post excerpts, let's highlight the first 4 posts on top -->
-    <div class="row remove-site-content-margin">
+    <div class="row ">
 
         <!-- latest post -->
-        <div class="col-md-12">
-        <div class="card border-0 mb-4 box-shadow"  >
 
-            <div class="card-body px-0 pb-0 d-flex flex-column align-items-center">
-                <div style=" margin-top: 2.2rem;">
-
-                <h1 style=" margin-bottom: 2.2rem;">
+            <div class="card-body px-0 mb-4 d-flex flex-column align-items-left">
+                <h1 class = "mb">
                 {{page.page_title}}
                 </h1>
-
-
-                {% if page.play == 'les-fourberies-de-scapin' %}
-                    <a href="{{site.baseurl}}/{{page.play}}/resume/" class="btn btn-lg btn-block btn-info" >Le résumé de la pièce</a>
-                    <a href="{{site.baseurl}}/{{page.play}}/personnages/" class="btn btn-lg btn-block  btn-danger" >Les personnages</a>
-                    <a href="{{site.baseurl}}/{{page.play}}/acte-1-scene-1/" class="btn btn-lg  btn-block btn-warning" >Lire la première scène</a>
-                {% else %}
-                <h2>
-                Résumé
-                </h2>
-
-                <div class = excerpt >
-                {{page.summary}}
-                </div>
-                
-                <a href="{{site.baseurl}}/{{page.play}}/acte-1-scene-1/" class="btn btn-warning" >Lire la première scène</a>
-                {% endif %}
-
-                </div>
             </div>
-        </div>
-        </div>
-
     </div>
 <!-- Sticky - add sticky tag to the post you want to highlight here - tags: [sticky] -->
 
 
 <!-- Begin post excerpts, let's highlight the first 4 posts on top -->
-<div class="row remove-site-content-margin">
+    <div class="row ">
 
-    <!-- latest post -->
-    <div class="col-md-6">
-    <div class="card border-0 mb-4 box-shadow"  >
+        <!-- latest post -->
+        <div class="col-md-6">
+            <div class="sticky-top sticky-top-offset"> 
+                <h2 class="font-weight-bold spanborder"><span>
+                Analyse
+                </span></h2>
 
-        <div class="card-body px-0 pb-0 d-flex flex-column align-items-center">
-            <div style=" margin-top: 2.2rem;">
+                <p class="excerpt" style="color: dark; text-align:left;">
+                    {{page.left_text}}
+                </p>
 
-            <h2 >
-            Analyse
-            </h2>
-            <p class="excerpt" style="color: dark; text-align:left;">
-                {{page.left_text}}
-            </p>
-            <a href="{{site.baseurl}}/{{page.play}}/acte-1-scene-1/" class="btn btn-warning">Lire la première scène</a>
+                <p class="excerpt" style="color: dark; text-align:left;">
+                    {{page.right_text}}
+                </p>
+
             </div>
         </div>
-    </div>
-    </div>
 
-    <div class="col-md-5">
-         <div class="card border-0 mb-4 box-shadow"  >
-
-            <div class="card-body px-0 pb-0 d-flex flex-column align-items-center">
-                <div style=" margin-top: 4.4rem;">
-        <p class="excerpt" style="color: dark; text-align:left;">
-            {{page.right_text}}
-        </p>
-
+        <div class="col-md-6">
+            {% include scenes-featured.html %}
         </div>
-    </div>
-    </div>
-    </div>
-
-</div>
-
-<!-- Now the rest of the posts with the usual loop but with an offset:4 on the first page so we can skeep the first 4 posts displayed above -->
-
-
-
-
-<div class="row mt-3" >
-
-    <div class="col-md-7 main-loop" style="margin-right: 2.2rem">
-
-        <h2 class="font-weight-bold spanborder"><span>Les Principaux Personnages</span></h2>
-
-        {% for char in personnages %}
-            {% include liste_personnages.html %}
-        {% endfor %}
 
     </div>
 
-    <div class="col-md-4">
-        {% include scenes-featured.html %}
-    </div>
-
-</div>
 
 
 </div>

@@ -7,7 +7,7 @@ excerpt: "Molière porte le fardeau d'être béatifié comme représentant absol
 author: alexis
 categories: [blog]
 tags: []
-image: assets/images/blog/moliere_as_a_greek_statue.png
+image: assets/images/blog/moliere-as-a-greek-statue.png
 ---
 # Molière, le plus grand
 

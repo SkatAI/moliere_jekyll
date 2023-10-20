@@ -7,7 +7,7 @@ excerpt: "Par solidarité avec mes camarades écoliers contemporains, je décide
 author: alexis
 categories: [blog ]
 tags: []
-image: assets/images/blog/french_school_boy_suffering_through_a_boring_lecture.png
+image: assets/images/blog/french-school-boy-suffering-through-a-boring-lecture.png
 ---
 
 J'ai découvert Molière à l'école, comme tous les français depuis de nombreuses générations. Et j'avoue qu'à l'époque, la chose me passe totalement au-dessus de la tête. Hormis un ennui profond suivi d'un rejet total, ces textes ne m'inspirent guère.

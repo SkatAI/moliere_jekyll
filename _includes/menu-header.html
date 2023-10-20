@@ -1,21 +1,30 @@
-<!--  Replace menu links here -->
+<ul class="navbar-nav mr-auto d-flex align-items-center nav-tabs">
+    <li class="nav-item">
 
-<li class="nav-item">
-<a class="nav-link" href="{{site.baseurl}}/l-avare/">L'Avare</a>
-</li>
+    {% assign cp = 'l-avare' %}    
+    <a class="nav-link  {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/">
+        L'Avare
+    </a>
+    </li>
 
-<li class="nav-item">
-<a class="nav-link" href="{{site.baseurl}}/le-medecin-malgre-lui/">Le Médecin Malgré Lui</a>
-</li>
+    {% assign cp = 'le-medecin-malgre-lui' %}    
+    <li class="nav-item">
+    <a class="nav-link {% if page.url contains cp %}active{% endif %} " href="{{site.baseurl}}/{{cp}}/">
+    Le Médecin Malgré Lui
+    </a>
+    </li>
+    {% assign cp = 'les-fourberies-de-scapin' %}    
+    <li class="nav-item">
+    <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/">Les Fourberies de Scapin</a>
+    </li>
 
-<li class="nav-item">
-<a class="nav-link" href="{{site.baseurl}}/les-fourberies-de-scapin/">Les Fourberies de Scapin</a>
-</li>
+    <li class="nav-item">
+    <a class="nav-link" href="{{site.baseurl}}/blog/moliere-et-chatgpt/">Molière ❤️ chatGPT</a>
+    </li>
 
-<li class="nav-item">
-<a class="nav-link" href="{{site.baseurl}}/blog/moliere-et-chatgpt/">Molière ❤️ chatGPT</a>
-</li>
+    {% assign cp = 'blog' %}    
+    <li class="nav-item">
+    <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/">Commentaires</a>
+    </li>
+</ul>
 
-<li class="nav-item">
-<a class="nav-link" href="{{site.baseurl}}/blog/index.html">Commentaires</a>
-</li>

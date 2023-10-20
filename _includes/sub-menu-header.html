@@ -1,0 +1,22 @@
+<nav id="MagicMenu2" class=" navbar navbar-expand-lg navbar-light bg-white " >
+<div class="container" >
+
+{% if ((page.url contains 'le-medecin-malgre-lui') 
+    or 
+    (page.url contains 'l-avare') 
+    or 
+    (page.url contains 'les-fourberies-de-scapin') ) 
+%}
+Aller à:
+    <ul class=" navbar-nav mr-auto d-flex align-items-center ">
+        <li class="nav-item"><a class="nav-link  {% if page.url contains 'acte-' %}active{% endif %}" href= "{{site.baseurl}}/{{page.play}}/acte-1-scene-1/"> La pièce en français moderne </a></li>
+        <li class="nav-item"><a class="nav-link {% if page.url contains 'resume' %}active{% endif %} " href= "{{site.baseurl}}/{{page.play}}/resume"> Le résumé </a></li>
+        <li class="nav-item"><a class="nav-link {% if page.url contains 'personnages' %}active{% endif %}" href= "{{site.baseurl}}/{{page.play}}/personnages"> 
+            Les personnages 
+    </a></li>
+        <li class="nav-item"><a class="nav-link" href= "{{site.baseurl}}/{{page.play}}/"> L'analyse </a></li>
+    </ul>
+{% endif %}
+</div>
+</nav>
+
