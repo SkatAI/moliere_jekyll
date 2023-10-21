@@ -7,131 +7,135 @@ layout: default
 {% if play == 'le-medecin-malgre-lui' %}
 	{% assign acte_scenes = site.data.MML.le-medecin-malgre-lui | where: "acte", page.acte %}
 	{% assign structure = site.data.MML.structure-le-medecin-malgre-lui  %}
-	<!-- {% assign personnages = site.data.MML.personnages-le-medecin-malgre-lui %} -->
 
 {% elsif play == 'l-avare' %}
 	{% assign acte_scenes = site.data.AVR.l-avare | where: "acte", page.acte %}
 	{% assign structure = site.data.AVR.structure-l-avare  %}
-	<!-- {% assign personnages = site.data.AVR.personnages-l-avare %} -->
 
 {% elsif play == 'les-fourberies-de-scapin' %}
 	{% assign acte_scenes = site.data.FSC.les-fourberies-de-scapin | where: "acte", page.acte %}
 	{% assign structure = site.data.FSC.structure-les-fourberies-de-scapin  %}
-	<!-- {% assign personnages = site.data.FSC.personnages-les-fourberies-de-scapin %} -->
 
 {% endif %}
 
 {% assign verses = acte_scenes | where: "scene", page.scene %}
 {% include load_personnages.html  %}
 
-<div class="container-lg " >
-			<div class="row col-md-12" >
-					{% include pagination.html %}
-				</div>
-	<div style = "border: 1px dashed #AAA; background-color: #FEE;">
-			<div class="row col-md-12  pr-0 pr-md-4 pb-4 pt-4" >
+<div class="container ">
+	<div class="row col-12" >
+		{% include pagination.html %}
+	</div>
+	   <div style = "background-color: #FEE;">
+       <div class="row col-12" >
+			<h1 class=" text-primary pt-4 pl-3" ><a href="/{{play}}/" title='{{page.page_title}}' class = 'text-primary'>{{ page.page_title }}</a> -  
+				<span >{{page.location}}</span>
+			</h1>
+		</div>
 
-					<h1 class=" text-primary pl-2" ><a href="/{{play}}/" title='{{page.page_title}}'>{{ page.page_title }}</a> -  
-						<span class='text-secondary'>{{page.location}}</span>
-					</h1>
+		<div class="row col-12 ">
+			<div class="col-md-6  pl-3"  >
+
+						<!-- <h4  class="text-dark pl-4" >Résumé</h4> -->
+                    	{% if page.summary %}
+							<p class ="scene-summary text-muted pl-3 mt-2 mb-2" > {{ page.summary }} </p>
+						{% endif %}
+			</div>
+			<div class = "col-md-1 " >
 			</div>
 
-			<div class="row ">
-				<div class = "col-md-1 " >
-				</div>
-
-				<div class="col-md-5  s  pr-0 pr-md-4 pb-4"  >
-
-						<div class="align-self-center" style = "">
-							<!-- summary -->
-							<!-- <h4>Résumé</h4> -->
-							<h4  class="text-dark" style="margin-left: -1rem; ">Résumé</h4>
-	                    	{% if page.summary %}
-								<p class ="scene-summary2 text-muted" > {{ page.summary }} </p>
-							{% endif %}
-						</div>
-				</div>
-				<div class = "col-md-1 " >
-				</div>
-
-				<div class="col-md-5 pr-0 ">
-	 						{% if page.personnages %}
-								<div class="scene-character-vignettes">
-								{% for character_name in page.personnages %}
-									{% assign char = personnages | where: "name", character_name | first %}
-			  						<div class="character-vignette">
-										<img src="{{char.avatar}}" alt="{{character_name}}" style = "width: 120px; height: 120px; padding: 10px; ">
-										<div style="text-align: center">
-											{{character_name}}
-										</div>
-									</div>
-								{% endfor %}
-								</div>
-	                        {% endif %}
-				</div>
-
+			<div class="col-md-5 mb-2 mt-2">
+				{% if page.personnages %}
+				    <div class="scene-character-vignettes">
+				    {% for character_name in page.personnages %}
+				       {% assign char = personnages | where: "name", character_name | first %}
+					   <div class = "w-100">
+                        {% capture thecycle %}{% cycle 'odd', 'even' %}{% endcapture %}
+                          {% if thecycle == 'even' %}
+                            <img src="{{char.avatar}}" alt="{{character_name}}" class=" float-left mr-3" style = "width: 80px;">
+                           <p class=' text-left mr-5 pl-5 character_name  text-success' style = "line-height: 1.10;    ">
+                           {{character_name}}
+                           <br />
+                           <span class='small text-left'>
+                           {{char.bio}}
+                            </span>
+                            </p>
+                            {% else %}
+                            <img src="{{char.avatar}}" alt="{{character_name}}" class="float-right ml-3"  style = "width: 80px;">
+                            <p class="text-right ml-5 pl-5 character_name text-success" style = "line-height: 1.10;    ">
+                           {{character_name}}
+                           <br />
+                           <span class='small text-right' >
+                           {{char.bio}}
+                            </span>
+                            </p>
+                          {% endif %}
+                        </div>
+				    {% endfor %}
+				    </div>
+                {% endif %}
 			</div>
+
 		</div>
 
 </div>
 
 
 
-<div class="container-lg pt-4 pb-4">
-	<div class="row justify-content-center" >
+<div class="container pt-4 pb-4">
+	<div class="row justify-content-center " >
 			<div class="row mt-12 justify-content-center" >
 				<div class="col-md-8 " style = "border-bottom: 4px double #ccc;  margin: 2rem;width: 20%;">
 				</div>
 			</div>
 
 
-		<div class="col-md-12 col-lg-12" >
+		<div class="col-md-12" >
 			<div class="row justify-content-left" >
+				<div class = "line-gutter" >
+				</div>
+				<div class="col-md-5 justify-content-left text-dark spanborder" >
+    				<h4 >
+    					Version Moderne
+    				</h4>
+				</div>
 				<div class = "col-md-1" >
-				</div>
-				<div class="col-md-5 justify-content-left text-dark" >
-				<h4  style="margin-left: -1rem; ">
-					Version Moderne
-				</h4>
-				</div>
-				<div class = "col-md-1 align-self-center" >
 				</div>
 
 				<div class="col-md-5 justify-content-right font-weight-bold text-muted font-italic pr-4" >
-				<h5 style=" text-align:right;   ">
-					Version Originale
-				</h5>
+    				<h4 class = "text-right spanborder">
+    					Version Originale
+    				</h4>
 				</div>
 			</div>
 
 
 			{% for verse in verses %}
 
-			<div class="row justify-content-left" style="margin-top: 1rem" >
-				<div class = "col-md-1 text-gray small " >
-					<a id='v{{verse.verse_id}}'>
+			<div class="row justify-content-left mt-2"  >
+				<div class = "text-gray small line-gutter mt-1" >
+					<a id='v{{verse.verse_id}}' class=''>
 					{{verse.verse_id}}
 					</a>
 				</div>
 
-				<div class = "col-md-8" >
-				<span  class="font-weight-bold text-success" style="margin-left: -1rem; ">
+				<div class = "col-md-5" >
+				<span  class="font-weight-bold text-success  " >
 				{{ verse.char }}
 				</span>
 				</div>
 			</div>
 
-			<div class="row justify-content-left"  >
-				<div class = "col-md-1" >
+			<div class="row "  >
+				<div class = "line-gutter" >
 				</div>
-				<div class="col-md-5 justify-content-left text-modern2" >
+				<div class="col-5 justify-content-left text-modern2" >
 				{{ verse.modern }}
 				</div>
-				<div class = "col-md-1 align-self-center" >
-				<div  style=" border-right: 1px dashed #BBB; height: 1rem;">
+				<div class = "col-1 align-self-center" >
+    				<div  style=" border-right: 1px dashed #BBB; height: 1rem;">
+    				</div>
 				</div>
-				</div>
-				<div class="col-md-5 justify-content-right text-original pr-4">
+				<div class="col-5 text-original ">
 				{{ verse.text }}
 				</div>
 			</div>

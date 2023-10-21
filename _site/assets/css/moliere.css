@@ -1,14 +1,35 @@
+.line-gutter {
+  flex: 0 0 1.5rem;
+  max-width: 1.5rem; }
+
+
+.debug{
+    border: 1px solid #F00;
+}
+.debug-b{
+    border: 1px solid #00F;
+}
+.debug-a{
+    border: 1px solid #000;
+}
+.debug-c{
+    border: 1px dashed #0F0;
+}
+.debug-d{
+    border: 1px dashed #F66;
+}
+
 
 .scene-character-vignettes {
   display: inline-flex;
-  align-items: right;
+  flex-wrap: wrap;
   width: 100%;
   margin: 0 ;
   padding: 0;
 }
 
-.character-vignette {
-  /* margin: 0 10px; */
+.character_name {
+    font-weight: 700;
 }
 
 .scene-summary {

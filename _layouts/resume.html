@@ -9,16 +9,22 @@ layout: default
         <div class="col-md-12">
         <h1 class="font-weight-bold "><span>{{page.title}}</span></h1>
         </div>
-        <div class="col-md-6 mt-4 ">
-            <img src = "{{site.baseurl}}{{page.image}}" class = "justify-content-around w-50" >
+    </div>
+    <div class="row" >
+        <div class="col-md-12 mt-4">
 
             <h2 class=" spanborder mt-4"><span>L'histoire</span></h2>
+            <div class="">
+                <img src = "{{site.baseurl}}{{page.image}}" class = " w-33  float-right ml-4" >
+            </div>
             {{ content }}
         </div>
             
 
 
-        <div class="col-md-5 mt-4 ml-2">
+    </div>
+    <div class="row" >
+        <div class="col-md-12 mt-4">
 
             <h2 class=" spanborder"><span>Le résumé scène par scène</span></h2>
                 <ul class = "list-inline">
@@ -40,28 +46,35 @@ layout: default
                             {% endif %}
 
                         <li class="mb-4">
-                        <span>
                             {% assign tag = post.tags | first %}
-                            <span class="d-table text-muted">
-                                {% if tag  == 'featured'  %}
-                                    <img src = "{{post.image}}" class = "w-25 float-right ml-2" >
-                                {% endif %}
-
-                                {% if tag  == 'featured'  %}
-                                    <a href="{{site.baseurl}}{{ post.url }}" class="text-danger" ><strong>
-                                        Scène {{ post.scene }}
-                                    </strong></a>
-                                {% else %}
-                                    <a href="{{site.baseurl}}{{ post.url }}" class="text-dark">Scène {{ post.scene }}</a>
-                                {% endif %}
-
-
-                                <div class="catlist">
-                                    {{ post.summary }}
-
+                            <div class="row ">
+                            {% if tag  == 'featured'  %}
+                                <div class="col-md-4">
+                                    <img src = "{{post.image}}" class = "" >
                                 </div>
-                            </span>
-                        </span>
+                                <div class="col-md-1">
+                                </div>
+                                <div class="col-md-5">
+                                <div class=" text-muted">
+                                <a href="{{site.baseurl}}{{ post.url }}" class="{% if tag  == 'featured'  %} text-danger font-weight-bold {% else %}  text-dark {% endif %} " >
+                                    Scène {{ post.scene }} 
+                                </a> {{ post.summary }}
+                                </div>
+                                </div>
+                            {% else %}
+                                <div class="col-md-5">
+                                </div>
+
+                                <div class="col-md-5">
+                                <div class=" mr-5 text-muted">
+                                <a href="{{site.baseurl}}{{ post.url }}" class="{% if tag  == 'featured'  %} text-danger font-weight-bold {% else %}  text-dark {% endif %} " >
+                                    Scène {{ post.scene }} 
+                                </a> {{ post.summary }}
+                                </div>
+                                </div>
+
+                            {% endif %}
+                            </div>
                         </li>
                         {% endif %}
                     {% endif %}
