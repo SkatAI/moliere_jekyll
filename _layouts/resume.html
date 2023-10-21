@@ -1,83 +1,79 @@
 ---
 layout: default
 ---
-{% if page.play == 'le-medecin-malgre-lui' %}
-    {% assign personnages = site.data.MML.personnages-le-medecin-malgre-lui %}
-{% elsif page.play == 'l-avare' %}
-    {% assign personnages = site.data.AVR.personnages-l-avare %}
-{% elsif page.play == 'les-fourberies-de-scapin' %}
-    {% assign personnages = site.data.FSC.personnages-les-fourberies-de-scapin %}
-{% else %}
-    {% assign personnages = play %}
-{% endif %}
+
 
 
 <div class="container">
-<h1 class="font-weight-bold spanborder"><span>{{page.title}}</span></h1>
-<div class="page-content">
-            <div class="col-md-6 " >
-                <img src = "{{site.baseurl}}{{ page.image }} ">
-            </div>
-    {{ content }}
+    <div class="row" >
+        <div class="col-md-12">
+        <h1 class="font-weight-bold "><span>{{page.title}}</span></h1>
+        </div>
+        <div class="col-md-6 mt-4 ">
+            <img src = "{{site.baseurl}}{{page.image}}" class = "justify-content-around w-50" >
+
+            <h2 class=" spanborder mt-4"><span>L'histoire</span></h2>
+            {{ content }}
+        </div>
+            
 
 
-<div class="row mt-3" >
+        <div class="col-md-5 mt-4 ml-2">
 
-    <div class="col-md-10 main-loop" style="margin-right: 2.2rem">
+            <h2 class=" spanborder"><span>Le résumé scène par scène</span></h2>
+                <ul class = "list-inline">
+                {% assign current_acte = "0" %}
+                {% for post in site.posts reversed %}
+                    {% assign scene_play = post.categories | first  %}
+                    {% if scene_play == page.play  %}
+                        {% if post.summary  %}
+                            {% if current_acte != post.acte  %}
+                                {% assign current_acte =  post.acte  %}
+                                </ul>
+                                <h4 class = "spanborder">
+                                    Acte {{ current_acte }}
+                                </h4>
 
-        <h2 class="font-weight-bold spanborder"><span>Résumé scène par scène</span></h2>
-            <ul class = "list-inline">
-            {% assign current_acte = "0" %}
-            {% for post in site.posts reversed %}
-                {% assign scene_play = post.categories | first  %}
-                {% if scene_play == page.play  %}
-                    {% if post.summary  %}
-                        {% if current_acte != post.acte  %}
-                            {% assign current_acte =  post.acte  %}
-                            </ul>
-                            <h3 class = "spanborder">
-                                Acte {{ current_acte }}
-                            </h3>
-
-                            <ul class = "list-inline">
+                                <ul class = "list-inline">
 
 
-                        {% endif %}
+                            {% endif %}
 
-                    <li class="mb-4">
-                    <span>
-                        {% assign tag = post.tags | first %}
-                        {% if tag  == 'featured'  %}
-                            <a href="{{site.baseurl}}{{ post.url }}" class="text-danger" ><strong>Scène {{ post.scene }}</strong></a>
+                        <li class="mb-4">
+                        <span>
+                            {% assign tag = post.tags | first %}
+                            <span class="d-table text-muted">
+                                {% if tag  == 'featured'  %}
+                                    <img src = "{{post.image}}" class = "w-25 float-right ml-2" >
+                                {% endif %}
 
-                        {% else %}
-                            <a href="{{site.baseurl}}{{ post.url }}" class="text-dark">Scène {{ post.scene }}</a>
-                        {% endif %}
-                        <span class="d-block text-muted">
-                            <span class="catlist">
-                                {{ post.summary }}
-                            <span class="sep">, </span>
+                                {% if tag  == 'featured'  %}
+                                    <a href="{{site.baseurl}}{{ post.url }}" class="text-danger" ><strong>
+                                        Scène {{ post.scene }}
+                                    </strong></a>
+                                {% else %}
+                                    <a href="{{site.baseurl}}{{ post.url }}" class="text-dark">Scène {{ post.scene }}</a>
+                                {% endif %}
 
+
+                                <div class="catlist">
+                                    {{ post.summary }}
+
+                                </div>
                             </span>
                         </span>
-                    </span>
-                    </li>
+                        </li>
+                        {% endif %}
                     {% endif %}
-                {% endif %}
-            {% endfor %}
-        </ul>
-    </div>
+                {% endfor %}
+            </ul>
+        </div>
 
 
 </div>
 
-    <!-- Comments -->
-    {% if page.comments == true %}
-        {% include comments.html %}
-    {% endif %}
-
 
 </div>
-</div>
+
 
 

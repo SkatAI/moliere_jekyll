@@ -9,19 +9,8 @@ categories: [ ]
 image: assets/images/les-fourberies-de-scapin/les-fourberies-de-scapin.png
 tags: [sticky]
 play: "les-fourberies-de-scapin"
-summary: "
-Les Fourberies de Scapin pièce comique en 3 actes a pour principaux personnages Scapin un valet rusé et revanchard, deux pères, Géronte et Argante, qui veulent marier leur fils respectifs, Léandre et Octave ainsi que comme second rôles les amoureuses des jeunes gens: Hyacinte et Zerbinette.<br />
-L'histoire repose sur le fait que les deux jeunes gens fougueux n'ont pas attendu leur père. Léandre s'est déjà marié avec Hyacinth et Octave a déclaré son amour à Zerbinette.
-<br />
-Ils craignent la réaction de leur père et demandent à Scapin de les aider pour leur soutirer une forte somme d'argent.<br />
-Scapin, habitué de ce genre de plan, élabore ruses et stratagèmes et réussit à extorquer à Géronte, 500 écus pour Léandre et à Argante,g 200 pistoles pour Octave, ceci malgré l'avarice prononcée des deux paternels.<br />
-Insulté par Géronte dans une des scènes, Scapin va ensuite se venger de lui en le cachant dans un sac afin de le bastonner. Une <a href='/les-fourberies-de-scapin/acte-3-scene-2' class = 'text-purple'>scène</a> épique et très drôle.<br />
-La pièce se finit par un Happy end quand on apprend que Hyacinte n'est autre que la fille de Géronte tandis que Zerbinette est la fille présumée morte de Argante. Les pères sont soulagés et se réconcilient avec leurs fils respectifs.<br />
-Dans une dernière fourberie dont il a le secret, Scapin cherche à se faire pardonner de Géronte en prétendant qu'il est a l'article de la mort après un accident. Mais Géronte lui refuse son pardon.
-
-"
-
-sticky_quote: "À vous dire la vérité, il y a peu de choses qui me soient impossibles, quand je m’en veux mêler. J’ai sans doute reçu du ciel un génie assez beau pour toutes les fabriques de ces gentillesses d’esprit, de ces galanteries ingénieuses à qui le vulgaire ignorant donne le nom de fourberies ; et je puis dire, sans vanité, qu’on n’a guère vu d’homme qui fût plus habile ouvrier de ressorts et d’intrigues, qui ait acquis plus de gloire que moi dans ce noble métier. Mais, ma foi, le mérite est trop maltraité aujourd’hui ; et j’ai renoncé à toutes choses depuis certain chagrin d’une affaire qui m’arriva. "
+sticky_quote: "«<em>  À vous dire la vérité, il y a peu de choses qui me soient impossibles, quand je m’en veux mêler. J’ai sans doute reçu du ciel un génie assez beau pour toutes les fabriques de ces gentillesses d’esprit, de ces galanteries ingénieuses à qui le vulgaire ignorant donne le nom de fourberies ; et je puis dire, sans vanité, qu’on n’a guère vu d’homme qui fût plus habile ouvrier de ressorts et d’intrigues, qui ait acquis plus de gloire que moi dans ce noble métier. Mais, ma foi, le mérite est trop maltraité aujourd’hui  </em>»
+<a href='./les-fourberies-de-scapin/acte-1-scene-2#v40'  title='Scapin, Acte 1, scène 2'>Scapin, Acte 1, scène 2</a>;"
 left_text: "
 Les personnages sont extrêmement symétriques. On a de part et d'autre un père qui veut marier son fils qui est est déjà amoureux d'une fille et qui a un valet. Les différences résidant dans le rôle principale de Scapin alors que son double Sylvestre a un rôle réduit. Et dans la relation des fils avec leur amoureuses. Léandre est l'époux de Hyacinte alors que Octave n'a pas encore épousé Zerbinette. 
 <br /><br />

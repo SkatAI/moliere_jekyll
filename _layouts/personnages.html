@@ -1,31 +1,52 @@
 ---
 layout: default
 ---
-{% if page.play == 'le-medecin-malgre-lui' %}
-    {% assign personnages = site.data.MML.personnages-le-medecin-malgre-lui %}
-{% elsif page.play == 'l-avare' %}
-    {% assign personnages = site.data.AVR.personnages-l-avare %}
-{% elsif page.play == 'les-fourberies-de-scapin' %}
-    {% assign personnages = site.data.FSC.personnages-les-fourberies-de-scapin %}
-{% else %}
-    {% assign personnages = play %}
-{% endif %}
 
+{% include load_personnages.html %}
 <div class="container">
-<h1 class="font-weight-bold spanborder"><span>{{page.title}}</span></h1>
 
 
 <div class="row" >
 
-    <div class="col-md-6 main-loop" style="margin-right: 2.2rem">
-
-
+    <div class="col-md-6 main-loop mr-4">
+    <h1 class="font-weight-bold spanborder"><span>Les personnages principaux</span></h1>
 
         {% for char in personnages %}
-        <div  style="margin-bottom: 2.2rem">
-            <h2 class="mb-1 h4 font-weight-bold">
-            {{ char.name }}
-            </h2>
+
+            {% if char.featured  %}
+                <div  class = "mb-4">
+                    <div class="row" >
+                    {% if char.avatar %}
+                    <div class="col-md-3 ">
+                        <img class="w-100" src="{{ char.avatar }}" alt="{{ char.name }}">
+                    </div>
+                    {% endif %}
+
+                    <div class="col-md-9 text-left">
+                        <h4 class="">
+                        {{ char.name }}
+                        </h4>
+                        <p class="excerpt pr-4">
+                            {% if char.long_bio %}
+                                {{ char.long_bio   }}
+                            {% else %}
+                                {{ char.bio   }}
+                            {% endif %}
+                        </p>
+                    </div>
+
+                    </div>
+                    </div>
+            {% endif %}
+        {% endfor %}    
+
+        <h2 class=" spanborder mt-5">Les personnages secondaires</h2>
+
+        {% for char in personnages %}
+
+        {% if char.featured  %}
+        {% else %}
+        <div  class = "mb-2">
             <div class="row " >
             {% if char.avatar %}
             <div class="col-md-3 text-right">
@@ -36,6 +57,10 @@ layout: default
             {% endif %}
 
             <div class="col-md-9 text-left">
+                <h2 class="mb-1 h4 ">
+                {{ char.name }}
+                </h2>
+
                 <p class="excerpt">
                     {% if char.long_bio %}
                         {{ char.long_bio   }}
@@ -47,23 +72,19 @@ layout: default
 
             </div>
             </div>
+        {% endif %}
         {% endfor %}
 
     </div>
 
-    <div class="col-md-4">
+    <div class="col-md-5 mt-2 ml-2">
+        <img src = "{{site.baseurl}}{{page.image}}" class = "mb-2 w-50 float-right">
         {{ content }}
     </div>
 
 </div>
 
 
-
-
-<div class="page-content">
-    <div class="row remove-site-content-margin">
-    </div>
-</div>
 
 
 

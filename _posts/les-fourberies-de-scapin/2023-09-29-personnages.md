@@ -1,15 +1,13 @@
 ---
 layout: personnages
-title: "Les Fourberies de Scapin, les personnages"
+title: "Les personnages"
 page_title: "Les Fourberies de Scapin"
 author: moliere
 categories: [les-fourberies-de-scapin]
-image: assets/images/les-fourberies-de-scapin/les-fourberies-de-scapin.png
+image: /assets/images/les-fourberies-de-scapin/characters/scapin-circle.png
 tags: []
 play: "les-fourberies-de-scapin"
 ---
-
-# Scapin
 
 
 Scapin est un personnage complexe. 
@@ -27,16 +25,16 @@ Mais sa motivation reste un mystère.
 Plusieurs répliques définissent son caractère
 
 
-- [Acte 1, scène 2](/les-fourberies-de-scapin/acte_1_scene_4/#v40) <br /> &laquo; <em> J’ai sans doute reçu du ciel un génie assez beau </em> &raquo;
-- [Acte 3, scène 9](/les-fourberies-de-scapin/acte_3_scene_9/#v713) <br /> &laquo; <em> Les menaces ne m’ont jamais fait mal ; et ce sont des nuées qui passent bien loin sur nos têtes. </em> &raquo;
+- &laquo; <em> J’ai sans doute reçu du ciel un génie assez beau </em> &raquo; [Acte 1, scène 2](/les-fourberies-de-scapin/acte_1_scene_4/#v40)
+-  &laquo; <em> Les menaces ne m’ont jamais fait mal ; et ce sont des nuées qui passent bien loin sur nos têtes. </em> &raquo; [Acte 3, scène 9](/les-fourberies-de-scapin/acte_3_scene_9/#v713)
 
-- [Acte 1, scène 7](/les-fourberies-de-scapin/acte_1_scene_7/#v227) <br /> &laquo; <em> Va, va, nous partagerons les périls en frères ; et trois ans de galère de plus ou de moins, ne sont pas pour arrêter un noble cœur. </em> &raquo;
+- &laquo; <em> Va, va, nous partagerons les périls en frères ; et trois ans de galère de plus ou de moins, ne sont pas pour arrêter un noble cœur. </em> &raquo; [Acte 1, scène 7](/les-fourberies-de-scapin/acte_1_scene_7/#v227)
 
-- [Acte 3, scène 1](/les-fourberies-de-scapin/acte_3_scene_1/#v601) <br /> &laquo; <em> J’ai dans la tête certaine petite vengeance dont je vais goûter le plaisir. </em> &raquo;
+-  &laquo; <em> J’ai dans la tête certaine petite vengeance dont je vais goûter le plaisir. </em> &raquo; [Acte 3, scène 1](/les-fourberies-de-scapin/acte_3_scene_1/#v601)
 
-- [Acte 3, scène 1](/les-fourberies-de-scapin/acte_3_scene_1/#v611) <br /> &laquo; <em> Ces sortes de périls ne m’ont jamais arrêté; et je hais ces cœurs pusillanimes qui, pour trop prévoir les suites des choses, n’osent rien entreprendre. </em> &raquo;
+-  &laquo; <em> Ces sortes de périls ne m’ont jamais arrêté; et je hais ces cœurs pusillanimes qui, pour trop prévoir les suites des choses, n’osent rien entreprendre. </em> &raquo; [Acte 3, scène 1](/les-fourberies-de-scapin/acte_3_scene_1/#v611)
 
-# Resources
+<h2 class=" spanborder mt-5">Resources</h2>
 
 Analyse du personnage tirée des [Notes de travail par Denis Podalydès](https://www.comedie-francaise.fr/fr/actualites/notes-de-travail-sur-les-personnages-des-fourberies-de-scapin#)
 

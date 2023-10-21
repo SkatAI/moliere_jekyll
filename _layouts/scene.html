@@ -1,26 +1,28 @@
 ---
 layout: default
 ---
+
 {% assign play = page.categories | first  %}
 
 {% if play == 'le-medecin-malgre-lui' %}
 	{% assign acte_scenes = site.data.MML.le-medecin-malgre-lui | where: "acte", page.acte %}
 	{% assign structure = site.data.MML.structure-le-medecin-malgre-lui  %}
-	{% assign personnages = site.data.MML.personnages-le-medecin-malgre-lui %}
+	<!-- {% assign personnages = site.data.MML.personnages-le-medecin-malgre-lui %} -->
 
 {% elsif play == 'l-avare' %}
 	{% assign acte_scenes = site.data.AVR.l-avare | where: "acte", page.acte %}
 	{% assign structure = site.data.AVR.structure-l-avare  %}
-	{% assign personnages = site.data.AVR.personnages-l-avare %}
+	<!-- {% assign personnages = site.data.AVR.personnages-l-avare %} -->
 
 {% elsif play == 'les-fourberies-de-scapin' %}
 	{% assign acte_scenes = site.data.FSC.les-fourberies-de-scapin | where: "acte", page.acte %}
 	{% assign structure = site.data.FSC.structure-les-fourberies-de-scapin  %}
-	{% assign personnages = site.data.FSC.personnages-les-fourberies-de-scapin %}
+	<!-- {% assign personnages = site.data.FSC.personnages-les-fourberies-de-scapin %} -->
 
 {% endif %}
 
 {% assign verses = acte_scenes | where: "scene", page.scene %}
+{% include load_personnages.html  %}
 
 <div class="container-lg " >
 			<div class="row col-md-12" >
