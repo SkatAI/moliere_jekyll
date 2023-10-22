@@ -49,22 +49,19 @@ layout: default
                             {% assign tag = post.tags | first %}
                             <div class="row ">
                             {% if tag  == 'featured'  %}
-                                <div class="col-md-4">
-                                    <img src = "{{post.image}}" class = "" >
+                                <div class="col-md-5">
+                                    <div class=" text-muted">
+                                    <a href="{{site.baseurl}}{{ post.url }}" class="{% if tag  == 'featured'  %} text-danger font-weight-bold {% else %}  text-dark {% endif %} " >
+                                        Scène {{ post.scene }} 
+                                    </a> {{ post.summary }}
+                                    </div>
                                 </div>
                                 <div class="col-md-1">
                                 </div>
-                                <div class="col-md-5">
-                                <div class=" text-muted">
-                                <a href="{{site.baseurl}}{{ post.url }}" class="{% if tag  == 'featured'  %} text-danger font-weight-bold {% else %}  text-dark {% endif %} " >
-                                    Scène {{ post.scene }} 
-                                </a> {{ post.summary }}
-                                </div>
+                                <div class="col-md-4">
+                                    <img src = "{{post.image}}" class = "" >
                                 </div>
                             {% else %}
-                                <div class="col-md-5">
-                                </div>
-
                                 <div class="col-md-5">
                                 <div class=" mr-5 text-muted">
                                 <a href="{{site.baseurl}}{{ post.url }}" class="{% if tag  == 'featured'  %} text-danger font-weight-bold {% else %}  text-dark {% endif %} " >
@@ -72,6 +69,9 @@ layout: default
                                 </a> {{ post.summary }}
                                 </div>
                                 </div>
+                                <div class="col-md-5">
+                                </div>
+
 
                             {% endif %}
                             </div>

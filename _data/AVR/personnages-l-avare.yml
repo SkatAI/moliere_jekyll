@@ -1,4 +1,13 @@
 ---
+- name: Anselme
+  avatar: /assets/images/l-avare/characters/anselme-circle.png
+  bio: "Père de Valère et de Mariane, Harpagon veut qu'il épouse Élise"
+  long_bio: "Anselme est le riche homme qu'Harpagon veut marier à Élise. On
+apprend qu'il est en fait Dom Thomas d'Albury, le père de Valère
+et de Mariane. Il accepte de financer les mariages de ses
+enfants."
+  featured: "True"
+
 - name: Cléante
   avatar: /assets/images/l-avare/characters/cléante-circle.png
   bio: "Fils d'Harpagon, frère d'Elise et amoureux de Mariane."
@@ -59,6 +68,23 @@ Cléante est modérée: « Ses visites respectueuses ont laissé une
 impression sur moi »."
   featured: "True"
 
+- name: Maître Jacques
+  avatar: /assets/images/l-avare/characters/maitre-jacques-circle.png
+  bio: "Cuisinier et cocher d'Harpagon"
+  long_bio: "Maître Jacques est le cuisinier et le cocher de Harpagon qui le
+charge d'organiser un buffet de mariage le plus économique
+possible."
+  featured: "True"
+
+- name: Valère
+  avatar: /assets/images/l-avare/characters/valère-circle.png
+  bio: "Gentilhomme napolitain et amant d'Élise"
+  long_bio: "Amoureux d'Élise, Valère est un Gentilhomme napolitain et le fils
+d'Anselme. Tout au long de la pièce, Valère va flatter Harpagon
+dans le but de lui faire accepter son mariage avec Élise: «Pour
+gagner les hommes, il faut les flatter »."
+  featured: "True"
+
 - name: Élise
   avatar: /assets/images/l-avare/characters/élise-circle.png
   bio: "Fille d'Harpagon, sœur de Cléante et amoureuse de Valère."
@@ -68,15 +94,6 @@ Elle se rallie à son frère pour défendre leur amour respectifs et
 s'opposer aux desseins de leur père avare. « Je me tuerai plutôt
 que d'épouser un tel mari »."
   featured: "True"
-
-- name: Anselme
-  avatar: /assets/images/l-avare/characters/anselme-circle.png
-  bio: "Père de Valère et de Mariane, Harpagon veut qu'il épouse Élise"
-  long_bio: "Anselme est le riche homme qu'Harpagon veut marier à Élise. On
-apprend qu'il est en fait Dom Thomas d'Albury, le père de Valère
-et de Mariane. Il accepte de financer les mariages de ses
-enfants."
-  featured: "False"
 
 - name: Brindavoine
   avatar: /assets/images/l-avare/characters/brindavoine-circle.png
@@ -102,28 +119,11 @@ enfants."
   long_bio: "Un commissaire de police"
   featured: "False"
 
-- name: Maître Jacques
-  avatar: /assets/images/l-avare/characters/maitre-jacques-circle.png
-  bio: "Cuisinier et cocher d'Harpagon"
-  long_bio: "Maître Jacques est le cuisinier et le cocher de Harpagon qui le
-charge d'organiser un buffet de mariage le plus économique
-possible."
-  featured: "False"
-
 - name: Maître Simon
   avatar: /assets/images/l-avare/characters/maitre-simon-circle.png
   bio: "Courtier d'Harpagon"
   long_bio: "Maître Simon, est responsable des finances d'Harpagon, il est son
 courtier."
-  featured: "False"
-
-- name: Valère
-  avatar: /assets/images/l-avare/characters/valère-circle.png
-  bio: "Gentilhomme napolitain et amant d'Élise"
-  long_bio: "Amoureux d'Élise, Valère est un Gentilhomme napolitain et le fils
-d'Anselme. Tout au long de la pièce, Valère va flatter Harpagon
-dans le but de lui faire accepter son mariage avec Élise: «Pour
-gagner les hommes, il faut les flatter »."
   featured: "False"
 
 ---

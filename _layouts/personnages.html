@@ -11,9 +11,10 @@ layout: default
     <div class="col-md-6 main-loop mr-4">
     <h1 class="font-weight-bold spanborder"><span>Les personnages principaux</span></h1>
 
-        {% for char in personnages %}
+        {% assign principal_chars = personnages | where: "featured", "True" %}
+        {% assign secondaire_chars = personnages | where: "featured", "False" %}
 
-            {% if char.featured  %}
+        {% for char in principal_chars %}
                 <div  class = "mb-4">
                     <div class="row" >
                     {% if char.avatar %}
@@ -37,15 +38,12 @@ layout: default
 
                     </div>
                     </div>
-            {% endif %}
         {% endfor %}    
 
         <h2 class=" spanborder mt-5">Les personnages secondaires</h2>
 
-        {% for char in personnages %}
+        {% for char in secondaire_chars %}
 
-        {% if char.featured  %}
-        {% else %}
         <div  class = "mb-2">
             <div class="row " >
             {% if char.avatar %}
@@ -72,7 +70,6 @@ layout: default
 
             </div>
             </div>
-        {% endif %}
         {% endfor %}
 
     </div>
