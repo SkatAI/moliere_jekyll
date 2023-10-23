@@ -25,14 +25,14 @@ Mais sa motivation reste un mystère.
 Plusieurs répliques définissent son caractère
 
 
-- &laquo; <em> J’ai sans doute reçu du ciel un génie assez beau </em> &raquo; [Acte 1, scène 2](/les-fourberies-de-scapin/acte_1_scene_4/#v40)
--  &laquo; <em> Les menaces ne m’ont jamais fait mal ; et ce sont des nuées qui passent bien loin sur nos têtes. </em> &raquo; [Acte 3, scène 9](/les-fourberies-de-scapin/acte_3_scene_9/#v713)
+- &laquo; <em> J’ai sans doute reçu du ciel un génie assez beau </em> &raquo; [Acte 1, scène 2](/les-fourberies-de-scapin/acte-1-scene-4/#v40)
+-  &laquo; <em> Les menaces ne m’ont jamais fait mal ; et ce sont des nuées qui passent bien loin sur nos têtes. </em> &raquo; [Acte 3, scène 9](/les-fourberies-de-scapin/acte-3-scene-9/#v713)
 
-- &laquo; <em> Va, va, nous partagerons les périls en frères ; et trois ans de galère de plus ou de moins, ne sont pas pour arrêter un noble cœur. </em> &raquo; [Acte 1, scène 7](/les-fourberies-de-scapin/acte_1_scene_7/#v227)
+- &laquo; <em> Va, va, nous partagerons les périls en frères ; et trois ans de galère de plus ou de moins, ne sont pas pour arrêter un noble cœur. </em> &raquo; [Acte 1, scène 7](/les-fourberies-de-scapin/acte-1-scene-7/#v227)
 
--  &laquo; <em> J’ai dans la tête certaine petite vengeance dont je vais goûter le plaisir. </em> &raquo; [Acte 3, scène 1](/les-fourberies-de-scapin/acte_3_scene_1/#v601)
+-  &laquo; <em> J’ai dans la tête certaine petite vengeance dont je vais goûter le plaisir. </em> &raquo; [Acte 3, scène 1](/les-fourberies-de-scapin/acte-3-scene-1/#v601)
 
--  &laquo; <em> Ces sortes de périls ne m’ont jamais arrêté; et je hais ces cœurs pusillanimes qui, pour trop prévoir les suites des choses, n’osent rien entreprendre. </em> &raquo; [Acte 3, scène 1](/les-fourberies-de-scapin/acte_3_scene_1/#v611)
+-  &laquo; <em> Ces sortes de périls ne m’ont jamais arrêté; et je hais ces cœurs pusillanimes qui, pour trop prévoir les suites des choses, n’osent rien entreprendre. </em> &raquo; [Acte 3, scène 1](/les-fourberies-de-scapin/acte-3-scene-1/#v611)
 
 <h2 class=" spanborder mt-5">Resources</h2>
 
