@@ -10,7 +10,7 @@ tags: []
 image: assets/images/blog/de-qui-se-moque-t-on.png
 ---
 
-De qui se moque-t-on ?
+# De qui se moque-t-on ?
 
 Un des tenants de l'enseignement scolaire des pièces de Molière repose sur le caractère archétypal de ses personnages les plus caricaturaux. L'archétype d'un sujet donné se fonde sur une image représentative forte, caractérisée, reconnaissable.
 
