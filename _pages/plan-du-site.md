@@ -9,6 +9,7 @@ permalink: "/plan-du-site.html"
 
 
 # [Blog](https://moliere.love/blog/)
+- [De qui Moliere se moque-t-il ?](https://moliere.love/blog/de-qui-moliere-se-moque-t-il/)
 - [chatGPT à l'assaut de Molière](https://moliere.love/blog/moliere-et-chatgpt/)
 - [Rajeunir Molière, passerelle ou trahison ?](https://moliere.love/blog/moliere-trahison-ou-traduction/)
 - [Moderniser Molière, comme une revanche d'écolier](https://moliere.love/blog/moderniser-moliere/)
