@@ -9,7 +9,7 @@ permalink: "/plan-du-site.html"
 
 
 # [Blog](https://moliere.love/blog/)
-- [De qui Moliere se moque-t-il ?](https://moliere.love/blog/de-qui-moliere-se-moque-t-il/)
+- [De qui Molière se moque-t-il ?](https://moliere.love/blog/de-qui-moliere-se-moque-t-il//)
 - [chatGPT à l'assaut de Molière](https://moliere.love/blog/moliere-et-chatgpt/)
 - [Rajeunir Molière, passerelle ou trahison ?](https://moliere.love/blog/moliere-trahison-ou-traduction/)
 - [Moderniser Molière, comme une revanche d'écolier](https://moliere.love/blog/moderniser-moliere/)
@@ -159,6 +159,51 @@ permalink: "/plan-du-site.html"
 - [Acte 3, scène 12 - les Fourberies de Scapin](https://moliere.love/les-fourberies-de-scapin/acte-3-scene-12)
 - [Acte 3, scène 13 - les Fourberies de Scapin](https://moliere.love/les-fourberies-de-scapin/acte-3-scene-13)
 - [Acte 3, scène 14 - les Fourberies de Scapin](https://moliere.love/les-fourberies-de-scapin/acte-3-scene-14)
+
+
+# [Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire)
+- [Le résumé](https://moliere.love/le-malade-imaginaire/resume)
+- [Les personnages](https://moliere.love/le-malade-imaginaire/personnages)
+
+
+## Acte 1
+- [Acte 1, scène 1 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-1-scene-1)
+- [Acte 1, scène 2 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-1-scene-2)
+- [Acte 1, scène 3 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-1-scene-3)
+- [Acte 1, scène 4 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-1-scene-4)
+- [Acte 1, scène 5 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-1-scene-5)
+- [Acte 1, scène 6 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-1-scene-6)
+- [Acte 1, scène 7 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-1-scene-7)
+- [Acte 1, scène 8 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-1-scene-8)
+
+
+## Acte 2
+- [Acte 2, scène 1 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-2-scene-1)
+- [Acte 2, scène 2 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-2-scene-2)
+- [Acte 2, scène 3 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-2-scene-3)
+- [Acte 2, scène 4 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-2-scene-4)
+- [Acte 2, scène 5 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-2-scene-5)
+- [Acte 2, scène 6 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-2-scene-6)
+- [Acte 2, scène 7 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-2-scene-7)
+- [Acte 2, scène 8 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-2-scene-8)
+- [Acte 2, scène 9 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-2-scene-9)
+
+
+## Acte 3
+- [Acte 3, scène 1 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-1)
+- [Acte 3, scène 2 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-2)
+- [Acte 3, scène 3 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-3)
+- [Acte 3, scène 4 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-4)
+- [Acte 3, scène 5 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-5)
+- [Acte 3, scène 6 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-6)
+- [Acte 3, scène 7 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-7)
+- [Acte 3, scène 8 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-8)
+- [Acte 3, scène 9 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-9)
+- [Acte 3, scène 10 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-10)
+- [Acte 3, scène 11 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-11)
+- [Acte 3, scène 12 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-12)
+- [Acte 3, scène 13 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-13)
+- [Acte 3, scène 14 - Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire/acte-3-scene-14)
 
 
 # Autres pages

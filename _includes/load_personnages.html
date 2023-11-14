@@ -4,6 +4,8 @@
     {% assign personnages = site.data.AVR.personnages-l-avare %}
 {% elsif page.play == 'les-fourberies-de-scapin' %}
     {% assign personnages = site.data.FSC.personnages-les-fourberies-de-scapin %}
+{% elsif page.play == 'le-malade-imaginaire' %}
+    {% assign personnages = site.data.LMI.personnages-le-malade-imaginaire %}
 {% else %}
     {% assign personnages = play %}
 {% endif %}

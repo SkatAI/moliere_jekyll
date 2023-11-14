@@ -16,6 +16,10 @@ layout: default
 	{% assign acte_scenes = site.data.FSC.les-fourberies-de-scapin | where: "acte", page.acte %}
 	{% assign structure = site.data.FSC.structure-les-fourberies-de-scapin  %}
 
+{% elsif play == 'le-malade-imaginaire' %}
+    {% assign acte_scenes = site.data.LMI.le-malade-imaginaire | where: "acte", page.acte %}
+    {% assign structure = site.data.LMI.structure-le-malade-imaginaire  %}
+
 {% endif %}
 
 {% assign verses = acte_scenes | where: "scene", page.scene %}

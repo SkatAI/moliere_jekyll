@@ -1,6 +1,6 @@
 ---
 layout: personnages
-title: "L'Avare de Scapin, les personnages"
+title: "L'Avare, les personnages"
 page_title: "L'Avare"
 author: moliere
 categories: [l-avare]
