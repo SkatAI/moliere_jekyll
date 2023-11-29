@@ -17,3 +17,5 @@ Argan révèle une dimension homosexuelle en planifiant le mariage de sa fille a
 
 
 Dès le début de la pièce, une névrose d'angoisse chez Argan souligne une angoisse profonde et suggère une souffrance d'abandon dans son enfance. L'hypocondrie, objet de rires pour le public, provoque des larmes chez Argan. Son comportement oscille entre paranoïa, manipulations, plaintes, demandes de secours, sexualité, et régression infantile. La pièce illustre de manière poignante la complexité de l'hypocondrie, qui peut aller de la psychopathologie quotidienne à la psychose profonde, selon Molière.
+
+Lire notre [interview exclusive d'Argan et de Toinette](/le-malade-imaginaire/interview-argan-malade-imaginaire/) faite un soir d’automne dans l’Illustre Théâtre du faubourg Saint-Germain.

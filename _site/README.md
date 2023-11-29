@@ -1,5 +1,11 @@
 # Moliere.love
 
+## run on local
+> make jekyll_build_watch
+> make run
+goto http://0.0.0.0/
+
+
 ## deploy new content
 
 > make jekyll_build_local

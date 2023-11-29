@@ -7,40 +7,6 @@
     or
     (page.url contains 'le-malade-imaginaire') )
 %}
-<!-- 
-    <ul class=" navbar-nav mr-auto d-flex align-items-center ">
-        <li class="nav-item"><a class="nav-link  {% if page.url contains 'acte-' %}active{% endif %}" 
-            href= "{{site.baseurl}}/{{page.play}}/acte-1-scene-1/"> La pièce en français moderne </a></li>
-        <li class="nav-item"><a class="nav-link {% if page.url contains 'resume' %}active{% endif %} " 
-            href= "{{site.baseurl}}/{{page.play}}/resume"> Le résumé </a></li>
-        <li class="nav-item"><a class="nav-link {% if page.url contains 'personnages' %}active{% endif %}" 
-            href= "{{site.baseurl}}/{{page.play}}/personnages"> 
-            Les personnages 
-    </a></li>
-        <li class="nav-item"><a class="nav-link" 
-            href= "{{site.baseurl}}/{{page.play}}/"> L'analyse </a></li>
-    </ul>
-
- -->
-<!--     <div >
-        <a href= "{{site.baseurl}}/{{page.play}}/acte-1-scene-1/" 
-            title="{{page.page_title}} Acte 1 scène 1" 
-            class="page-link page-item">Acte 1 scène 1</a>
-
-        <a href="{{site.baseurl}}/{{page.play}}/resume"  
-            title="{{page.page_title}} Le résumé"  
-            class=" page-link page-item {% if page.url contains 'resume' %}active{% endif %}">Le Résumé</a>
-
-        <a href="{{site.baseurl}}/{{page.play}}/personnages"  
-            title="{{page.page_title}} Les personnages" 
-            class=" page-link page-item"> Les personnages </a>
-
-        <a href="{{site.baseurl}}/{{page.play}}/"  
-            title="{{page.page_title}} L'analyse" 
-            class=" page-link page-item">L'analyse </a>
-        </div>
-
- -->
 
 
     <div class = "">
@@ -59,10 +25,13 @@
         <a href="{{site.baseurl}}/{{page.play}}/"  
             title="{{page.page_title}} L'analyse" 
             class=" btn btn-light">L'analyse </a>
+
+    {% if page.play contains 'le-malade-imaginaire' %}
+        <a href="{{site.baseurl}}/{{page.play}}/interview-argan-malade-imaginaire/"
+            title="{{page.page_title}} L'interview"
+            class=" btn btn-light {% if page.url contains 'interview' %}active{% endif %}"> L'interview </a>
+    {% endif %}
+
     </div>
-
-
-
-
 {% endif %}
 

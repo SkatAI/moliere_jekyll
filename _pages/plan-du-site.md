@@ -164,6 +164,7 @@ permalink: "/plan-du-site.html"
 # [Le Malade Imaginaire](https://moliere.love/le-malade-imaginaire)
 - [Le résumé](https://moliere.love/le-malade-imaginaire/resume)
 - [Les personnages](https://moliere.love/le-malade-imaginaire/personnages)
+- [L'interview d'Argan](https://moliere.love/le-malade-imaginaire/interview-argan-malade-imaginaire/)
 
 
 ## Acte 1
