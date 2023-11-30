@@ -7,50 +7,6 @@ categories: [ ]
 image: assets/images/le-medecin-malgre-lui/scenes/acte-1-scene-1.png
 tags: [sticky]
 play: "le-medecin-malgre-lui"
-redirect_from:
-  - /mml_acte_1_scene_1
-  - /mml_acte_1_scene_1/
-  - /mml_acte_1_scene_2
-  - /mml_acte_1_scene_2/
-  - /mml_acte_1_scene_3
-  - /mml_acte_1_scene_3/
-  - /mml_acte_1_scene_4
-  - /mml_acte_1_scene_4/
-  - /mml_acte_1_scene_5
-  - /mml_acte_1_scene_5/
-  - /mml_acte_2_scene_1
-  - /mml_acte_2_scene_1/
-  - /mml_acte_2_scene_2
-  - /mml_acte_2_scene_2/
-  - /mml_acte_2_scene_3
-  - /mml_acte_2_scene_3/
-  - /mml_acte_2_scene_4
-  - /mml_acte_2_scene_4/
-  - /mml_acte_2_scene_5
-  - /mml_acte_2_scene_5/
-  - /mml_acte_3_scene_1
-  - /mml_acte_3_scene_1/
-  - /mml_acte_3_scene_10
-  - /mml_acte_3_scene_10/
-  - /mml_acte_3_scene_11
-  - /mml_acte_3_scene_11/
-  - /mml_acte_3_scene_2
-  - /mml_acte_3_scene_2/
-  - /mml_acte_3_scene_3
-  - /mml_acte_3_scene_3/
-  - /mml_acte_3_scene_4
-  - /mml_acte_3_scene_4/
-  - /mml_acte_3_scene_5
-  - /mml_acte_3_scene_5/
-  - /mml_acte_3_scene_6
-  - /mml_acte_3_scene_6/
-  - /mml_acte_3_scene_7
-  - /mml_acte_3_scene_7/
-  - /mml_acte_3_scene_8
-  - /mml_acte_3_scene_8/
-  - /mml_acte_3_scene_9
-  - /mml_acte_3_scene_9/
-
 
 
 sticky_quote: "«<em> Je trouve que c'est le meilleur métier de tous, car que l'on fasse bien ou mal, on est toujours payé de la même manière. Les erreurs ne nous affectent pas et c'est toujours la faute de celui qui meurt. En fin de compte, le bon côté de cette profession est que les morts sont très honnêtes et discrets, et on ne les entend jamais se plaindre du médecin qui les a tués. </em>»

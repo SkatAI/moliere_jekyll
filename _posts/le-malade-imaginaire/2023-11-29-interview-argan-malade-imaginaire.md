@@ -83,21 +83,9 @@ Oh tempora, oh mores! Que ne donnerais-je point pour que ma propre progéniture 
 
 **Argan** : Comment ne le saurais-je point? C'est ce railleur audacieux qui sous le couvert de ses comédies, moque nos moeurs et nos crédulités, et qui ose même dans sa dernière farce, "Le Malade imaginaire", tourner en dérision ma personne et mes précieuses souffrances. Avec sa plume acérée, il s'amuse des travers de son temps, et se fait un malin plaisir à peindre les médecins et les apothicaires comme des charlatans. Ah! Que n'est-il à ma place, accablé de maux et de potions, pour apprécier à sa juste valeur l'art de guérir! Il verroit bien si sa moquerie lui seroit aussi aisée!
 
-**ML** : _Aimez-vous toujours votre femme Bélinde après sa trahison ?_
-
-**Argan** : Ma femme, Bélinde, est l'épouse que le ciel, dans une vision de soins et de potionnaires, a voulu m'adresser. Aimer, vous dites? Ah! Qui pourrait aimer invariablement en un corps dominé par les mille et une faiblesses, où l'amour même pour la santé ne saurait trouver un siège stable? Oui, je l’aime en tant qu’elle contribue à mon bien-être et à l’entretien de ma chétive existence; mais dans le souffle incessant de mes craintes et de mes soupirs, l'amour pour Bélinde se voit tantôt chéri, tantôt effacé par l'avanie de mes aléas corporels. Quand elle chasse de mon esprit le spectre de la maladie par sa tendre sollicitude, oh, en ces moments, je la tiens en affection! Mais lorsqu'elle me parle de dessein si étrange, comme de me voir heureux sans l'incessante causerie de mes bons médecins, ou pire, quand elle semble fronder ma passion des remèdes et des potions, oh! alors mon cœur se glace, et l'amour malade se retire dans l'ombre de mes soucis. Qui sait si, dans le fond, elle ne désire pas me voir trépasser pour jouir de ma fortune! Ah! amour, santé, médecins, quel tourment vous me faites tous trois ensemble!
-
 **ML** : _Argan, Merci infiniment d'avoir bien voulu répondre à ces quelques questions_
 
-**Argan** :  Ah! monsieur, que ne ferait-on point pour plaire à son auditoire? Je me prête donc à ce jeu, bien que cela me coûte, et que je crains toujours d'être dupe de quelque nouvelle fantaisie médicale. Mais n'ayez crainte, je me garderai bien de tomber dans leurs pièges, et je vous réponds, avec l'ironie que vous semblez désirer, et l'inquiétude qui m'est coutumière :
-
-"Ah! Par la saignée et par les lavements, seriez-vous point de ceux qui cherchent à s'amuser de ma condition? Je ne sais de quelle question vous voulez que je vous réponde, mais soyez certains que je garderai l'œil ouvert, et que je ne me laisserai point abuser par des paroles mielleuses. Cependant, pour l'amour de l'amitié que vous me témoignez, je ferai semblant de croire à votre sincérité, tout en gardant un soupçon, comme il est de coutume pour un homme de ma condition.
-
-Je vous laisse donc avec ces mots, non sans vous avoir averti que je surveille de près la bourse de mon bien-être, et que je ne dépenserai point vingt et trente sols à la légère. Quand à la ruse, je connais les tours, et ne me laisse guère berner par des subterfuges enfantins. Ainsi, je vous pardonne, mais n'oubliez pas, je veux tout savoir, et rien ne doit m'échapper!
-
-Voilà, je vous ai répondu, et j'espère que cela saura satisfaire votre requête, aussi plaisante qu'elle m'apparaisse."
-
-
+**Argan** :  Ah! monsieur, que ne ferait-on point pour plaire à son auditoire ?
 
 **ML** : _Toinette, Merci_
 
