@@ -54,7 +54,7 @@ permalink: "/plan-du-site.html"
 # [L'Avare](https://moliere.love/l-avare/)
 - [Le résumé](https://moliere.love/l-avare/resume/)
 - [Les personnages](https://moliere.love/l-avare/personnages/)
-
+- [L'interview de Harpagon](https://moliere.love/l-avare/interview-harpagon/)
 
 ## Acte 1
 - [Acte 1, scène 1 - L'Avare](https://moliere.love/l-avare/acte-1-scene-1/)

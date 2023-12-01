@@ -32,6 +32,12 @@
             class=" btn btn-light {% if page.url contains 'interview' %}active{% endif %}"> L'interview </a>
     {% endif %}
 
+    {% if page.play contains 'l-avare' %}
+        <a href="{{site.baseurl}}/{{page.play}}/interview-harpagon/"
+            title="{{page.page_title}} L'interview"
+            class=" btn btn-light {% if page.url contains 'interview' %}active{% endif %}"> L'interview </a>
+    {% endif %}
+
     {% if page.play contains 'le-medecin-malgre-lui' %}
         <a href="{{site.baseurl}}/{{page.play}}/interview-sganarelle/"
             title="{{page.page_title}} L'interview"
