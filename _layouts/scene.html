@@ -20,6 +20,10 @@ layout: default
     {% assign acte_scenes = site.data.LMI.le-malade-imaginaire | where: "acte", page.acte %}
     {% assign structure = site.data.LMI.structure-le-malade-imaginaire  %}
 
+{% elsif play == 'dom-juan' %}
+    {% assign acte_scenes = site.data.DJP.dom-juan | where: "acte", page.acte %}
+    {% assign structure = site.data.DJP.structure-dom-juan  %}
+
 {% endif %}
 
 {% assign verses = acte_scenes | where: "scene", page.scene %}
@@ -35,7 +39,7 @@ layout: default
 	</div>
 	<div >
        <div class="row col-12" >
-			<h1 class=" text-primary pt-2 pb-2 pl-4" ><a href="/{{play}}/" title='{{page.page_title}}' class = 'text-primary'>{{ page.page_title }}</a> -  
+			<h1 class=" text-primary pt-2 pb-2 pl-4" ><a href="/{{play}}/" title='{{page.page_title}}' class = 'text-primary'>{{ page.page_title }}</a> -
 				<span >{{page.location}}</span>
 			</h1>
 		</div>

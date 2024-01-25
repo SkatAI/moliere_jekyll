@@ -6,6 +6,8 @@
     {% assign personnages = site.data.FSC.personnages-les-fourberies-de-scapin %}
 {% elsif page.play == 'le-malade-imaginaire' %}
     {% assign personnages = site.data.LMI.personnages-le-malade-imaginaire %}
+{% elsif page.play == 'dom-juan' %}
+    {% assign personnages = site.data.DJP.personnages-dom-juan %}
 {% else %}
     {% assign personnages = play %}
 {% endif %}

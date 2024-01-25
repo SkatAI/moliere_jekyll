@@ -1,29 +1,31 @@
 
-{% if ((page.url contains 'le-medecin-malgre-lui') 
-    or 
-    (page.url contains 'l-avare') 
-    or 
-    (page.url contains 'les-fourberies-de-scapin') ) 
+{% if ((page.url contains 'le-medecin-malgre-lui')
+    or
+    (page.url contains 'l-avare')
+    or
+    (page.url contains 'les-fourberies-de-scapin') )
     or
     (page.url contains 'le-malade-imaginaire') )
+    or
+    (page.url contains 'dom-juan') )
 %}
 
 
     <div class = "">
-        <a href= "{{site.baseurl}}/{{page.play}}/acte-1-scene-1/" 
-            title="{{page.page_title}} Acte 1 scène 1" 
+        <a href= "{{site.baseurl}}/{{page.play}}/acte-1-scene-1/"
+            title="{{page.page_title}} Acte 1 scène 1"
             class="ml-0 btn btn-light {% if page.url contains 'acte-' %}active{% endif %}">La pièce</a>
 
-        <a href="{{site.baseurl}}/{{page.play}}/resume"  
-            title="{{page.page_title}} Le résumé"  
+        <a href="{{site.baseurl}}/{{page.play}}/resume"
+            title="{{page.page_title}} Le résumé"
             class=" btn btn-light {% if page.url contains 'resume' %}active{% endif %}">Le Résumé</a>
 
-        <a href="{{site.baseurl}}/{{page.play}}/personnages"  
-            title="{{page.page_title}} Les personnages" 
+        <a href="{{site.baseurl}}/{{page.play}}/personnages"
+            title="{{page.page_title}} Les personnages"
             class=" btn btn-light {% if page.url contains 'personnages' %}active{% endif %}"> Les personnages </a>
 
-        <a href="{{site.baseurl}}/{{page.play}}/"  
-            title="{{page.page_title}} L'analyse" 
+        <a href="{{site.baseurl}}/{{page.play}}/"
+            title="{{page.page_title}} L'analyse"
             class=" btn btn-light">L'analyse </a>
 
     {% if page.play contains 'le-malade-imaginaire' %}

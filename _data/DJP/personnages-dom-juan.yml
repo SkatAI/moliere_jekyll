@@ -1,0 +1,158 @@
+---
+- name: Charlotte
+  avatar: /assets/images/dom-juan/characters/charlotte-circle.png
+  bio: "Une paysanne"
+  long_bio: "Charlotte est une pauvre paysanne, promise sans enthousiasme à
+Pierrot un pauvre paysan [Acte II, scène 1]. Elle succombe
+rapidement aux avances de Don Juan et accepte de se marier avec
+lui [Acte II, scène 2] puis se chamaille avec Mathurine [Acte II,
+scène 4] à qui Don Juan a aussi promis le mariage."
+  featured: "True"
+
+- name: Don Carlos
+  avatar: /assets/images/dom-juan/characters/don-carlos-circle.png
+  bio: "Le frère d’Elvire"
+  long_bio: "Le frère d’Elvire est profondément blessé dans son honneur par
+Don Juan qui a délaissé Elvire. Mais Don Juan le sauve in
+extremis, de brigands [Acte III, scène 3]. Don Carlos se
+considère alors son obligé et empêche son frère Don Alonse de se
+venger [Acte III, scène 4]."
+  featured: "True"
+
+- name: Don Juan
+  avatar: /assets/images/dom-juan/characters/don-juan-circle.png
+  bio: "Libertin"
+  long_bio: "Don Juan, personnage principal, est un hédoniste sans vergogne.
+Il fuit son mariage avec Done Elvire pour séduire Mathurine, puis
+s'amourache de Charlotte.  «comme Alexandre je souhaiterais qu’il
+y eût d’autres mondes pour y pouvoir étendre mes conquêtes
+amoureuses» [Acte I, scène 2, v36] Ses dons d'orateur et de
+baratineur lui permettent de charmer ses conquêtes amoureuses .
+«…je me percerais le cœur de mille coups si j’avais eu la moindre
+pensée de vous trahir.» [Acte II, scène 2, v173] et de convaincre
+ses adversaires. Mais Don Juan est aussi un lâche qui se défausse
+sur Sganarelle, son serviteur, à la moindre difficulté. Don Juan
+est un athée, bien que cela ne soit pas explicite [Acte III,
+scène 1] et un rationaliste. «Je crois que deux et deux font
+quatre, Sganarelle et que quatre et quatre font huit.» [Acte III,
+scène 1, v321]. Enfin, il rejoint Molière dans sa critique des
+médecins."
+  featured: "True"
+
+- name: M Dimanche
+  avatar: /assets/images/dom-juan/characters/mdimanche-circle.png
+  bio: "Un créancier"
+  long_bio: "Créancier de Don Juan, il lui rend visite pour obtenir paiement,
+mais Don Juan l'embobine avec de belles paroles. [Acte IV, scène
+3]"
+  featured: "True"
+
+- name: Pierrot
+  avatar: /assets/images/dom-juan/characters/pierrot-circle.png
+  bio: "Un paysan, fiancé de Charlotte"
+  long_bio: "Un paysan pauvre, amoureux de Charlotte qui doit l'épouser. Il
+sauve Don Juan de la noyade [Acte II, scène 1], et reproche à
+Charlotte de l'aimer sans passion. Il confronte ensuite Don Juan
+[Acte II, scène 3] qui veut lui ravir son amour."
+  featured: "True"
+
+- name: Sganarelle
+  avatar: /assets/images/dom-juan/characters/sganarelle-circle.png
+  bio: "Le valet de Don Juan"
+  long_bio: "Le valet de Don Juan, Sganarelle désapprouve le mode de vie de
+son maître, tout au long de la pièce. «je vous dirai franchement
+que je n’approuve point votre méthode» [Acte 1, scène 2] «Mon
+Maître est un fourbe» [Acte II, scène 4], «vous serez damné à
+tous les Diables.» [Acte V, scène 2] La lâcheté de Don Juan le
+met fréquemment dans une position inconfortable. S'étant déguisé
+en médecin par hasard, il défend la médecine face à un Don Juan
+sceptique [Acte III, scène 1]. Sganarelle s'avère aussi être un
+homme superstitieux «il n’y a rien de plus vrai que le Moine
+bourru ; et je me ferai pendre pour celui-là » [Acte III, scène
+1]. Ce personnage de Sganarelle est moins facétieux que celui
+d'autres pièces comme Le Médecin Malgré Lui."
+  featured: "True"
+
+- name: Don Alonse
+  avatar: /assets/images/dom-juan/characters/don-alonse-circle.png
+  bio: "Frère d’Elvire"
+  long_bio: "Frère d’Elvire qui essaie de convaincre Don Carlos de se venger
+de Don Juan [Acte III, scène 4]"
+  featured: "False"
+
+- name: Don Louis
+  avatar: /assets/images/dom-juan/characters/don-louis-circle.png
+  bio: "Le père de Don Juan"
+  long_bio: "Le père de Don Juan exprime sa profonde déception et son désarroi
+face aux comportements indignes de son fils «sache, fils indigne,
+que la tendresse paternelle est poussée à bout par tes actions»
+[Acte IV, scène 4]. Puis il se réjouit de  la prétendue
+reconversion de son fils [Acte V, scène 1]."
+  featured: "False"
+
+- name: Done Elvire
+  avatar: /assets/images/dom-juan/characters/done-elvire-circle.png
+  bio: "La femme de Don Juan"
+  long_bio: "Elvire est la femme de Don Juan qu'il a délaissé sans
+explications alors qu'elle avait renoncé au couvent pour
+l'épouser. Sa colère lorsqu'elle confronte Don Juan  [Acte I,
+scène 3], se transforme en pardon et en «un amour pur et
+désintéressé» [Acte IV, scène 6]"
+  featured: "False"
+
+- name: Gusman
+  avatar: /assets/images/dom-juan/characters/gusman-circle.png
+  bio: "L'écuyer d’Elvire"
+  long_bio: "L'écuyer d’Elvire, il donne la réplique à Saganarelle, dans la
+première scène de la pièce"
+  featured: "False"
+
+- name: La Ramée
+  avatar: /assets/images/dom-juan/characters/laramee-circle.png
+  bio: "Un spadassin"
+  long_bio: "Un spadassin"
+  featured: "False"
+
+- name: La Statue du Commandeur
+  avatar: /assets/images/dom-juan/characters/commandeur-circle.png
+  bio: "Une statue"
+  long_bio: "La statue du Commandeur que Don Juan à tué. Elle parle à Don Juan
+lui montrant ainsi l'existence de l'au-delà. «On n’a pas besoin
+de lumières quand on est conduit par le Ciel.» [Acte IV, scène 8]"
+  featured: "False"
+
+- name: La Violette
+  avatar: /assets/images/dom-juan/characters/laviolette-circle.png
+  bio: "Un laquais de Dom Juan"
+  long_bio: "Un laquais de Dom Juan"
+  featured: "False"
+
+- name: Le spectre
+  avatar: /assets/images/dom-juan/characters/le-spectre-circle.png
+  bio: "Un fantôme"
+  long_bio: "Un fantôme qui enjoint Don Juan à se repentir «Don Juan n’a plus
+qu’un moment à pouvoir profiter de la miséricorde du Ciel, et
+s’il ne se repent ici sa perte est résolue.» [Acte V, scène 5]"
+  featured: "False"
+
+- name: Mathurine
+  avatar: /assets/images/dom-juan/characters/mathurine-circle.png
+  bio: "Une paysanne"
+  long_bio: "Une paysanne, aussi courtisée par Don Juan. Elle se chamaille
+avec Charlotte à son sujet [Acte II, scène 4]"
+  featured: "False"
+
+- name: Pelerin
+  avatar: /assets/images/dom-juan/characters/pelerin-circle.png
+  bio: "Un pauvre"
+  long_bio: "Un pauvre à qui don Juan demande son chemin. Il refuse de se
+parjurer même pour un louis d'or . [Acte III, scène 2]"
+  featured: "False"
+
+- name: Ragotin
+  avatar: /assets/images/dom-juan/characters/ragotin-circle.png
+  bio: "Un laquais de Dom Juan"
+  long_bio: "Un laquais de Dom Juan"
+  featured: "False"
+
+---
