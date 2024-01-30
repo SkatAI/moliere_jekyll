@@ -1,6 +1,7 @@
 ---
 title: "Plan du site"
 permalink: "/plan-du-site.html"
+description: "plan du site Moliere.love les pièces de Moliere en francais moderne simplifié."
 ---
 
 
