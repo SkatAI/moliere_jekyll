@@ -12,7 +12,7 @@ play: "le-malade-imaginaire"
 sticky_quote: "« Mademoiselle, ne plus ne moins que la statue de Memnon rendoit un son harmonieux, lorsqu’elle venoit à être éclairée des rayons du soleil; tout de même me sens-je animé d’un doux transport à l’apparition du soleil de vos beautés. Et comme les naturalistes remarquent que la fleur nommée héliotrope tourne sans cesse vers cet astre du jour, aussi mon cœur dores-en-avant tournera-t-il toujours vers les astres resplendissants de vos yeux adorables, ainsi que vers son pôle unique.  »
 
 
-<a href='./le-malade-imaginaire/acte-2-scene-5#v414'  title='Thomas Diafoirus, Acte 2, scène 5'>Thomas Diafoirus, Acte 2, scène 5</a>"
+<a href='./le-malade-imaginaire/acte-2-scene-5/#v414'  title='Thomas Diafoirus, Acte 2, scène 5'>Thomas Diafoirus, Acte 2, scène 5</a>"
 
 left_text: "À la quatrième représentation, Molière, jouant le rôle d'Argan, tombe réellement malade mais fait de son mieux pour dissimuler sa douleur. Comme les comédiens comprennent la gravité de sa condition, ils ferment les rideaux. Contrairement à la légende postérieure, Molière ne décède pas sur scène. Les médecins l'escortent chez lui, où il succombe quelques heures plus tard, entouré de sa femme, Armande Béjart, et de proches. Préalablement à sa mort, il sollicite un prêtre pour recevoir les derniers sacrements, renonçant symboliquement, mais formellement par écrit, au métier de comédien en raison de l'excommunication des comédiens. Malheureusement, le prêtre arrive trop tard.
 
