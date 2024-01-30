@@ -19,7 +19,7 @@ La pièce alterne scènes longues et scènes courtes, ce qui lui confère un cer
 Il y a 2 grandes scènes comiques.
 <ul>
 <li>
-<a href = '/les-fourberies-de-scapin/acte-2-scene-11' class = 'text-purple'>[Scène 11 acte 2]</a>, où Scapin prétend que Léandre, a été enlevé par des turcs et se trouve sur une galère et qu'il lui faut payer une rançon afin de le libérer. Géronte répète pas moins de 8 fois la phrase si connue \"Mais qu'allait il faire dans cette galère!\"
+<a href = '/les-fourberies-de-scapin/acte-2-scene-11/' class = 'text-purple'>[Scène 11 acte 2]</a>, où Scapin prétend que Léandre, a été enlevé par des turcs et se trouve sur une galère et qu'il lui faut payer une rançon afin de le libérer. Géronte répète pas moins de 8 fois la phrase si connue \"Mais qu'allait il faire dans cette galère!\"
 </li>
 <li>
 <a href='/les-fourberies-de-scapin/acte-3-scene-2/' class = 'text-purple'>[Acte 3 scene 2]</a> La fameuse scène du sac et de la bastonnade. Scapin fait croire à Géronte que des gascons, amis du frère de Hyacinte, veulent le tuer car il a essayé de faire annuler le mariage entre Hyacinte et Octave. Géronte se cache dans un sac et Scapin fait semblant de se battre avec les gascons en question. Il en profite pour frapper Géronte et assouvir ainsi sa vengeance. Mais Géronte comprend la supercherie
