@@ -9,6 +9,7 @@ categories: [ ]
 image: assets/images/les-fourberies-de-scapin/les-fourberies-de-scapin.png
 tags: [sticky]
 play: "les-fourberies-de-scapin"
+description: "Au delà des scènes de farces où les bastonnades et les quiproquos s'enchaînent, le personnage de Scapin dépasse la simple dimension comique dans un désir de vengeance punitive. "
 sticky_quote: "«<em>  À vous dire la vérité, il y a peu de choses qui me soient impossibles, quand je m’en veux mêler. J’ai sans doute reçu du ciel un génie assez beau pour toutes les fabriques de ces gentillesses d’esprit, de ces galanteries ingénieuses à qui le vulgaire ignorant donne le nom de fourberies ; et je puis dire, sans vanité, qu’on n’a guère vu d’homme qui fût plus habile ouvrier de ressorts et d’intrigues, qui ait acquis plus de gloire que moi dans ce noble métier. Mais, ma foi, le mérite est trop maltraité aujourd’hui  </em>»
 <a href='./les-fourberies-de-scapin/acte-1-scene-2/#v40'  title='Scapin, Acte 1, scène 2'>Scapin, Acte 1, scène 2</a>;"
 left_text: "

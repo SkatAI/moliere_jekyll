@@ -7,7 +7,7 @@ categories: [ ]
 image: assets/images/le-medecin-malgre-lui/scenes/acte-1-scene-1.png
 tags: [sticky]
 play: "le-medecin-malgre-lui"
-
+description: "Une comédie légère au rythme endiablé construite sur la défiance de Molière vis à vis de la médecine de son époque."
 
 sticky_quote: "«<em> Je trouve que c'est le meilleur métier de tous, car que l'on fasse bien ou mal, on est toujours payé de la même manière. Les erreurs ne nous affectent pas et c'est toujours la faute de celui qui meurt. En fin de compte, le bon côté de cette profession est que les morts sont très honnêtes et discrets, et on ne les entend jamais se plaindre du médecin qui les a tués. </em>»
 <a href='./le-medecin-malgre-lui/acte-3-scene-1/#v456'  title='Sganarelle, Acte 3, scène 1'>Sganarelle, Acte 3, scène 1</a>
