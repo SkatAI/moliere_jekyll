@@ -1,0 +1,100 @@
+alerts:
+- rule: DEPLOYMENT_FAILED
+- rule: DOMAIN_FAILED
+domains:
+- domain: moliere.love
+  type: PRIMARY
+  zone: moliere.love
+ingress:
+  rules:
+  - component:
+      name: moliere-jekyll
+    match:
+      path:
+        prefix: /
+  - match:
+      path:
+        prefix: /medecin-malgre-lui
+    redirect:
+      authority: moliere.love
+      redirect_code: 301
+      uri: /le-medecin-malgre-lui/
+  - match:
+      path:
+        prefix: /fourberies-scapin
+    redirect:
+      authority: moliere.love
+      redirect_code: 301
+      uri: /les-fourberies-de-scapin/
+  - match:
+      path:
+        prefix: /avare
+    redirect:
+      authority: moliere.love
+      redirect_code: 301
+      uri: /l-avare/
+  - match:
+      path:
+        prefix: /about.html
+    redirect:
+      authority: moliere.love
+      redirect_code: 301
+      uri: /contact.html
+  - match:
+      path:
+        prefix: /tags.html
+    redirect:
+      authority: moliere.love
+      redirect_code: 301
+      uri: /
+  - match:
+      path:
+        prefix: /author-molière.html
+    redirect:
+      authority: moliere.love
+      redirect_code: 301
+      uri: /
+  - match:
+      path:
+        prefix: /author-list.html
+    redirect:
+      authority: moliere.love
+      redirect_code: 301
+      uri: /
+  - match:
+      path:
+        prefix: /interview-sganarelle
+    redirect:
+      authority: moliere.love
+      redirect_code: 301
+      uri: /le-medecin-malgre-lui/interview-sganarelle/
+  - match:
+      path:
+        prefix: /le-medecin-malgre-lui/acte-1-scene_1
+    redirect:
+      authority: moliere.love
+      redirect_code: 301
+      uri: /le-medecin-malgre-lui/acte-1-scene-1
+  - match:
+      path:
+        prefix: /privacy-policy.html
+    redirect:
+      authority: moliere.love
+      redirect_code: 301
+      uri: /confidentialite.html
+name: moliere-love-static
+region: lon
+services:
+- dockerfile_path: Dockerfile
+  github:
+    branch: master
+    deploy_on_push: true
+    repo: SkatAI/moliere_jekyll
+  health_check:
+    failure_threshold: 2
+    period_seconds: 3
+  http_port: 80
+  instance_count: 1
+  instance_size_slug: basic-xxs
+  name: moliere-jekyll
+  source_dir: /
