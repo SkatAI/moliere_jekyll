@@ -26,7 +26,14 @@
 
         <a href="{{site.baseurl}}/{{page.play}}/"
             title="{{page.page_title}} L'analyse"
-            class=" btn btn-light">L'analyse </a>
+            class=" btn btn-light
+            {% if (page.url contains 'personnages') or (page.url contains 'acte-') or  (page.url contains 'resume') or (page.url contains 'interview') %}
+            none
+            {% else %}
+            active
+            {% endif %}
+
+            ">L'analyse </a>
 
     {% if page.play contains 'le-malade-imaginaire' %}
         <a href="{{site.baseurl}}/{{page.play}}/interview-argan-malade-imaginaire/"

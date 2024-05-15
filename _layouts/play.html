@@ -3,30 +3,12 @@ layout: default
 ---
 
 <div class="container" >
-
-
-    <!-- Begin post excerpts, let's highlight the first 4 posts on top -->
-    <div class="row ">
-
-        <!-- latest post -->
-
-            <div class="card-body px-0 mb-4 d-flex flex-column align-items-left">
-                <h1 class = "mb">
-                {{page.page_title}}
-                </h1>
-            </div>
-    </div>
-<!-- Sticky - add sticky tag to the post you want to highlight here - tags: [sticky] -->
-
-
-<!-- Begin post excerpts, let's highlight the first 4 posts on top -->
-    <div class="row ">
-
+    <div class="row  mt-4">
         <!-- latest post -->
         <div class="col-md-6">
-            <div class="sticky-top sticky-top-offset"> 
+            <div class="sticky-top sticky-top-offset">
                 <h2 class="font-weight-bold spanborder"><span>
-                Analyse
+                Analyse de la pièce
                 </span></h2>
 
                 <p class="excerpt" style="color: dark; text-align:left;">
@@ -43,9 +25,6 @@ layout: default
         <div class="col-md-6">
             {% include scenes-featured.html %}
         </div>
-
     </div>
-
-
 
 </div>

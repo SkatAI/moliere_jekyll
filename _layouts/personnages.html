@@ -6,10 +6,10 @@ layout: default
 <div class="container">
 
 
-<div class="row" >
+<div class="row mt-4" >
 
     <div class="col-md-6 main-loop mr-4">
-    <h1 class="font-weight-bold spanborder"><span>Les personnages principaux</span></h1>
+    <h2 class="font-weight-bold spanborder"><span>Les personnages principaux</span></h1>
 
         {% assign principal_chars = personnages | where: "featured", "True" %}
         {% assign secondaire_chars = personnages | where: "featured", "False" %}

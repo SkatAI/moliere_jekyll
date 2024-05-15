@@ -40,31 +40,38 @@
     <!-- Navbar -->
     <nav id="MagicMenu" class="topnav navbar navbar-expand-lg navbar-light bg-white fixed-top" >
     <div class="container" >
-    <!-- <div class="col-2" > -->
         <a class="navbar-brand text-indigo" href="/"><strong>Moliere.love</strong></a>
-<!--     </div>
-    <div class="col-10" >
- -->        <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation">
+        <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="navbar-collapse collapse" id="navbarColor02">
                {% include menu-header.html %}
         </div>
-    <!-- </div> -->
     </div>
     </nav>
 
-    <nav id="MagicMenu2" class=" navbar navbar-expand-lg navbar-light bg-white " >
+    <main role="main" class="site-content">
+
     <div class="container " >
-        <div class="col-2" >
-        </div>
-        <div class="col-10 pl-0" >
-            {% include sub-menu-header.html %}
+        <div class="row col-12 mt-4" >
+            <h1 class=" text-primary " >
+                <a href="/{{page.play}}/" title='{{page.title}}' class = 'text-primary'>{{ page.page_title }}</a>
+            </h1>
         </div>
     </div>
-    </nav>
-    <!-- Content -->
-    <main role="main" class="site-content">
+
+
+
+        <nav id="MagicMenu2" class=" navbar navbar-expand-lg navbar-light bg-white " >
+            <div class="container " >
+                <div class="row" >
+                <div class="col-md-12" >
+                    {% include sub-menu-header.html %}
+                </div>
+                </div>
+            </div>
+        </nav>
+
         {{ content }}
     </main>
 
