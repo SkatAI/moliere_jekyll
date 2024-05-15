@@ -1,6 +1,7 @@
 .line-gutter {
-  flex: 0 0 1.5rem;
-  max-width: 1.5rem; }
+  flex: 0 0 1.0rem;
+  max-width: 1.0rem;
+}
 
 
 .debug{
