@@ -2,7 +2,7 @@
 layout: play
 acte: 1
 scene: 1
-title: "Personnages, résumé et principales scènes - Les Fourberies de Scapin"
+title: "Analyse des Fourberies de Scapin - scènes importantes"
 page_title: "Les Fourberies de Scapin"
 author: moliere
 categories: [ ]

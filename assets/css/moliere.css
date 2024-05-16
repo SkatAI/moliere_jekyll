@@ -2,6 +2,10 @@
   flex: 0 0 1.0rem;
   max-width: 1.0rem;
 }
+.line-gutter-large {
+  flex: 0 0 2.0rem;
+  max-width: 2.0rem;
+}
 
 
 .debug{

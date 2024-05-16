@@ -1,6 +1,6 @@
 ---
 layout: play
-title:  "Résumé, personnages et principales scènes du Médecin malgré lui"
+title:  "Analyse du Médecin malgré lui - scènes importantes"
 page_title:  "Le Médecin malgré lui"
 author: moliere
 categories: [ ]

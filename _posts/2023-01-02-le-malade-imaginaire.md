@@ -2,7 +2,7 @@
 layout: play
 acte: 1
 scene: 1
-title:  "Personnages, résumé et principales scènes Le Malade Imaginaire"
+title:  "Analyse du Malade Imaginaire - scènes importantes"
 page_title:  "Le Malade Imaginaire"
 author: moliere
 categories: [ ]
