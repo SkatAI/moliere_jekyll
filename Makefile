@@ -22,7 +22,7 @@ jekyll_build_watch:
 
 .PHONY: serve_local
 jekyll_serve_local:
-	bundle exec jekyll serve --port 4000
+	JEKYLL_ENV=production bundle exec jekyll serve --port 4000
 	@echo 'go to:   http://0.0.0.0:4000'
 
 .PHONY: build run clean

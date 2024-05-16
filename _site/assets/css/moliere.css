@@ -1,10 +1,10 @@
 .line-gutter {
-  flex: 0 0 1.0rem;
-  max-width: 1.0rem;
-}
-.line-gutter-large {
   flex: 0 0 2.0rem;
   max-width: 2.0rem;
+}
+.line-gutter-large {
+  flex: 0 0 4.0rem;
+  max-width: 4.0rem;
 }
 
 
@@ -38,8 +38,9 @@
 }
 
 .scene-summary {
-    font-style: oblique;
-    font-size: 1.0rem;
+    /* font-style: oblique; */
+    font-size: 0.95rem;
+    color: #625f69 !important;
 
 }
 
@@ -75,6 +76,7 @@
 
 .text-modern2 {
     font-family: "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+    line-height: 1.5;
     color: #212529 !important;
 }
 
@@ -85,6 +87,10 @@
     line-height: 1.5;
     color: #6c757d !important;
     font-style: italic !important;
+}
+
+.text-original-version {
+    font-family: Lora, serif;
 }
 
 /* link in exerptcs */

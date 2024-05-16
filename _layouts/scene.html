@@ -63,7 +63,7 @@ layout: default
 	<div class="row justify-content-center " >
 
 		<div class="col-md-12" >
-			<div class="row justify-content-left" >
+			<div class="row " >
 				<div class = "line-gutter" >
 				</div>
 				<div class="col-md-5 justify-content-left text-dark spanborder" >
@@ -74,8 +74,8 @@ layout: default
 				<div class = "col-md-1" >
 				</div>
 
-				<div class="col-md-5 justify-content-right font-weight-bold text-muted font-italic" >
-    				<h4 class = "text-right spanborder">
+				<div class="col-md-5 justify-content-right  text-right  spanborder" >
+    				<h4 class = " text-original-version font-italic">
     					Version Originale
     				</h4>
 				</div>
@@ -84,24 +84,23 @@ layout: default
 
 			{% for verse in verses %}
 
-			<div class="row justify-content-left mt-1"  >
-				<div class = " text-gray small mt-1 line-gutter " >
-					<a id='v{{verse.verse_id}}' class=''>
+
+			<div class="row  mt-1"  >
+				<div class = " text-gray small line-gutter mt-1" >
+					<a id='v{{verse.verse_id}}'>
 					{{verse.verse_id}}
 					</a>
 				</div>
 
-				<div class = "col-sm-10 col-md-10" >
-					<span  class="font-weight-bold text-success  " >
+				<div class = "flex-grow-1 font-weight-bold text-success " >
 					{{ verse.char }}
-					</span>
 				</div>
 			</div>
 
 			<div class="row "  >
-				<div class = "line-gutter" >
+				<div class = "line-gutter d-none d-md-block " >
 				</div>
-				<div class="col-md-5 justify-content-left text-modern2" >
+				<div class="col-md-5 text-modern2 mb-2 pl-0  " >
 					{{ verse.modern }}
 				</div>
 				<div class = "col-md-1 align-self-center  d-none d-md-block" >
