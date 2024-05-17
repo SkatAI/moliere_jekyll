@@ -93,9 +93,17 @@
     font-family: Lora, serif;
 }
 
-/* link in exerptcs */
-a.link_play {
-  font-weight: bold;
-  color: #e8f3ec;
-  !important;
+.column-wrapper {
+    display: flex;
+    flex-wrap: wrap;
 }
+.column-a {
+    flex: 0 1 auto;
+}
+.column-b {
+    flex: 1 1 auto;
+}
+
+
+
+

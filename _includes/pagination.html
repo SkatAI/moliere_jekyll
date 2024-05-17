@@ -3,6 +3,9 @@
 {% assign actes_array = structure[0]['actes_arr'] | split: ","  %}
 
 
+
+<div class="column-wrapper">
+  <div class="column-a mr-2">
 <nav aria-label="...">
   <ul class="pagination " >
     <li class="page-item disabled" >
@@ -19,7 +22,12 @@
             {% endif %}
     {% endfor %}
 
-    <li class="page-item disabled"  style="margin-left: 2%">
+
+    </ul>
+  </div>
+  <div class="column-b  ">
+    <ul class="pagination " >
+    <li class="page-item disabled"  >
       <a class="page-link" href="#" tabindex="-1">Scène</a>
     </li>
     {% for scene_idx in scenes_array  %}
@@ -35,3 +43,5 @@
   </ul>
 
 </nav>
+</div>
+</div>
