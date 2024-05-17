@@ -7,10 +7,10 @@ categories: [dom-juan]
 image: /assets/images/dom-juan/dom-juan.png
 tags: []
 play: "dom-juan"
-description: "Dom juan est un personnage complexe qu'il faut remettre dans le contexte de son époque pour comprendre son libertinage, athéisme et son refus des conventions. Sganarelle a le rôle classique du valet effronté."
+description: "Dom Juan est un personnage complexe qu'il faut remettre dans le contexte de son époque pour comprendre son libertinage, athéisme et son refus des conventions. Sganarelle a le rôle classique du valet effronté."
 ---
 
-# Dom juan
+# Dom Juan
 
 Dom Juan est un jeune noble libertin qui mène une vie dissolue et dénuée de morale.
 
