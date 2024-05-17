@@ -40,6 +40,10 @@ layout: default
 		<div class="row ">
 			<div class="col-md-12 "  >
 				<h3  class="text-primary">{{page.location}}</h4>
+					{% if page.summary_title  %}
+					<strong>{{page.summary_title }}</strong>
+					{% endif %}
+
 			</div>
 		</div>
 
