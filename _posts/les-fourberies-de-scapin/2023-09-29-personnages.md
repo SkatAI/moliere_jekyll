@@ -10,6 +10,7 @@ play: "les-fourberies-de-scapin"
 network: graph-characters.png
 ---
 
+# Scapin
 
 Scapin est un personnage complexe.
 

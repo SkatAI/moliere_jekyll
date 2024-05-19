@@ -10,7 +10,6 @@ play: "l-avare"
 network: graph-characters.png
 ---
 
-# Harpagon
 
 
 
