@@ -7,6 +7,7 @@ categories: [l-avare]
 image: /assets/images/l-avare/lavare.png
 tags: []
 play: "l-avare"
+network: graph-characters.png
 ---
 
 # Harpagon

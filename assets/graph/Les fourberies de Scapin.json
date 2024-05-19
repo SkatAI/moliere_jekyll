@@ -1,0 +1,333 @@
+{
+  "style": {
+    "font-family": "sans-serif",
+    "background-color": "#FAFCFF",
+    "background-image": "",
+    "background-size": "100%",
+    "node-color": "#4C8EDA",
+    "border-width": 2,
+    "border-color": "#2870c2",
+    "radius": 25,
+    "node-padding": 5,
+    "node-margin": 2,
+    "outside-position": "auto",
+    "node-icon-image": "",
+    "node-background-image": "",
+    "icon-position": "inside",
+    "icon-size": 64,
+    "caption-position": "inside",
+    "caption-max-width": 200,
+    "caption-color": "#ffffff",
+    "caption-font-size": 10,
+    "caption-font-weight": "normal",
+    "label-position": "outside",
+    "label-display": "bare",
+    "label-color": "#ffffff",
+    "label-background-color": "#4C8EDA",
+    "label-border-color": "#4C8EDA",
+    "label-border-width": 0,
+    "label-font-size": 10,
+    "label-padding": 2,
+    "label-margin": 2,
+    "directionality": "directed",
+    "detail-position": "inline",
+    "detail-orientation": "parallel",
+    "arrow-width": 1,
+    "arrow-color": "#A5ABB6",
+    "margin-start": 0,
+    "margin-end": 0,
+    "margin-peer": 20,
+    "attachment-start": "normal",
+    "attachment-end": "normal",
+    "relationship-icon-image": "",
+    "type-color": "#000000",
+    "type-background-color": "#ffffff",
+    "type-border-color": "#000000",
+    "type-border-width": 0,
+    "type-font-size": 10,
+    "type-padding": 2,
+    "property-position": "outside",
+    "property-alignment": "colon",
+    "property-color": "#000000",
+    "property-font-size": 10,
+    "property-font-weight": "normal"
+  },
+  "nodes": [
+    {
+      "id": "n0",
+      "position": {
+        "x": 225.29757675937773,
+        "y": -203.11924713887345
+      },
+      "caption": "Scapin",
+      "style": {
+        "radius": 70,
+        "node-color": "#f44e3b",
+        "caption-font-size": 22,
+        "caption-font-weight": "bold"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n1",
+      "position": {
+        "x": 7.043358758937416,
+        "y": -203.11924713887345
+      },
+      "caption": "Géronte",
+      "style": {
+        "radius": 55,
+        "node-color": "#c45100",
+        "caption-font-size": 20
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n2",
+      "position": {
+        "x": 443.55179475981805,
+        "y": -202.29554010913483
+      },
+      "caption": "Argante",
+      "labels": [],
+      "properties": {},
+      "style": {
+        "radius": 55,
+        "node-color": "#c45100",
+        "caption-font-size": 20
+      }
+    },
+    {
+      "id": "n3",
+      "position": {
+        "x": 123.97340034741529,
+        "y": -443.01359857944726
+      },
+      "caption": "Hyacinthe",
+      "labels": [],
+      "properties": {},
+      "style": {
+        "radius": 32,
+        "node-color": "#68bc00",
+        "caption-font-size": 14
+      }
+    },
+    {
+      "id": "n4",
+      "position": {
+        "x": 116.17202210164213,
+        "y": -14.10285766722967
+      },
+      "caption": "Léandre",
+      "labels": [],
+      "properties": {},
+      "style": {
+        "radius": 38,
+        "node-color": "#fcc400",
+        "caption-font-size": 18
+      }
+    },
+    {
+      "id": "n5",
+      "position": {
+        "x": 508.2164483067473,
+        "y": -443.01359857944726
+      },
+      "caption": "Octave",
+      "labels": [],
+      "properties": {},
+      "style": {
+        "radius": 41,
+        "node-color": "#68bc00",
+        "caption-font-size": 16
+      }
+    },
+    {
+      "id": "n6",
+      "position": {
+        "x": 391.76427251971216,
+        "y": -344.2707362476319
+      },
+      "caption": "Sylvestre",
+      "labels": [],
+      "properties": {},
+      "style": {
+        "radius": 62,
+        "caption-font-size": 18
+      }
+    },
+    {
+      "id": "n7",
+      "position": {
+        "x": 334.4278249686106,
+        "y": -13.287280107152128
+      },
+      "caption": "Zerbinette",
+      "labels": [],
+      "properties": {},
+      "style": {
+        "radius": 32,
+        "node-color": "#fcc400",
+        "caption-font-size": 16
+      }
+    },
+    {
+      "id": "n8",
+      "position": {
+        "x": 225.29757675937773,
+        "y": -344.2707362476319
+      },
+      "caption": "Carle",
+      "labels": [],
+      "properties": {},
+      "style": {
+        "radius": 28,
+        "caption-font-size": 14
+      }
+    },
+    {
+      "id": "n9",
+      "position": {
+        "x": 7.043358758937416,
+        "y": -344.2707362476319
+      },
+      "caption": "Nérine",
+      "labels": [],
+      "properties": {},
+      "style": {
+        "radius": 27,
+        "caption-font-size": 14
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "n0",
+      "type": "",
+      "style": {},
+      "properties": {
+        "père": "fils"
+      },
+      "fromId": "n2",
+      "toId": "n5"
+    },
+    {
+      "id": "n1",
+      "type": "",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {
+        "père": "fille"
+      },
+      "fromId": "n2",
+      "toId": "n7"
+    },
+    {
+      "id": "n2",
+      "type": "",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {
+        "père": "fils"
+      },
+      "fromId": "n1",
+      "toId": "n4"
+    },
+    {
+      "id": "n3",
+      "type": "",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {
+        "père": "fille"
+      },
+      "fromId": "n1",
+      "toId": "n3"
+    },
+    {
+      "id": "n4",
+      "type": "mariés",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {},
+      "fromId": "n3",
+      "toId": "n5"
+    },
+    {
+      "id": "n5",
+      "type": "serviteur",
+      "style": {},
+      "properties": {},
+      "fromId": "n0",
+      "toId": "n4"
+    },
+    {
+      "id": "n6",
+      "type": "amoureux",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {},
+      "fromId": "n4",
+      "toId": "n7"
+    },
+    {
+      "id": "n7",
+      "type": "fourberies",
+      "style": {},
+      "properties": {},
+      "fromId": "n0",
+      "toId": "n1"
+    },
+    {
+      "id": "n8",
+      "type": "fourberies",
+      "style": {},
+      "properties": {},
+      "fromId": "n0",
+      "toId": "n2"
+    },
+    {
+      "id": "n9",
+      "type": "amis",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {},
+      "fromId": "n6",
+      "toId": "n0"
+    },
+    {
+      "id": "n10",
+      "type": "valet",
+      "style": {},
+      "properties": {},
+      "fromId": "n6",
+      "toId": "n5"
+    },
+    {
+      "id": "n11",
+      "type": "amis",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {},
+      "fromId": "n8",
+      "toId": "n0"
+    },
+    {
+      "id": "n12",
+      "type": "nourrice",
+      "style": {},
+      "properties": {},
+      "fromId": "n9",
+      "toId": "n3"
+    }
+  ]
+}

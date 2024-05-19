@@ -1,0 +1,416 @@
+{
+  "style": {
+    "font-family": "sans-serif",
+    "background-color": "#FAFCFF",
+    "background-image": "",
+    "background-size": "100%",
+    "node-color": "#4C8EDA",
+    "border-width": 2,
+    "border-color": "#2870c2",
+    "radius": 25,
+    "node-padding": 5,
+    "node-margin": 2,
+    "outside-position": "auto",
+    "node-icon-image": "",
+    "node-background-image": "",
+    "icon-position": "inside",
+    "icon-size": 64,
+    "caption-position": "inside",
+    "caption-max-width": 200,
+    "caption-color": "#ffffff",
+    "caption-font-size": 10,
+    "caption-font-weight": "normal",
+    "label-position": "outside",
+    "label-display": "bare",
+    "label-color": "#ffffff",
+    "label-background-color": "#4C8EDA",
+    "label-border-color": "#4C8EDA",
+    "label-border-width": 0,
+    "label-font-size": 10,
+    "label-padding": 2,
+    "label-margin": 2,
+    "directionality": "directed",
+    "detail-position": "inline",
+    "detail-orientation": "parallel",
+    "arrow-width": 1,
+    "arrow-color": "#A5ABB6",
+    "margin-start": 0,
+    "margin-end": 0,
+    "margin-peer": 20,
+    "attachment-start": "normal",
+    "attachment-end": "normal",
+    "relationship-icon-image": "",
+    "type-color": "#000000",
+    "type-background-color": "#ffffff",
+    "type-border-color": "#000000",
+    "type-border-width": 0,
+    "type-font-size": 10,
+    "type-padding": 2,
+    "property-position": "outside",
+    "property-alignment": "colon",
+    "property-color": "#000000",
+    "property-font-size": 10,
+    "property-font-weight": "normal"
+  },
+  "nodes": [
+    {
+      "id": "n0",
+      "position": {
+        "x": -331.21691132019265,
+        "y": 43.559858580402164
+      },
+      "caption": "Dom Juan",
+      "style": {
+        "radius": 70,
+        "node-color": "#f44e3b",
+        "caption-font-size": 20
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n1",
+      "position": {
+        "x": -97.75105539965423,
+        "y": 43.559858580402164
+      },
+      "caption": "Sganarelle",
+      "style": {
+        "radius": 62,
+        "node-color": "#f44e3b",
+        "caption-font-size": 20
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n2",
+      "position": {
+        "x": -201.6051116589974,
+        "y": -86.05194108079303
+      },
+      "caption": "Done Elvire",
+      "style": {
+        "node-color": "#68ccca",
+        "radius": 35
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n3",
+      "position": {
+        "x": -71.82783150826256,
+        "y": -86.05194108079303
+      },
+      "caption": "Don Carlos",
+      "style": {
+        "radius": 24
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n4",
+      "position": {
+        "x": -223.1574758393702,
+        "y": -214.02708726769526
+      },
+      "caption": "Don Alonse",
+      "style": {},
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n5",
+      "position": {
+        "x": -331.2169047129432,
+        "y": -139.73890634404773
+      },
+      "caption": "Charlotte",
+      "style": {
+        "node-color": "#68ccca",
+        "radius": 28
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n6",
+      "position": {
+        "x": -423.60322107720475,
+        "y": -116.45793050291586
+      },
+      "caption": "Mathurine",
+      "style": {
+        "node-color": "#68ccca"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n7",
+      "position": {
+        "x": -423.60322107720475,
+        "y": -214.02708726769526
+      },
+      "caption": "Pierrot",
+      "style": {
+        "radius": 23,
+        "caption-font-size": 14
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n8",
+      "position": {
+        "x": -331.21691132019265,
+        "y": 226.85862350485206
+      },
+      "caption": "M Dimanche",
+      "style": {
+        "radius": 25
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n9",
+      "position": {
+        "x": -495.1852265310835,
+        "y": 125.49171337284992
+      },
+      "caption": "Don Louis",
+      "style": {
+        "radius": 26,
+        "node-color": "#fb9e00"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n10",
+      "position": {
+        "x": -109.83871682046643,
+        "y": -177.81833591932394
+      },
+      "caption": "Gusman",
+      "style": {},
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n11",
+      "position": {
+        "x": -514.5156762446395,
+        "y": 43.559858580402164
+      },
+      "caption": "Statue",
+      "style": {
+        "node-color": "#194d33"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n12",
+      "position": {
+        "x": -489.9582982270783,
+        "y": -48.0895238818228
+      },
+      "caption": "Le Spectre",
+      "style": {
+        "node-color": "#194d33"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n13",
+      "position": {
+        "x": -201.6051116589974,
+        "y": 173.17165824159736
+      },
+      "caption": "La Ramée",
+      "style": {},
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n14",
+      "position": {
+        "x": -402.1252548000552,
+        "y": 212.5877972407627
+      },
+      "caption": "Pélerin",
+      "style": {},
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n15",
+      "position": {
+        "x": -260.30856784033006,
+        "y": 212.5877972407627
+      },
+      "caption": "Ragotin",
+      "style": {},
+      "labels": [],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "n2",
+      "type": "Frère",
+      "style": {},
+      "properties": {},
+      "toId": "n3",
+      "fromId": "n2"
+    },
+    {
+      "id": "n3",
+      "type": "Frère",
+      "style": {},
+      "properties": {},
+      "toId": "n4",
+      "fromId": "n2"
+    },
+    {
+      "id": "n4",
+      "type": "Épouse",
+      "style": {
+        "arrow-width": 3
+      },
+      "properties": {},
+      "toId": "n0",
+      "fromId": "n2"
+    },
+    {
+      "id": "n5",
+      "type": "Séduit",
+      "style": {},
+      "properties": {},
+      "fromId": "n0",
+      "toId": "n5"
+    },
+    {
+      "id": "n6",
+      "type": "Séduit",
+      "style": {},
+      "properties": {},
+      "fromId": "n0",
+      "toId": "n6"
+    },
+    {
+      "id": "n7",
+      "type": "Fiancé",
+      "style": {},
+      "properties": {},
+      "toId": "n5",
+      "fromId": "n7"
+    },
+    {
+      "id": "n9",
+      "type": "Père",
+      "style": {
+        "arrow-width": 3
+      },
+      "properties": {},
+      "toId": "n0",
+      "fromId": "n9"
+    },
+    {
+      "id": "n10",
+      "type": "Ecuyer",
+      "style": {
+        "arrow-width": 1
+      },
+      "properties": {},
+      "toId": "n10",
+      "fromId": "n2"
+    },
+    {
+      "id": "n11",
+      "type": "Créancier",
+      "style": {},
+      "properties": {},
+      "fromId": "n8",
+      "toId": "n0"
+    },
+    {
+      "id": "n12",
+      "type": "Sauve la vie",
+      "style": {},
+      "properties": {},
+      "fromId": "n0",
+      "toId": "n3"
+    },
+    {
+      "id": "n14",
+      "type": "Juge",
+      "style": {},
+      "properties": {},
+      "fromId": "n11",
+      "toId": "n0"
+    },
+    {
+      "id": "n15",
+      "type": "Juge",
+      "style": {},
+      "properties": {},
+      "toId": "n0",
+      "fromId": "n12"
+    },
+    {
+      "id": "n16",
+      "type": "Vengeance",
+      "style": {},
+      "properties": {},
+      "fromId": "n4",
+      "toId": "n0"
+    },
+    {
+      "id": "n17",
+      "type": "",
+      "style": {
+        "detail-position": "above",
+        "detail-orientation": "parallel",
+        "margin-peer": 20,
+        "attachment-start": "normal",
+        "directionality": "undirected",
+        "arrow-width": 5
+      },
+      "properties": {
+        "Valet": "Maître"
+      },
+      "fromId": "n1",
+      "toId": "n0"
+    },
+    {
+      "id": "n18",
+      "type": "Aumone",
+      "style": {},
+      "properties": {},
+      "fromId": "n14",
+      "toId": "n0"
+    },
+    {
+      "id": "n19",
+      "type": "Laquais",
+      "style": {},
+      "properties": {},
+      "fromId": "n15",
+      "toId": "n0"
+    },
+    {
+      "id": "n20",
+      "type": "prévient",
+      "style": {},
+      "properties": {},
+      "fromId": "n13",
+      "toId": "n0"
+    }
+  ]
+}

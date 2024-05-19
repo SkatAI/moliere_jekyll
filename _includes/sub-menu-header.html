@@ -24,6 +24,7 @@
     {% assign colwidth  = 'col-sm-4' %}
 {% endif %}
 
+{% assign colwidth  = 'col-sm-4' %}
 <div class="row">
     <div class="col-12 {{colwidth}}">
         <a href= "{{site.baseurl}}/{{page.play}}/acte-1-scene-1/"
@@ -39,36 +40,43 @@
         <a href="{{site.baseurl}}/{{page.play}}/personnages/"
             title="{{page.page_title}} Les personnages"
             class="d-block btn btn-light {% if page.url contains 'personnages' %}active{% endif %}">Personnages</a>
+        </div>
+    </div>
+
+{% if page.play contains 'l-avare' %}
+<div class="row mt-1">
+    <div class="col-12 {{colwidth}}">
+
+    <a href="{{site.baseurl}}/{{page.play}}/interview-harpagon/"
+    title="{{page.page_title}} L'interview"
+    class="d-block btn btn-light {% if page.url contains 'interview' %}active{% endif %}">Interview</a>
+</div>
+</div>
+{% endif %}
 
 
     {% if page.play contains 'le-malade-imaginaire' %}
-        </div>
+    <div class="row mt-1">
         <div class="col-12 {{colwidth}}">
-
         <a href="{{site.baseurl}}/{{page.play}}/interview-argan-malade-imaginaire/"
             title="{{page.page_title}} L'interview"
             class="d-block btn btn-light {% if page.url contains 'interview' %}active{% endif %}">Interview</a>
-    {% endif %}
-
-    {% if page.play contains 'l-avare' %}
         </div>
-        <div class="col-12 {{colwidth}}">
-
-        <a href="{{site.baseurl}}/{{page.play}}/interview-harpagon/"
-            title="{{page.page_title}} L'interview"
-            class="d-block btn btn-light {% if page.url contains 'interview' %}active{% endif %}">Interview</a>
+    </div>
     {% endif %}
+
 
     {% if page.play contains 'le-medecin-malgre-lui' %}
-        </div>
+    <div class="row mt-1">
+
         <div class="col-12 {{colwidth}}">
 
         <a href="{{site.baseurl}}/{{page.play}}/interview-sganarelle/"
             title="{{page.page_title}} L'interview"
             class="d-block btn btn-light {% if page.url contains 'interview' %}active{% endif %}">Interview</a>
+        </div>
+        </div>
     {% endif %}
 
-    </div>
-</div>
 {% endif %}
 

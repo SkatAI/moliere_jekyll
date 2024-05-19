@@ -7,20 +7,21 @@ categories: [les-fourberies-de-scapin]
 image: /assets/images/les-fourberies-de-scapin/characters/scapin-circle.png
 tags: []
 play: "les-fourberies-de-scapin"
+network: graph-characters.png
 ---
 
 
-Scapin est un personnage complexe. 
+Scapin est un personnage complexe.
 
-- On apprend qu'il a un passé de criminel. Il a passé 3 ans dans les galères. 
-- Il avoue à Léandre l'avoir battu et volé. 
-- Il insiste pour se venger de Géronte en allant jusqu'à le battre violemment. 
+- On apprend qu'il a un passé de criminel. Il a passé 3 ans dans les galères.
+- Il avoue à Léandre l'avoir battu et volé.
+- Il insiste pour se venger de Géronte en allant jusqu'à le battre violemment.
 - Il est résolu et n'a pas peur de prendre des risques
 
 
-Sa sagacité et son ingéniosité lui permettent de tromper les deux pères et d'aider leur fils. Il est présenté comme un serviteur rusé et sûrement sympathique pour la foule des spectateurs. 
+Sa sagacité et son ingéniosité lui permettent de tromper les deux pères et d'aider leur fils. Il est présenté comme un serviteur rusé et sûrement sympathique pour la foule des spectateurs.
 
-Mais sa motivation reste un mystère. 
+Mais sa motivation reste un mystère.
 
 Plusieurs répliques définissent son caractère
 
@@ -40,5 +41,5 @@ Analyse du personnage tirée des [Notes de travail par Denis Podalydès](https:/
 
 "_Scapin met en scène les autres : Octave dans la première scène, lui faisant répéter le rôle qu’il devra jouer devant son père. Puis Sylvestre. Jusqu’à Géronte lui-même. Il ne cesse de proposer à ses interlocuteurs des situations, des compositions, des personnages à jouer_.
 
-_Il échappe, nous échappe (scappare), fugitif, changeant, en métamorphose constante, comme un personnage de Shakespeare. 
+_Il échappe, nous échappe (scappare), fugitif, changeant, en métamorphose constante, comme un personnage de Shakespeare.
 Pas d’identité a priori mais perpétuellement en mouvement. En fuite, en esquive, en leurre._"

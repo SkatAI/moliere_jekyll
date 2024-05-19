@@ -1,0 +1,438 @@
+{
+  "style": {
+    "font-family": "sans-serif",
+    "background-color": "#FAFCFF",
+    "background-image": "",
+    "background-size": "100%",
+    "node-color": "#4C8EDA",
+    "border-width": 2,
+    "border-color": "#2870c2",
+    "radius": 25,
+    "node-padding": 5,
+    "node-margin": 2,
+    "outside-position": "auto",
+    "node-icon-image": "",
+    "node-background-image": "",
+    "icon-position": "inside",
+    "icon-size": 64,
+    "caption-position": "inside",
+    "caption-max-width": 200,
+    "caption-color": "#ffffff",
+    "caption-font-size": 10,
+    "caption-font-weight": "normal",
+    "label-position": "outside",
+    "label-display": "bare",
+    "label-color": "#ffffff",
+    "label-background-color": "#4C8EDA",
+    "label-border-color": "#4C8EDA",
+    "label-border-width": 0,
+    "label-font-size": 10,
+    "label-padding": 2,
+    "label-margin": 2,
+    "directionality": "directed",
+    "detail-position": "inline",
+    "detail-orientation": "parallel",
+    "arrow-width": 1,
+    "arrow-color": "#A5ABB6",
+    "margin-start": 0,
+    "margin-end": 0,
+    "margin-peer": 20,
+    "attachment-start": "normal",
+    "attachment-end": "normal",
+    "relationship-icon-image": "",
+    "type-color": "#000000",
+    "type-background-color": "#ffffff",
+    "type-border-color": "#000000",
+    "type-border-width": 0,
+    "type-font-size": 10,
+    "type-padding": 2,
+    "property-position": "outside",
+    "property-alignment": "colon",
+    "property-color": "#000000",
+    "property-font-size": 10,
+    "property-font-weight": "normal"
+  },
+  "nodes": [
+    {
+      "id": "n0",
+      "position": {
+        "x": 40.00513138320975,
+        "y": 14.64528250352079
+      },
+      "caption": "Harpagon",
+      "style": {
+        "node-color": "#d33115",
+        "caption-color": "#ffffff",
+        "radius": 60,
+        "caption-font-size": 25,
+        "caption-font-weight": "bold"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n1",
+      "position": {
+        "x": 183.3985490504081,
+        "y": -98.32838080911627
+      },
+      "caption": "Cléante",
+      "style": {
+        "node-color": "#d33115",
+        "radius": 44,
+        "caption-font-size": 18,
+        "caption-color": "#ffffff"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n2",
+      "position": {
+        "x": 445.8519316144868,
+        "y": 14.64528250352077
+      },
+      "caption": "Anselme",
+      "style": {
+        "radius": 28,
+        "node-color": "#fe9200",
+        "caption-font-size": 16
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n3",
+      "position": {
+        "x": 40.00513138320975,
+        "y": 195.1731460554368
+      },
+      "caption": "Frosine",
+      "style": {
+        "radius": 37,
+        "caption-font-size": 20
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n4",
+      "position": {
+        "x": 46.12325821474897,
+        "y": -177.5843069261682
+      },
+      "caption": "La Flèche",
+      "style": {
+        "radius": 32,
+        "node-color": "#009ce0"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n5",
+      "position": {
+        "x": 289.1283862032458,
+        "y": 14.64528250352079
+      },
+      "caption": "Marianne",
+      "style": {
+        "radius": 31,
+        "node-color": "#fe9200",
+        "caption-font-size": 14
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n6",
+      "position": {
+        "x": -95.9905423131134,
+        "y": -121.35039119280238
+      },
+      "caption": "Maître Jacques",
+      "style": {
+        "node-color": "#fa28ff"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n7",
+      "position": {
+        "x": 357.7862375390953,
+        "y": 150.63185733159332
+      },
+      "caption": "Valère",
+      "style": {
+        "radius": 40,
+        "node-color": "#fe9200",
+        "caption-font-size": 16
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n8",
+      "position": {
+        "x": 195.77415463645679,
+        "y": 150.63185733159332
+      },
+      "caption": "Élise",
+      "style": {
+        "node-color": "#d33115",
+        "radius": 34,
+        "caption-font-size": 16
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n9",
+      "position": {
+        "x": -95.9905423131134,
+        "y": 133.36969555535447
+      },
+      "caption": "Brindavoine",
+      "style": {
+        "radius": 27,
+        "node-color": "#fa28ff"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n10",
+      "position": {
+        "x": -139.12809186407728,
+        "y": -20.511639454954164
+      },
+      "caption": "Dame Claude",
+      "style": {
+        "node-color": "#fa28ff"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n11",
+      "position": {
+        "x": -133.82829564013377,
+        "y": 63.351023109111836
+      },
+      "caption": "La Merluche",
+      "style": {
+        "radius": 27,
+        "node-color": "#fa28ff"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n12",
+      "position": {
+        "x": -95.9905423131134,
+        "y": 239.1731460554368
+      },
+      "caption": "Commissaire",
+      "style": {
+        "radius": 28,
+        "caption-font-size": 14
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n13",
+      "position": {
+        "x": -29.785182890871177,
+        "y": -153.84344073924603
+      },
+      "caption": "Maître Simon",
+      "style": {
+        "radius": 26,
+        "node-color": "#fa28ff"
+      },
+      "labels": [],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "n0",
+      "type": "",
+      "style": {
+        "arrow-color": "#0062b1",
+        "directionality": "undirected"
+      },
+      "properties": {
+        "pere": "fils"
+      },
+      "fromId": "n1",
+      "toId": "n0"
+    },
+    {
+      "id": "n1",
+      "type": "",
+      "style": {
+        "arrow-color": "#0062b1",
+        "directionality": "undirected"
+      },
+      "properties": {
+        "pere": "fille"
+      },
+      "fromId": "n0",
+      "toId": "n8"
+    },
+    {
+      "id": "n3",
+      "type": "",
+      "style": {
+        "arrow-color": "#0062b1",
+        "directionality": "undirected"
+      },
+      "properties": {
+        "pere": "fille"
+      },
+      "toId": "n5",
+      "fromId": "n2"
+    },
+    {
+      "id": "n4",
+      "type": "",
+      "style": {
+        "arrow-color": "#0062b1",
+        "directionality": "undirected"
+      },
+      "properties": {
+        "pere": "fils"
+      },
+      "fromId": "n2",
+      "toId": "n7"
+    },
+    {
+      "id": "n5",
+      "type": "veut épouser",
+      "style": {
+        "detail-position": "above"
+      },
+      "properties": {},
+      "fromId": "n0",
+      "toId": "n5"
+    },
+    {
+      "id": "n6",
+      "type": "valet",
+      "style": {},
+      "properties": {},
+      "fromId": "n4",
+      "toId": "n1"
+    },
+    {
+      "id": "n7",
+      "type": "vole",
+      "style": {},
+      "properties": {},
+      "fromId": "n4",
+      "toId": "n0"
+    },
+    {
+      "id": "n8",
+      "type": "amoureux",
+      "style": {
+        "detail-position": "above"
+      },
+      "properties": {},
+      "fromId": "n1",
+      "toId": "n5"
+    },
+    {
+      "id": "n10",
+      "type": "cuisinier",
+      "style": {},
+      "properties": {},
+      "fromId": "n6",
+      "toId": "n0"
+    },
+    {
+      "id": "n11",
+      "type": "amoureux",
+      "style": {
+        "detail-position": "above"
+      },
+      "properties": {},
+      "fromId": "n7",
+      "toId": "n8"
+    },
+    {
+      "id": "n13",
+      "type": "ne veut pas épouser",
+      "style": {
+        "detail-position": "above"
+      },
+      "properties": {},
+      "fromId": "n8",
+      "toId": "n2"
+    },
+    {
+      "id": "n14",
+      "type": "serviteur",
+      "style": {},
+      "properties": {},
+      "fromId": "n9",
+      "toId": "n0"
+    },
+    {
+      "id": "n15",
+      "type": "serviteur",
+      "style": {},
+      "properties": {},
+      "fromId": "n11",
+      "toId": "n0"
+    },
+    {
+      "id": "n16",
+      "type": "courtier",
+      "style": {},
+      "properties": {},
+      "fromId": "n13",
+      "toId": "n0"
+    },
+    {
+      "id": "n17",
+      "type": "servante",
+      "style": {},
+      "properties": {},
+      "fromId": "n10",
+      "toId": "n0"
+    },
+    {
+      "id": "n18",
+      "type": "manipule",
+      "style": {},
+      "properties": {},
+      "fromId": "n3",
+      "toId": "n0"
+    },
+    {
+      "id": "n19",
+      "type": "aide",
+      "style": {
+        "detail-position": "above"
+      },
+      "properties": {},
+      "fromId": "n3",
+      "toId": "n1"
+    },
+    {
+      "id": "n20",
+      "type": "aide",
+      "style": {
+        "detail-position": "above"
+      },
+      "properties": {},
+      "fromId": "n3",
+      "toId": "n8"
+    }
+  ]
+}

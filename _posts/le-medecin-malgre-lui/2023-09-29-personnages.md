@@ -7,6 +7,7 @@ categories: [le-medecin-malgre-lui]
 image: /assets/images/le-medecin-malgre-lui/mml-01.png
 tags: []
 play: "le-medecin-malgre-lui"
+network: graph-characters.png
 ---
 
 

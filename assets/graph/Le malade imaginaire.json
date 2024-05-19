@@ -1,0 +1,367 @@
+{
+  "style": {
+    "font-family": "sans-serif",
+    "background-color": "#FAFCFF",
+    "background-image": "",
+    "background-size": "100%",
+    "node-color": "#4C8EDA",
+    "border-width": 2,
+    "border-color": "#2870c2",
+    "radius": 25,
+    "node-padding": 5,
+    "node-margin": 2,
+    "outside-position": "auto",
+    "node-icon-image": "",
+    "node-background-image": "",
+    "icon-position": "inside",
+    "icon-size": 64,
+    "caption-position": "inside",
+    "caption-max-width": 200,
+    "caption-color": "#ffffff",
+    "caption-font-size": 10,
+    "caption-font-weight": "normal",
+    "label-position": "outside",
+    "label-display": "bare",
+    "label-color": "#ffffff",
+    "label-background-color": "#4C8EDA",
+    "label-border-color": "#4C8EDA",
+    "label-border-width": 0,
+    "label-font-size": 10,
+    "label-padding": 2,
+    "label-margin": 2,
+    "directionality": "directed",
+    "detail-position": "inline",
+    "detail-orientation": "parallel",
+    "arrow-width": 1,
+    "arrow-color": "#A5ABB6",
+    "margin-start": 0,
+    "margin-end": 0,
+    "margin-peer": 20,
+    "attachment-start": "normal",
+    "attachment-end": "normal",
+    "relationship-icon-image": "",
+    "type-color": "#000000",
+    "type-background-color": "#ffffff",
+    "type-border-color": "#000000",
+    "type-border-width": 0,
+    "type-font-size": 10,
+    "type-padding": 2,
+    "property-position": "outside",
+    "property-alignment": "colon",
+    "property-color": "#000000",
+    "property-font-size": 10,
+    "property-font-weight": "normal"
+  },
+  "nodes": [
+    {
+      "id": "n0",
+      "position": {
+        "x": 521.4173502951361,
+        "y": -109.08407810211477
+      },
+      "caption": "Argan",
+      "style": {
+        "radius": 70,
+        "node-color": "#f44e3b",
+        "caption-font-size": 24,
+        "caption-font-weight": "bold"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n1",
+      "position": {
+        "x": 703.3114496351546,
+        "y": -4.067470884150211
+      },
+      "caption": "Angélique",
+      "style": {
+        "radius": 36,
+        "node-color": "#68bc00",
+        "caption-font-size": 14
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n2",
+      "position": {
+        "x": 339.52325756236706,
+        "y": -4.067459440058542
+      },
+      "caption": "Béline",
+      "labels": [],
+      "properties": {},
+      "style": {
+        "radius": 32,
+        "node-color": "#000000",
+        "caption-font-size": 14
+      }
+    },
+    {
+      "id": "n3",
+      "position": {
+        "x": 416.4007430771715,
+        "y": -290.97817744213387
+      },
+      "caption": "Béralde",
+      "labels": [],
+      "properties": {},
+      "style": {
+        "radius": 42,
+        "node-color": "#fe9200",
+        "caption-font-size": 18
+      }
+    },
+    {
+      "id": "n4",
+      "position": {
+        "x": 747.7414826910214,
+        "y": 124.14442473712164
+      },
+      "caption": "Cléante",
+      "labels": [],
+      "properties": {},
+      "style": {
+        "radius": 33,
+        "node-color": "#009ce0",
+        "caption-font-size": 14
+      }
+    },
+    {
+      "id": "n5",
+      "position": {
+        "x": 536.9514154097167,
+        "y": 124.14442473712164
+      },
+      "caption": "Thomas Diafoirus",
+      "style": {
+        "radius": 28,
+        "node-color": "#009ce0"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n6",
+      "position": {
+        "x": 309.33852298787116,
+        "y": -188.1105541258216
+      },
+      "caption": "Toinette",
+      "style": {
+        "radius": 60,
+        "node-color": "#fe9200",
+        "caption-font-size": 20
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n7",
+      "position": {
+        "x": 747.7414826910214,
+        "y": -109.0840781021148
+      },
+      "caption": "Louison",
+      "style": {
+        "radius": 28,
+        "node-color": "#68bc00",
+        "caption-font-size": 14
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n8",
+      "position": {
+        "x": 383.17781999028944,
+        "y": 124.14442473712164
+      },
+      "caption": "Monsieur Diafoirus",
+      "style": {
+        "radius": 30,
+        "node-color": "#808080"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n9",
+      "position": {
+        "x": 649.7063339075959,
+        "y": -275.3846729596522
+      },
+      "caption": "Monsieur Fleurant",
+      "style": {
+        "radius": 26,
+        "node-color": "#808080"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n10",
+      "position": {
+        "x": 577.8200482521702,
+        "y": -311.40235910869194
+      },
+      "caption": "Monsieur Purgon",
+      "style": {
+        "radius": 27,
+        "node-color": "#808080"
+      },
+      "labels": [],
+      "properties": {}
+    },
+    {
+      "id": "n11",
+      "position": {
+        "x": 703.3114496351546,
+        "y": -214.10068532007907
+      },
+      "caption": "Monsieur de Bonnefoy",
+      "style": {
+        "radius": 27,
+        "node-color": "#808080"
+      },
+      "labels": [],
+      "properties": {}
+    }
+  ],
+  "relationships": [
+    {
+      "id": "n0",
+      "type": "amoureux",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {},
+      "fromId": "n1",
+      "toId": "n4"
+    },
+    {
+      "id": "n1",
+      "type": "ne veut pas épouser",
+      "style": {},
+      "properties": {},
+      "fromId": "n1",
+      "toId": "n5"
+    },
+    {
+      "id": "n2",
+      "type": "belle-mère",
+      "style": {},
+      "properties": {},
+      "fromId": "n2",
+      "toId": "n1"
+    },
+    {
+      "id": "n3",
+      "type": "mariés",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {},
+      "fromId": "n2",
+      "toId": "n0"
+    },
+    {
+      "id": "n4",
+      "type": "frères",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {},
+      "fromId": "n3",
+      "toId": "n0"
+    },
+    {
+      "id": "n5",
+      "type": "",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {
+        "père": "fils"
+      },
+      "fromId": "n5",
+      "toId": "n8"
+    },
+    {
+      "id": "n6",
+      "type": "",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {
+        "père": "fille"
+      },
+      "toId": "n0",
+      "fromId": "n1"
+    },
+    {
+      "id": "n7",
+      "type": "servante",
+      "style": {},
+      "properties": {},
+      "fromId": "n6",
+      "toId": "n2"
+    },
+    {
+      "id": "n8",
+      "type": "sermonne",
+      "style": {},
+      "properties": {},
+      "fromId": "n6",
+      "toId": "n0"
+    },
+    {
+      "id": "n9",
+      "type": "soeurs",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {},
+      "fromId": "n1",
+      "toId": "n7"
+    },
+    {
+      "id": "n10",
+      "type": "",
+      "style": {
+        "directionality": "undirected"
+      },
+      "properties": {
+        "père": "fille"
+      },
+      "fromId": "n0",
+      "toId": "n7"
+    },
+    {
+      "id": "n11",
+      "type": "pharmacien",
+      "style": {},
+      "properties": {},
+      "fromId": "n9",
+      "toId": "n0"
+    },
+    {
+      "id": "n12",
+      "type": "médecin",
+      "style": {},
+      "properties": {},
+      "fromId": "n10",
+      "toId": "n0"
+    },
+    {
+      "id": "n13",
+      "type": "notaire",
+      "style": {},
+      "properties": {},
+      "fromId": "n11",
+      "toId": "n0"
+    }
+  ]
+}

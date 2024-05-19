@@ -4,11 +4,21 @@ layout: default
 
 {% include load_personnages.html %}
 <div class="container">
-
+    {% if page.network %}
+        <div class="char-network-container">
+            <img class="char-network-image" alt="réseau des personnages de {{page.page_title}}" src="/assets/images/{{page.play}}/{{page.network}}" >
+        </div>
+    {% endif %}
 
 <div class="row mt-4" >
 
-    <div class="col-md-6 main-loop mr-4">
+    <div class="col-md-12 mt-4 ">
+        <img src = "{{site.baseurl}}{{page.image}}" class = "pl-4 mb-2 w-50 float-right" alt="{{page.page_title}}">
+        {{ content }}
+    </div>
+
+
+    <div class="col-md-12 mt-4 main-loop ">
     <h2 class="font-weight-bold spanborder"><span>Les personnages principaux</span></h1>
 
         {% assign principal_chars = personnages | where: "featured", "True" %}
@@ -19,7 +29,7 @@ layout: default
                     <div class="row" >
                     {% if char.avatar %}
                     <div class="col-md-3 ">
-                        <img class="w-100" src="{{ char.avatar }}" alt="{{ char.name }}">
+                        <img class="w-100 pl-2 pr-2" src="{{ char.avatar }}" alt="{{ char.name }}">
                     </div>
                     {% endif %}
 
@@ -50,10 +60,8 @@ layout: default
         <div  class = "mb-2">
             <div class="row " >
             {% if char.avatar %}
-            <div class="col-md-3 text-right">
-                <p class="excerpt">
-                <img class="w-100" src="{{ char.avatar }}" alt="{{ char.name }}">
-                </p>
+            <div class="col-md-3 text-center">
+                <img class="w-50" src="{{ char.avatar }}" alt="{{ char.name }}">
             </div>
             {% endif %}
 
@@ -77,10 +85,6 @@ layout: default
 
     </div>
 
-    <div class="col-md-5 mt-2 ml-2">
-        <img src = "{{site.baseurl}}{{page.image}}" class = "mb-2 w-50 float-right" alt="{{page.page_title}}">
-        {{ content }}
-    </div>
 
 </div>
 
