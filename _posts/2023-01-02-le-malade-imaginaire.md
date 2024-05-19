@@ -2,7 +2,7 @@
 layout: play
 acte: 1
 scene: 1
-title:  "Analyse du Malade Imaginaire - scènes importantes"
+title:  "Analyse du Malade Imaginaire"
 page_title:  "Le Malade Imaginaire"
 author: moliere
 categories: [ ]
@@ -10,7 +10,7 @@ image: assets/images/le-malade-imaginaire/le-malade-imaginaire.png
 tags: [sticky]
 play: "le-malade-imaginaire"
 description: "Argan grand hypocondriaque est le miroir de nos angoisses sur la maladie et la mort. Le Malade Imaginaire incarne la défiance de Molière vis à vis de la médecine de son époque. Sujet d'un totale modernité."
-sticky_quote: "« Mademoiselle, ne plus ne moins que la statue de Memnon rendoit un son harmonieux, lorsqu’elle venoit à être éclairée des rayons du soleil; tout de même me sens-je animé d’un doux transport à l’apparition du soleil de vos beautés. Et comme les naturalistes remarquent que la fleur nommée héliotrope tourne sans cesse vers cet astre du jour, aussi mon cœur dores-en-avant tournera-t-il toujours vers les astres resplendissants de vos yeux adorables, ainsi que vers son pôle unique.  »
+sticky_quote: "«<em> Mademoiselle, ne plus ne moins que la statue de Memnon rendoit un son harmonieux, lorsqu’elle venoit à être éclairée des rayons du soleil; tout de même me sens-je animé d’un doux transport à l’apparition du soleil de vos beautés. Et comme les naturalistes remarquent que la fleur nommée héliotrope tourne sans cesse vers cet astre du jour, aussi mon cœur dores-en-avant tournera-t-il toujours vers les astres resplendissants de vos yeux adorables, ainsi que vers son pôle unique. </em> »
 
 
 <a href='./le-malade-imaginaire/acte-2-scene-5/#v414'  title='Thomas Diafoirus, Acte 2, scène 5'>Thomas Diafoirus, Acte 2, scène 5</a>"

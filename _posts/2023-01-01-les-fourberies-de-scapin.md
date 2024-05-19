@@ -2,7 +2,7 @@
 layout: play
 acte: 1
 scene: 1
-title: "Analyse des Fourberies de Scapin - scènes importantes"
+title: "Analyse des Fourberies de Scapin"
 page_title: "Les Fourberies de Scapin"
 author: moliere
 categories: [ ]

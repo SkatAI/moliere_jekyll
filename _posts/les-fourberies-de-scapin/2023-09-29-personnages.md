@@ -1,6 +1,6 @@
 ---
 layout: personnages
-title: "Les personnages"
+title: "Les Fourberies de Scapin, les personnages"
 page_title: "Les Fourberies de Scapin"
 author: moliere
 categories: [les-fourberies-de-scapin]

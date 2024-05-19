@@ -1,6 +1,6 @@
 ---
 layout: play
-title:  "Analyse du Médecin malgré lui - scènes importantes"
+title:  "Analyse du Médecin malgré lui"
 page_title:  "Le Médecin malgré lui"
 author: moliere
 categories: [ ]
