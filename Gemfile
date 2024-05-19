@@ -23,4 +23,5 @@ group :jekyll_plugins do
     gem 'jekyll-seo-tag'
     gem 'jekyll-sass-converter'
     gem 'jekyll-redirect-from'
+    gem 'jekyll-last-modified-at'
 end
