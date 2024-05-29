@@ -1,36 +1,41 @@
 .line-gutter {
-  flex: 0 0 2.0rem;
-  max-width: 2.0rem;
+    flex: 0 0 2.0rem;
+    max-width: 2.0rem;
 }
+
 .line-gutter-large {
-  flex: 0 0 4.0rem;
-  max-width: 4.0rem;
+    flex: 0 0 4.0rem;
+    max-width: 4.0rem;
 }
 
 
-.debug{
+.debug {
     border: 1px solid #F00;
 }
-.debug-b{
+
+.debug-b {
     border: 1px solid #00F;
 }
-.debug-a{
+
+.debug-a {
     border: 1px solid #000;
 }
-.debug-c{
+
+.debug-c {
     border: 1px dashed #0F0;
 }
-.debug-d{
+
+.debug-d {
     border: 1px dashed #F66;
 }
 
 
 .scene-character-vignettes {
-  display: inline-flex;
-  flex-wrap: wrap;
-  width: 100%;
-  margin: 0 ;
-  padding: 0;
+    display: inline-flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0;
+    padding: 0;
 }
 
 .character_name {
@@ -50,7 +55,7 @@
 }
 
 .scene-location {
-    font-family: Georgia,Times,"Times New Roman",serif;
+    font-family: Georgia, Times, "Times New Roman", serif;
     font-size: 2.2rem;
     font-weight: 400;
     line-height: 1.15;
@@ -59,14 +64,15 @@
 
 
 .notebaspage {
-	border-bottom:1px solid #e8f3ec;
-	margin-bottom:0.5rem;
+    border-bottom: 1px solid #e8f3ec;
+    margin-bottom: 0.5rem;
 }
+
 .notebaspage span {
-	border-bottom:1px solid rgba(0,0,0,0.44);
-	display:inline-block;
-	padding-bottom:5px;
-	margin-bottom:-1px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.44);
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: -1px;
 }
 
 .text-modern {
@@ -82,7 +88,7 @@
 
 .text-original {
     font-family: Lora, serif;
-    text-align:right;
+    text-align: right;
     font-size: 0.95rem;
     line-height: 1.5;
     color: #6c757d !important;
@@ -97,9 +103,11 @@
     display: flex;
     flex-wrap: wrap;
 }
+
 .column-a {
     flex: 0 1 auto;
 }
+
 .column-b {
     flex: 1 1 auto;
 }
@@ -115,6 +123,14 @@
 .char-network-image {
     max-width: 100%;
     max-height: 100%;
-    object-fit: contain; /* Maintains aspect ratio while fitting within the container */
+    object-fit: contain;
+    /* Maintains aspect ratio while fitting within the container */
 }
 
+
+#input1 {
+    border: 2px solid #ff0000;
+    background-color: #f0f0f0;
+    padding: 10px;
+    font-size: 16px;
+}
