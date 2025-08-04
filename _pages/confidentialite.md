@@ -8,7 +8,8 @@ moliere.love
 
 # ARTICLE 1 : PREAMBULE
 
-Cette politique de confidentialité s'applique au site : moliere. love.
+Cette politique de confidentialité s'applique au site : moliere.love et l'application pour smartphone Moliere.love.
+
 La présente politique de confidentialité a pour but d'exposer aux utilisateurs du site :
 
 - La manière dont sont collectées et traitées leurs données à caractère personnel. Doivent être considérées comme données personnelles toutes les données étant susceptibles d'identifier un utilisateur. Il s'agit notamment du prénom et du nom, de l'âge, de l'adresse postale, l'adresse mail, la localisation de l'utilisateur ou encore son adresse IP;
@@ -40,33 +41,46 @@ Afin d'être licites, et ce conformément aux exigences de l'article 6 du règle
 
 # ARTICLE 3 : DONNÉES À CARACTÈRE PERSONNEL COLLECTÉES ET TRAITÉES DANS LE CADRE DE LA NAVIGATION SUR LE SITE
 ## A. DONNEES COLLECTEES ET TRAITEES ET MODE DE COLLECTE
-Les données à caractère personnel collectées sur le site Moliere. love sont les suivantes :
-Aucune
+Les données à caractère personnel collectées sur le site et l'application Moliere.love sont les suivantes :
+
+- Aucune
+
 Ces données sont collectées lorsque l'utilisateur effectue l'une des opérations suivantes sur le site :
-Aucune
+- Aucune
+
 Le responsable du traitement conservera dans ses svstèmes informatiques du site et dans des conditions raisonnables de sécurité l'ensemble des données collectées pour une durée de : Cookie d'analyse des visites:
-12 mois.
+- 12 mois.
+
 La collecte et le traitement des données répondent aux finalités suivantes :
-Analyse du traffic
+- Analyse du traffic
+
 Les traitements de données effectués sont fondés sur les bases légales suivantes :
-consentement de l'utilisateur
+- consentement de l'utilisateur
+
 ## B. TRANSMISSION DES DONNÉES A DES TIERS
 Les données peuvent être transmises au(x) tiers ci-après énuméré(s) :
 Google
 ## C. HÉBERGEMENT DES DONNÉES
-Le site Moliere.love est hébergé par : <a remplir>, dont le siège est situé à l'adresse ci-après :
+Le site Moliere.love est hébergé par : digital ocean, dont le siège est situé à l'adresse ci-après :
 <a remplir>
+
 L'hébergeur peut être contacté au numéro de téléphone suivant: <a remplir>
-Les données collectées et traitées par le site sont transférées vers le(s) pavs suivant(s) : <a remplir>.
+
+Les données collectées et traitées par le site sont transférées vers le(s) pavs suivant(s) : Etats Unis d'amerique
 
 # ARTICLE 4: RESPONSABLE DU TRAITEMENT DES DONNÉES ET DÉLÉGUÉ À LA PROTECTION DES DONNÉES
 ## A. LE RESPONSABLE DU TRAITEMENT DES DONNEES
+
+Le responsable du traitement des données est chargé de déterminer les finalités et les moyens mis au service du traitement des données à caractère personnel.
+
 Le responsable du traitement des données à caractère personnel est :
 
-Pas de collecte de données personnelles
+Alexis Perrier
 
- Il peut être contacté de la manière suivante:
-Le responsable du traitement des données est chargé de déterminer les finalités et les moyens mis au service du traitement des données à caractère personnel.
+Il peut être contacté de la manière suivante : rgpd@moliere.love
+
+Il n'y a pas de collecte de données personnelles
+
 
 ## B. OBLIGATIONS DU RESPONSABLE DU TRAITEMENT DES DONNEES
 Le responsable du traitement s'engage à protéger les données à caractère personnel collectées, à ne pas les transmettre à des tiers sans que l'utilisateur n'en ait été informé et à respecter les finalités pour lesquelles ces données ont été collectées.
@@ -78,12 +92,15 @@ Dans le cas où l'intégrité, la confidentialité ou la sécurité des données
 ## C. LE DÉLÉGUÉ À LA PROTECTION DES DONNÉES
 Par ailleurs, l'utilisateur est informé qu'un Délégué à la Protection des Données a été nommé : Alexis Perrier.
 Le rôle du Délégué à la Protection des Données et de s'assurer la bonne mise en œuvre des dispositions nationales et supranationales relatives à la collecte et au traitement des données à caractère personnel. Il peut également être nommé DPO (pour Data Protection Officer).
+
 Le déléqué à la protection des données peut être joint de la manière suivante :
 rgpd@moliere.love
 
 # ARTICLE 5: DROITS DE L'UTILISATEUR
 Conformément à la réglementation concernant le traitement des données à caractère personnel, l'utilisateur possède les droits ci-après énumérés.
+
 Afin que le responsable du traitement des données fasse droit à sa demande, l'utilisateur est tenu de lui communiquer : ses prénom et nom ainsi que son adresse e-mail.
+
 Le responsable du traitement des données est tenu de répondre à l'utilisateur dans un délai de 30 (trente)
 jours maximum.
 
@@ -130,8 +147,10 @@ Ce consentement de l'utilisateur est considéré comme valide pour une durée de
 
 ## a. Opposition de l'utilisateur à l'utilisation de fichiers "cookies" par le site
 Les cookies non essentiels au fonctionnement du site ne sont déposés sur le terminal de l'utilisateur qu'après avoir obtenu son consentement. L'utilisateur peut retirer son consentement à tout moment, de la manière suivante:
+
 Supprimer les cookie de Cookiebot dans votre navigateur et recharger le site
 De manière plus générale, il est porté à la connaissance de l'utilisateur qu'il peut s'opposer à l'enregistrement de ces fichiers "cookies" en configurant son logiciel de navigation.
+
 Pour information, l'utilisateur peut trouver aux adresses suivantes les démarches à suivre afin de configurer son logiciel de navigation pour s'opposer à l'enregistrement des fichiers "cookies"
 
 - Chrome : https://support.google.com/accounts/answer/61416?hI=fr
@@ -144,9 +163,36 @@ b. Description des fichiers "cookies" utilisés par le site
 Léditeur du site attire l'attention de l'utilisateur sur le fait que les cookies suivants sont utilisés lors de sa navigation:
 
 # ARTICLE 7 : CONDITIONS DE MODIFICATION DE LA POLITIQUE DE CONFIDENTIALITÉ
+
 La présente politique de confidentialité peut être consultée à tout moment à l'adresse ci-après indiquée :
 https://moliere.love/confidentialite.html
 
 L'éditeur du site se réserve le droit de la modifier afin de garantir sa conformité avec le droit en vigueur.
 Par conséquent, l'utilisateur est invité à venir consulter régulièrement cette politique de confidentialité afin de se tenir informé des derniers changements qui lui seront apportés.
-Il est porté à la connaissance de l'utilisateur que la dernière mise à jour de la présente politique de confidentialité est intervenue le : 25/09/2023.
+
+Il est porté à la connaissance de l'utilisateur que la dernière mise à jour de la présente politique de confidentialité date du 04/08/2025
+
+
+### **Protection des données des enfants**
+
+**ARTICLE X : PROTECTION DES DONNÉES DES ENFANTS**
+
+Notre application est destinée à un public de tout âge, y compris les enfants. Nous accordons une attention particulière à la protection des données personnelles des enfants de moins de 15 ans, conformément à la législation française et au RGPD.
+
+Nous ne collectons pas intentionnellement de données personnelles auprès d’enfants de moins de 15 ans sans le consentement de leurs parents ou responsables légaux. Si nous découvrons que nous avons collecté des données personnelles d’un enfant sans autorisation parentale, nous prendrons des mesures pour supprimer ces informations dans les plus brefs délais.
+
+Si un parent ou tuteur souhaite demander la suppression des données d’un enfant, il peut nous contacter à l’adresse suivante : rgpd@moliere.love
+
+
+### **Utilisation de services tiers**
+
+*(Inclure ce paragraphe **seulement si vous utilisez des outils analytiques, de la publicité ou tout service externe** dans votre app — sinon, indiquez clairement que ce n’est pas le cas.)*
+
+**ARTICLE X : UTILISATION DE SERVICES TIERS**
+
+Notre application peut faire appel à des services tiers pour améliorer l’expérience utilisateur, tels que des outils d’analyse ou des modules externes. Ces services peuvent collecter certaines données anonymes ou agrégées concernant l’utilisation de l’application.
+
+Nous veillons à ce que ces services respectent la réglementation en vigueur sur la protection des données personnelles. Vous trouverez plus d’informations sur les pratiques de confidentialité de ces tiers dans leur propre politique de confidentialité.
+
+Si vous souhaitez connaître la liste complète de ces services ou obtenir des précisions, veuillez nous contacter à rgpd@moliere.love.
+
