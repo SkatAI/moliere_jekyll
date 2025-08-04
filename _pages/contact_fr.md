@@ -1,3 +1,8 @@
+---
+title: "Contact"
+permalink: "/contact_fr.html"
+---
+
 # Contact
 
 ## Nous contacter

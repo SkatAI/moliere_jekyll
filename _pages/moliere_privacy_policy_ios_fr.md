@@ -1,3 +1,8 @@
+---
+title: "Politique de confidentialité - Application Molière"
+permalink: "/politique-confidentialite-ios.html"
+---
+
 # Politique de confidentialité - Application Molière
 
 **Dernière mise à jour : 4 août 2025**
