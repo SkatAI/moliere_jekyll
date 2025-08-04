@@ -1895,6 +1895,70 @@
 <p> &nbsp; </p>
 
 
+    <!-- User Feedback Modal -->
+    <div id="feedbackModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="feedbackModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="feedbackModalLabel">Une question rapide</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <p>On va lancer moliere.love sur smartphone</p>
+                    <p><strong>Quel modèle de téléphone as-tu ?</strong></p>
+                    <div class="form-group">
+                        <input type="text" class="form-control" id="phoneModel" placeholder="ex: iPhone 14, Samsung Galaxy S23, etc." />
+                    </div>
+                    <div class="text-right">
+                        <button type="button" class="btn btn-secondary mr-2" data-dismiss="modal">Passer</button>
+                        <button type="button" class="btn btn-primary" onclick="submitFeedback()">Envoyer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Show modal after 5 seconds
+        setTimeout(function() {
+            $('#feedbackModal').modal('show');
+        }, 5000);
+
+        function submitFeedback() {
+            var phoneModel = document.getElementById('phoneModel').value.trim();
+            
+            if (!phoneModel) {
+                alert('Veuillez saisir le modèle de votre téléphone');
+                return;
+            }
+            
+            // Log the answer
+            var timestamp = new Date().toISOString();
+            var logEntry = {
+                timestamp: timestamp,
+                page: window.location.pathname,
+                answer: phoneModel,
+                userAgent: navigator.userAgent
+            };
+            
+            // Store locally in browser
+            var existingLogs = JSON.parse(localStorage.getItem('moliere_feedback_logs') || '[]');
+            existingLogs.push(logEntry);
+            localStorage.setItem('moliere_feedback_logs', JSON.stringify(existingLogs));
+            
+            // Also send to console for server logs if needed
+            console.log('MOLIERE_FEEDBACK:', JSON.stringify(logEntry));
+            
+            // Close modal
+            $('#feedbackModal').modal('hide');
+            
+            // Show thank you message
+            alert('Merci pour votre réponse !');
+        }
+    </script>
+
 </body>
 
 </html>
