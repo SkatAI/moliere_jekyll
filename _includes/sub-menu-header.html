@@ -1,82 +1,68 @@
-
-{% if ((page.url contains 'le-medecin-malgre-lui')
-    or
-    (page.url contains 'l-avare')
-    or
-    (page.url contains 'les-fourberies-de-scapin') )
-    or
-    (page.url contains 'le-malade-imaginaire') )
-    or
-    (page.url contains 'dom-juan') )
-%}
-
-{% if (page.play contains 'le-malade-imaginaire') %}
-    {% assign colwidth  = 'col-sm-3' %}
-    {% assign page_path = 'interview-argan-malade-imaginaire'  %}
-{% elsif (page.play contains 'l-avare') %}
-    {% assign colwidth  = 'col-sm-3' %}
-    {% assign page_path = 'interview-harpagon'  %}
-
-{% elsif (page.play contains 'le-medecin-malgre-lui') %}
-    {% assign colwidth  = 'col-sm-3' %}
-    {% assign page_path = 'interview-sganarelle'  %}
-{% else %}
-    {% assign colwidth  = 'col-sm-4' %}
-{% endif %}
-
-{% assign colwidth  = 'col-sm-4' %}
+{% if ((page.url contains 'le-medecin-malgre-lui') or (page.url contains 'l-avare') or (page.url contains
+'les-fourberies-de-scapin') ) or (page.url contains 'le-malade-imaginaire') ) or (page.url contains 'dom-juan') ) %} {%
+if (page.play contains 'le-malade-imaginaire') %} {% assign colwidth = 'col-sm-3' %} {% assign page_path =
+'interview-argan-malade-imaginaire' %} {% elsif (page.play contains 'l-avare') %} {% assign colwidth = 'col-sm-3' %} {%
+assign page_path = 'interview-harpagon' %} {% elsif (page.play contains 'le-medecin-malgre-lui') %} {% assign colwidth =
+'col-sm-3' %} {% assign page_path = 'interview-sganarelle' %} {% else %} {% assign colwidth = 'col-sm-4' %} {% endif %}
+{% assign colwidth = 'col-sm-4' %}
 <div class="row">
-    <div class="col-12 {{colwidth}} mb-1">
-        <a href= "{{site.baseurl}}/{{page.play}}/acte-1-scene-1/"
-            title="{{page.page_title}} Acte 1 scène 1"
-            class="d-block ml-0 btn btn-light {% if page.url contains 'acte-' %}active{% endif %}">Textes</a>
-        </div>
-        <div class="col-12 {{colwidth}}  mb-1">
-        <a href="{{site.baseurl}}/{{page.play}}/resume/"
-            title="{{page.page_title}} Le résumé"
-            class="d-block btn btn-light {% if page.url contains 'resume' %}active{% endif %}">Résumé</a>
-        </div>
-        <div class="col-12 {{colwidth}} mb-1">
-        <a href="{{site.baseurl}}/{{page.play}}/personnages/"
-            title="{{page.page_title}} Les personnages"
-            class="d-block btn btn-light {% if page.url contains 'personnages' %}active{% endif %}">Personnages</a>
-        </div>
-    </div>
+  <div class="col-12 {{colwidth}} mb-1">
+    <a
+      href="{{site.baseurl}}/{{page.play}}/acte-1-scene-1/"
+      title="{{page.page_title}} Acte 1 scène 1"
+      class="d-block ml-0 btn btn-light {% if page.url contains 'acte-' %}active{% endif %}"
+      >Textes</a
+    >
+  </div>
+  <div class="col-12 {{colwidth}}  mb-1">
+    <a
+      href="{{site.baseurl}}/{{page.play}}/resume/"
+      title="{{page.page_title}} Le résumé"
+      class="d-block btn btn-light {% if page.url contains 'resume' %}active{% endif %}"
+      >Résumé</a
+    >
+  </div>
+  <div class="col-12 {{colwidth}} mb-1">
+    <a
+      href="{{site.baseurl}}/{{page.play}}/personnages/"
+      title="{{page.page_title}} Les personnages"
+      class="d-block btn btn-light {% if page.url contains 'personnages' %}active{% endif %}"
+      >Personnages</a
+    >
+  </div>
+</div>
 
 {% if page.play contains 'l-avare' %}
 <div class="row mb-1">
-    <div class="col-12 {{colwidth}}">
-
-    <a href="{{site.baseurl}}/{{page.play}}/interview-harpagon/"
-    title="{{page.page_title}} L'interview"
-    class="d-block btn btn-light {% if page.url contains 'interview' %}active{% endif %}">Interview</a>
+  <div class="col-12 {{colwidth}}">
+    <a
+      href="{{site.baseurl}}/{{page.play}}/interview-harpagon/"
+      title="{{page.page_title}} L'interview"
+      class="d-block btn btn-light {% if page.url contains 'interview' %}active{% endif %}"
+      >Interview</a
+    >
+  </div>
 </div>
+{% endif %} {% if page.play contains 'le-malade-imaginaire' %}
+<div class="row mb-1">
+  <div class="col-12 {{colwidth}}">
+    <a
+      href="{{site.baseurl}}/{{page.play}}/interview-argan-malade-imaginaire/"
+      title="{{page.page_title}} L'interview"
+      class="d-block btn btn-light {% if page.url contains 'interview' %}active{% endif %}"
+      >Interview</a
+    >
+  </div>
 </div>
-{% endif %}
-
-
-    {% if page.play contains 'le-malade-imaginaire' %}
-    <div class="row  mb-1">
-        <div class="col-12 {{colwidth}}">
-        <a href="{{site.baseurl}}/{{page.play}}/interview-argan-malade-imaginaire/"
-            title="{{page.page_title}} L'interview"
-            class="d-block btn btn-light {% if page.url contains 'interview' %}active{% endif %}">Interview</a>
-        </div>
-    </div>
-    {% endif %}
-
-
-    {% if page.play contains 'le-medecin-malgre-lui' %}
-    <div class="row mb-1">
-
-        <div class="col-12 {{colwidth}}">
-
-        <a href="{{site.baseurl}}/{{page.play}}/interview-sganarelle/"
-            title="{{page.page_title}} L'interview"
-            class="d-block btn btn-light {% if page.url contains 'interview' %}active{% endif %}">Interview</a>
-        </div>
-        </div>
-    {% endif %}
-
-{% endif %}
-
+{% endif %} {% if page.play contains 'le-medecin-malgre-lui' %}
+<div class="row mb-1">
+  <div class="col-12 {{colwidth}}">
+    <a
+      href="{{site.baseurl}}/{{page.play}}/interview-sganarelle/"
+      title="{{page.page_title}} L'interview"
+      class="d-block btn btn-light {% if page.url contains 'interview' %}active{% endif %}"
+      >Interview</a
+    >
+  </div>
+</div>
+{% endif %} {% endif %}

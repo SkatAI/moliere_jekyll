@@ -1,104 +1,126 @@
 ---
 layout: default
 pagination:
-    enabled: true
+  enabled: true
 ---
 
 <!-- description: "Les pièces de Molière en français moderne." -->
 <div class="container">
+  {% if page.url == "/" %}
 
-{% if page.url == "/" %}
-
-<!-- Begin post excerpts, let's highlight the first 4 posts on top -->
-<div class="row remove-site-content-margin">
-
+  <!-- Begin post excerpts, let's highlight the first 4 posts on top -->
+  <div class="row remove-site-content-margin">
     <!-- latest post -->
     {% assign latest_post = site.posts[0] %}
     <div class="col-md-6">
-    <div class="card border-0 mb-4 box-shadow"  >
-
+      <div class="card border-0 mb-4 box-shadow">
         <div class="card-body px-0 pb-0 d-flex flex-column align-items-center">
-            <div style=" margin-top: 2.2rem;">
-
-            <h1 class=" font-weight-bold" style=" text-align:center;">
-            Les pièces de Molière <br />en français moderne!
+          <div style="margin-top: 2.2rem">
+            <h1 class="font-weight-bold" style="text-align: center">
+              Les pièces de Molière <br />en français moderne!
             </h1>
-            <p  style="text-align:center;">
-                Molière! Génial artisan d'un théatre  🎭 de rires&nbsp;🤣 et de vérité,
-                <br />où chaque réplique est une pépite 🥇
-                <br /> et chaque pièce, un festin 🥐🍗🍽️.
-                </br>
-                Le français 🇫🇷 est certes la langue de Molière,<br /> mais depuis 400 ans ⚜️ le français a bien évolué.
+            <p style="text-align: center">
+              Molière! Génial artisan d'un théatre 🎭 de rires&nbsp;🤣 et de vérité,
+              <br />où chaque réplique est une pépite 🥇 <br />
+              et chaque pièce, un festin 🥐🍗🍽️.
+              <br />
+              Le français 🇫🇷 est certes la langue de Molière,<br />
+              mais depuis 400 ans ⚜️ le français a bien évolué.
             </p>
 
-        <p  style=" text-align:center;">
-        </p>
-
-            </div>
+            <p style="text-align: center"></p>
+          </div>
         </div>
-    </div>
+      </div>
     </div>
 
     <div class="col-md-5">
-         <div class="card border-0 mb-4 box-shadow"  >
-            <div class="card-body px-0 pb-0 d-flex flex-column align-items-center">
-                <div style=" margin-top: 4.4rem;">
-        <p  style=" text-align:center;">
-            Voici donc 🥁 <a href ='https://moliere.love/' title='Les pièces de Moliere en francais moderne'>Moliere.love</a> 🥁, <br />le site où tu trouveras en français moderne:
-        </p>
-        <p style=" text-align:center;">
+      <div class="card border-0 mb-4 box-shadow">
+        <div class="card-body px-0 pb-0 d-flex flex-column align-items-center">
+          <div style="margin-top: 4.4rem">
+            <p style="text-align: center">
+              Voici donc 🥁
+              <a href="https://moliere.love/" title="Les pièces de Moliere en francais moderne">Moliere.love</a> 🥁,
+              <br />le site où tu trouveras en français moderne:
+            </p>
+            <p style="text-align: center">
+              <a href="/l-avare/" title="L'avare de Molière en français contemporain" class="btn btn-purple mb-2"
+                >L'Avare</a
+              >
 
-        <a href='/l-avare/' title="L'avare de Molière en français contemporain" class="btn btn-purple  mb-2">L'Avare</a>
+              <a
+                href="/le-medecin-malgre-lui/"
+                title="Le médecin malgré lui de Molière en français moderne"
+                class="btn btn-salmon mb-2"
+                >Le Médecin Malgré Lui</a
+              >
 
-        <a href='/le-medecin-malgre-lui/'  title="Le médecin malgré lui de Molière en français moderne"  class="btn btn-salmon mb-2">Le Médecin Malgré Lui</a>
+              <a
+                href="/les-fourberies-de-scapin/"
+                title="Les Fourberies de Scapin adaptée en français moderne"
+                class="btn btn-cyan mb-2"
+                >Les Fourberies de Scapin</a
+              >
 
-        <a href='/les-fourberies-de-scapin/'  title="Les Fourberies de Scapin adaptée en français moderne" class="btn btn-cyan mb-2">Les Fourberies de Scapin</a>
+              <a
+                href="/le-malade-imaginaire/"
+                title="Le malade imaginaire adaptée en français moderne"
+                class="btn btn-indigo mb-2"
+                >Le Malade Imaginaire</a
+              >
 
-        <a href='/le-malade-imaginaire/'  title="Le malade imaginaire adaptée en français moderne" class="btn btn-indigo mb-2">Le Malade Imaginaire</a>
-
-        <a href='/dom-juan/'  title="Dom Juan ou le Festin de Pierre adaptée en français moderne" class="btn btn-orange mb-2">Dom Juan</a>
-        </p>
-
-
+              <a
+                href="/dom-juan/"
+                title="Dom Juan ou le Festin de Pierre adaptée en français moderne"
+                class="btn btn-orange mb-2"
+                >Dom Juan</a
+              >
+            </p>
+          </div>
         </div>
+      </div>
     </div>
-    </div>
-    </div>
+  </div>
 
+  <!-- Sticky - add sticky tag to the post you want to highlight here - tags: [sticky] -->
+  {% for post in site.posts %} {% if post.tags contains "sticky" %}
 
-</div>
-
-<!-- Sticky - add sticky tag to the post you want to highlight here - tags: [sticky] -->
-{% for post in site.posts %}
-{% if post.tags contains "sticky" %}
-
-<div class="jumbotron jumbotron-fluid jumbotron-home pt-0 pb-0 mt-3 mb-2rem bg-lightblue position-relative">
+  <div class="jumbotron jumbotron-fluid jumbotron-home pt-0 pb-0 mt-3 mb-2rem bg-lightblue position-relative">
     <div class="pl-4 pr-0 h-100 tofront">
-        <div class="row justify-content-between">
-            <div class="col-md-6 pt-4 pb-2 pr-lg-4 align-self-center">
-                <h1 class="mb-3">
-                    <a href="{{site.baseurl}}/{{ post.play }}/">{{post.page_title}}</a>
-                </h1>
-                <p class="mb-3 ">
-                    {{ post.sticky_quote}}
-                </p>
-                <a href="{{site.baseurl}}{{post.url}}" class="btn btn-cyan mb-1" title="{{post.page_title}} L'analyse">👀 Analyse</a>
-                <a href="{{site.baseurl}}{{post.url}}resume/" class="btn btn-purple mb-1" title="{{post.page_title}} Le résumé">📃 Résumé</a>
-                <a href="{{site.baseurl}}{{post.url}}personnages/" class="btn btn-danger mb-1" title="{{post.page_title}} Les personnages">👥 Personnages</a>
-                <a href="{{site.baseurl}}{{post.url}}acte-1-scene-1/" class="btn btn-orange mb-1" title="{{post.page_title}} Acte I scène 1">🎭 Acte I scène 1</a>
-            </div>
-            <div class="col-md-6 d-none d-md-block pr-0" style="background-size:cover;background-image:url({{site.baseurl}}{{ post.image }});">
-            </div>
+      <div class="row justify-content-between">
+        <div class="col-md-6 pt-4 pb-2 pr-lg-4 align-self-center">
+          <h1 class="mb-3">
+            <a href="{{site.baseurl}}/{{ post.play }}/">{{post.page_title}}</a>
+          </h1>
+          <p class="mb-3">{{ post.sticky_quote}}</p>
+          <a href="{{site.baseurl}}{{post.url}}" class="btn btn-cyan mb-1" title="{{post.page_title}} L'analyse"
+            >👀 Analyse</a
+          >
+          <a
+            href="{{site.baseurl}}{{post.url}}resume/"
+            class="btn btn-purple mb-1"
+            title="{{post.page_title}} Le résumé"
+            >📃 Résumé</a
+          >
+          <a
+            href="{{site.baseurl}}{{post.url}}personnages/"
+            class="btn btn-danger mb-1"
+            title="{{post.page_title}} Les personnages"
+            >👥 Personnages</a
+          >
+          <a
+            href="{{site.baseurl}}{{post.url}}acte-1-scene-1/"
+            class="btn btn-orange mb-1"
+            title="{{post.page_title}} Acte I scène 1"
+            >🎭 Acte I scène 1</a
+          >
         </div>
+        <div
+          class="col-md-6 d-none d-md-block pr-0"
+          style="background-size:cover;background-image:url({{site.baseurl}}{{ post.image }});"
+        ></div>
+      </div>
     </div>
-</div>
-{% endif %}
-{% endfor %}
-
-
-{% endif %}
-
-
-
-
+  </div>
+  {% endif %} {% endfor %} {% endif %}
 </div>

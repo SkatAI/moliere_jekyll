@@ -4,14 +4,17 @@
 
 <script>
   /* paste this in verbatim */
-  window.formbutton = window.formbutton || function () { (formbutton.q = formbutton.q || []).push(arguments); };
+  window.formbutton =
+    window.formbutton ||
+    function () {
+      (formbutton.q = formbutton.q || []).push(arguments);
+    };
 
   /* customize formbutton here*/
   formbutton("create", {
     action: "https://formspree.io/f/mwkgzgja",
     title: "Dites-nous tout",
     fields: [
-
       {
         type: "textarea",
         label: "Votre message:",
@@ -22,22 +25,22 @@
         name: "email",
         type: "email",
         label: "Votre Email",
-        required: false
+        required: false,
       },
-      { type: "submit" }
+      { type: "submit" },
     ],
     styles: {
       title: {
-        backgroundColor: "#03a87c"
+        backgroundColor: "#03a87c",
       },
       button: {
-        backgroundColor: "#09ebaf"
+        backgroundColor: "#09ebaf",
       },
       input: {
         backgroundColor: "#eee",
         padding: "10px",
       },
     },
-    initiallyVisible: false
+    initiallyVisible: false,
   });
 </script>

@@ -1,16 +1,12 @@
-<div class="mb-5 d-flex justify-content-between ">
-<div class="pr-3">
-	<h2 class="mb-1 h4 font-weight-bold">
-	{{ forloop.index }}. {{ char.name }}
-	</h2>
-	<p class="excerpt">
-	   {{ char.bio   }}
-	</p>
-</div>
+<div class="mb-5 d-flex justify-content-between">
+  <div class="pr-3">
+    <h2 class="mb-1 h4 font-weight-bold">{{ forloop.index }}. {{ char.name }}</h2>
+    <p class="excerpt">{{ char.bio }}</p>
+  </div>
 
-{% if char.avatar %}
-	<div class="col-md-3 pr-0 text-right">
-	<img class="w-100" src="{{ char.avatar }}" alt="{{ char.name }}">
-	</div>
-{% endif %}
+  {% if char.avatar %}
+  <div class="col-md-3 pr-0 text-right">
+    <img class="w-100" src="{{ char.avatar }}" alt="{{ char.name }}" />
+  </div>
+  {% endif %}
 </div>

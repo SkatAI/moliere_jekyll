@@ -4,93 +4,65 @@ layout: default
 
 {% include load_personnages.html %}
 <div class="container">
-    {% if page.network %}
-        <div class="char-network-container">
-            <img class="char-network-image" alt="réseau des personnages de {{page.page_title}}" src="/assets/images/{{page.play}}/{{page.network}}" >
+  {% if page.network %}
+  <div class="char-network-container">
+    <img
+      class="char-network-image"
+      alt="réseau des personnages de {{page.page_title}}"
+      src="/assets/images/{{page.play}}/{{page.network}}"
+    />
+  </div>
+  {% endif %}
+
+  <div class="row mt-4">
+    <div class="col-md-12 mt-4">
+      <!-- <img src = "{{site.baseurl}}{{page.image}}" class = "pl-4 pt-4 mb-2 w-50 float-right" alt="{{page.page_title}}"> -->
+      {{ content }}
+    </div>
+
+    <div class="col-md-12 mt-4 main-loop">
+      <h2 class="font-weight-bold spanborder"><span>Les personnages principaux</span></h2>
+
+      {% assign principal_chars = personnages | where: "featured", "True" %} {% assign secondaire_chars = personnages |
+      where: "featured", "False" %} {% for char in principal_chars %}
+      <div class="mb-4">
+        <div class="row">
+          {% if char.avatar %}
+          <div class="col-md-3">
+            <img class="w-100 pl-2 pr-2" src="{{ char.avatar }}" alt="{{ char.name }}" />
+          </div>
+          {% endif %}
+
+          <div class="col-md-9 text-left">
+            <h4 class="">
+              <a id="{{char.name }}" class=""> {{ char.name }} </a>
+            </h4>
+            <p class="excerpt pr-4">{% if char.long_bio %} {{ char.long_bio }} {% else %} {{ char.bio }} {% endif %}</p>
+          </div>
         </div>
-    {% endif %}
+      </div>
+      {% endfor %}
 
-<div class="row mt-4" >
-    <div class="col-md-12 mt-4 ">
-        <!-- <img src = "{{site.baseurl}}{{page.image}}" class = "pl-4 pt-4 mb-2 w-50 float-right" alt="{{page.page_title}}"> -->
-        {{ content }}
+      <h2 class="spanborder mt-5">Les personnages secondaires</h2>
+
+      {% for char in secondaire_chars %}
+
+      <div class="mb-2">
+        <div class="row">
+          {% if char.avatar %}
+          <div class="col-md-3 text-center">
+            <img class="w-50" src="{{ char.avatar }}" alt="{{ char.name }}" />
+          </div>
+          {% endif %}
+
+          <div class="col-md-9 text-left">
+            <h2 class="mb-1 h4">{{ char.name }}</h2>
+
+            <p class="excerpt">{% if char.long_bio %} {{ char.long_bio }} {% else %} {{ char.bio }} {% endif %}</p>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
     </div>
-
-
-    <div class="col-md-12 mt-4 main-loop ">
-    <h2 class="font-weight-bold spanborder"><span>Les personnages principaux</span></h1>
-
-        {% assign principal_chars = personnages | where: "featured", "True" %}
-        {% assign secondaire_chars = personnages | where: "featured", "False" %}
-
-        {% for char in principal_chars %}
-                <div  class = "mb-4">
-                    <div class="row" >
-                    {% if char.avatar %}
-                    <div class="col-md-3 ">
-                        <img class="w-100 pl-2 pr-2" src="{{ char.avatar }}" alt="{{ char.name }}">
-                    </div>
-                    {% endif %}
-
-                    <div class="col-md-9 text-left">
-                        <h4 class="">
-                    <a id='{{char.name }}' class=''>
-                        {{ char.name }}
-                    </a>
-
-                        </h4>
-                        <p class="excerpt pr-4">
-                            {% if char.long_bio %}
-                                {{ char.long_bio   }}
-                            {% else %}
-                                {{ char.bio   }}
-                            {% endif %}
-                        </p>
-                    </div>
-
-                    </div>
-                    </div>
-        {% endfor %}
-
-        <h2 class=" spanborder mt-5">Les personnages secondaires</h2>
-
-        {% for char in secondaire_chars %}
-
-        <div  class = "mb-2">
-            <div class="row " >
-            {% if char.avatar %}
-            <div class="col-md-3 text-center">
-                <img class="w-50" src="{{ char.avatar }}" alt="{{ char.name }}">
-            </div>
-            {% endif %}
-
-            <div class="col-md-9 text-left">
-                <h2 class="mb-1 h4 ">
-                {{ char.name }}
-                </h2>
-
-                <p class="excerpt">
-                    {% if char.long_bio %}
-                        {{ char.long_bio   }}
-                    {% else %}
-                        {{ char.bio   }}
-                    {% endif %}
-                </p>
-            </div>
-
-            </div>
-            </div>
-        {% endfor %}
-
-    </div>
-
-
+  </div>
 </div>
-
-
-
-
-
-</div>
-
-

@@ -1,0 +1,12 @@
+{
+  "doctype-first": false,
+  "spec-char-escape": false,
+  "tag-pair": false,
+  "attr-value-double-quotes": true,
+  "attr-lowercase": true,
+  "title-require": false,
+  "id-unique": true,
+  "src-not-empty": true,
+  "alt-require": true,
+  "tag-self-close": false
+}

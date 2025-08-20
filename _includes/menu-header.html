@@ -1,48 +1,50 @@
 <ul class="navbar-nav mr-auto d-flex align-items-center nav-tabs">
-    <li class="nav-item">
+  <li class="nav-item">
     {% assign cp = 'dom-juan' %}
-    <a class="nav-link  {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/">
-        Dom Juan
-    </a>
-    </li>
+    <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/"> Dom Juan </a>
+  </li>
 
-    <li class="nav-item">
+  <li class="nav-item">
     {% assign cp = 'l-avare' %}
-    <a class="nav-link  {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/">
-        L'Avare
+    <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/"> L'Avare </a>
+  </li>
+
+  {% assign cp = 'le-medecin-malgre-lui' %}
+  <li class="nav-item">
+    <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/">
+      Le Médecin Malgré Lui
     </a>
-    </li>
+  </li>
+  {% assign cp = 'les-fourberies-de-scapin' %}
+  <li class="nav-item">
+    <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/"
+      >Les Fourberies de Scapin</a
+    >
+  </li>
+  {% assign cp = 'le-malade-imaginaire' %}
+  <li class="nav-item">
+    <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/"
+      >Le Malade Imaginaire</a
+    >
+  </li>
 
-    {% assign cp = 'le-medecin-malgre-lui' %}
-    <li class="nav-item">
-    <a class="nav-link {% if page.url contains cp %}active{% endif %} " href="{{site.baseurl}}/{{cp}}/">
-    Le Médecin Malgré Lui
-    </a>
-
-    </li>
-    {% assign cp = 'les-fourberies-de-scapin' %}
-    <li class="nav-item">
-    <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/">Les Fourberies de Scapin</a>
-    </li>
-
-    </li>
-    {% assign cp = 'le-malade-imaginaire' %}
-    <li class="nav-item">
-    <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/">Le Malade Imaginaire</a>
-    </li>
-
-
-    {% assign cp = 'blog' %}
-    <li class="nav-item">
+  {% assign cp = 'blog' %}
+  <li class="nav-item">
     <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/">Blog</a>
-    </li>
+  </li>
 
-    <li class="nav-item">
-    <a class="nav-link" href="/moliere_app_store.html" style="background-color: #fbb500; color: #212529; border-radius: 4px; padding: 0.375rem 0.75rem; margin: 0 0.25rem;">App</a>
-    </li>
-
-    <!-- <li class="nav-item">
-    <a class="nav-link" href="{{site.baseurl}}/blog/moliere-et-chatgpt/">Molière ❤️ chatGPT</a>
-    </li> -->
+  <li class="nav-item">
+    <a
+      class="nav-link"
+      href="/moliere_app_store.html"
+      style="
+        background-color: #fbb500;
+        color: #212529;
+        border-radius: 4px;
+        padding: 0.375rem 0.75rem;
+        margin: 0 0.25rem;
+      "
+      >App</a
+    >
+  </li>
 </ul>
-

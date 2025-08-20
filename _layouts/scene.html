@@ -2,185 +2,146 @@
 layout: default
 ---
 
-{% assign play = page.categories | first  %}
+{% assign play = page.categories | first %} {% if play == 'le-medecin-malgre-lui' %} {% assign acte_scenes =
+site.data.MML.le-medecin-malgre-lui | where: "acte", page.acte %} {% assign structure =
+site.data.MML.structure-le-medecin-malgre-lui %} {% elsif play == 'l-avare' %} {% assign acte_scenes =
+site.data.AVR.l-avare | where: "acte", page.acte %} {% assign structure = site.data.AVR.structure-l-avare %} {% elsif
+play == 'les-fourberies-de-scapin' %} {% assign acte_scenes = site.data.FSC.les-fourberies-de-scapin | where: "acte",
+page.acte %} {% assign structure = site.data.FSC.structure-les-fourberies-de-scapin %} {% elsif play ==
+'le-malade-imaginaire' %} {% assign acte_scenes = site.data.LMI.le-malade-imaginaire | where: "acte", page.acte %} {%
+assign structure = site.data.LMI.structure-le-malade-imaginaire %} {% elsif play == 'dom-juan' %} {% assign acte_scenes
+= site.data.DJP.dom-juan | where: "acte", page.acte %} {% assign structure = site.data.DJP.structure-dom-juan %} {%
+endif %} {% assign verses = acte_scenes | where: "scene", page.scene %} {% include load_personnages.html %}
 
-{% if play == 'le-medecin-malgre-lui' %}
-	{% assign acte_scenes = site.data.MML.le-medecin-malgre-lui | where: "acte", page.acte %}
-	{% assign structure = site.data.MML.structure-le-medecin-malgre-lui  %}
-
-{% elsif play == 'l-avare' %}
-	{% assign acte_scenes = site.data.AVR.l-avare | where: "acte", page.acte %}
-	{% assign structure = site.data.AVR.structure-l-avare  %}
-
-{% elsif play == 'les-fourberies-de-scapin' %}
-	{% assign acte_scenes = site.data.FSC.les-fourberies-de-scapin | where: "acte", page.acte %}
-	{% assign structure = site.data.FSC.structure-les-fourberies-de-scapin  %}
-
-{% elsif play == 'le-malade-imaginaire' %}
-    {% assign acte_scenes = site.data.LMI.le-malade-imaginaire | where: "acte", page.acte %}
-    {% assign structure = site.data.LMI.structure-le-malade-imaginaire  %}
-
-{% elsif play == 'dom-juan' %}
-    {% assign acte_scenes = site.data.DJP.dom-juan | where: "acte", page.acte %}
-    {% assign structure = site.data.DJP.structure-dom-juan  %}
-
-{% endif %}
-
-{% assign verses = acte_scenes | where: "scene", page.scene %}
-{% include load_personnages.html  %}
-
-<div class="container ">
-	<div class="row mb-4" >
-        <div class="col-md-12 " >
-    		{% include pagination.html %}
-        </div>
-	</div>
-		<div class="row ">
-			<div class="col-md-12 "  >
-				<h3  class="text-primary">{{page.location}}</h4>
-					{% if page.summary_title  %}
-					<strong>{{page.summary_title }}</strong>
-					{% endif %}
-
-			</div>
-		</div>
-
-		<div class="row ">
-			<div class="col-md-6"  >
-				<p class ="scene-summary text-muted " > {{ page.summary }} </p>
-			</div>
-
-			<div class="col-md-6 ">
-				{% if page.personnages %}
-					{% include personnages_scene.html %}
-                {% endif %}
-			</div>
-
-		</div>
-
-
-
-
-<div class="container pt-4 pb-4">
-	<div class="row justify-content-center " >
-
-		<div class="col-md-12" >
-			<div class="row " >
-				<div class = "line-gutter" >
-				</div>
-				<div class="col-md-5 justify-content-left text-dark spanborder" >
-    				<h4 >
-    					Version Moderne
-    				</h4>
-				</div>
-				<div class = "col-md-1" >
-				</div>
-
-				<div class="col-md-5 justify-content-right  text-right  spanborder" >
-    				<h4 class = " text-original-version font-italic">
-    					Version Originale
-    				</h4>
-				</div>
-			</div>
-
-
-			{% for verse in verses %}
-
-
-			<div class="row  mt-1"  >
-				<div class = " text-gray small line-gutter mt-1" >
-					<a id='v{{verse.verse_id}}'>
-					{{verse.verse_id}}
-					</a>
-				</div>
-
-				<div class = "flex-grow-1 font-weight-bold text-success " >
-					{{ verse.char }}
-				</div>
-			</div>
-
-			<div class="row "  >
-				<div class = "line-gutter d-none d-md-block " >
-				</div>
-				<div class="col-md-5 text-modern2 mb-2 pl-0  " >
-					{{ verse.modern }}
-				</div>
-				<div class = "col-md-1 align-self-center  d-none d-md-block" >
-    				<div  style=" border-right: 1px dashed #BBB; height: 1rem;">
-    				</div>
-				</div>
-				<div class="col-md-5 text-original ">
-					{{ verse.text }}
-				</div>
-			</div>
-
-			{% endfor %}
-
-            <!-- Article -->
-			<article class="article-post ">
-			{{ content }}
-			</article>
-
-			<div class="row mt-12 justify-content-center" >
-				<div class="col-md-1 " style = "border-bottom: 4px double #ccc;  margin: 2rem;width: 20%;">
-				</div>
-			</div>
-
-
-			<div class="row mt-4" >
-					<!-- Author Box -->
-					{% if page.author %}
-					{% assign author = site.authors[page.author] %}
-					<div class="col-md-2 align-self-center" >
-                         {% if author.avatar %}
-                        <img class="rounded-circle" src="{{site.baseurl}}/{{author.avatar}}" alt="{{author.name}}" width="90"/>
-                        {% endif %}
-					</div>
-					<div class="col-md-4  align-self-center" >
-                        <h5 class="font-weight-bold">Écrit par {{ author.name }} {% if author.twitter %}<span><a target="_blank" href="{{ author.twitter }}" class="btn btn-outline-success btn-sm btn-round ml-2">Suivre</a></span>{% endif %}</h5>
-					</div>
-					{% endif %}
-
-					<div class="col-md-3" >
-					</div>
-
-					<!-- Next scene / acte -->
-					<div class="col-md-3  align-self-center" >
-					    {% if page.scene < scenes_array.size  %}
-					        <a class="page-link btn btn-lg btn-primary" href="/{{page.categories}}/acte-{{page.acte}}-scene-{{page.scene | plus: 1}}/">Scène suivante</a>
-					    {% else %}
-					        {% if page.acte < actes_array.size  %}
-					            <a class="next page-link btn btn-lg btn-primary" href="/{{page.categories}}/acte-{{page.acte | plus: 1}}-scene-1/">
-					                Acte suivant</a>
-
-					        {% endif %}
-					    {% endif %}
-
-					</div>
-			</div>
-
-
-	</div>
-
-	</div>
-</div>
-
-
-
-<!-- Alertbar Prev/Next -->
-<div class="alertbar">
-    <div class="container">
-        <div class="row prevnextlinks small font-weight-bold">
-          {% if page.previous.url %}
-            <div class="col-md-6 rightborder pl-0">
-                <a class="text-dark" href="{{ site.baseurl }}{{ page.previous.url }}">{% if page.previous.image %} <img height="30px" class="mr-1" src="{{site.baseurl}}/{{page.previous.image}}"> {% endif %} {{page.previous.location}} &laquo; </a>
-            </div>
-          {% endif %}
-          {% if page.next.url %}
-            <div class="col-md-6 text-right pr-0">
-                <a class="text-dark" href="{{ site.baseurl }}{{ page.next.url }}">&raquo; {{page.next.location}} {% if page.next.image %} <img height="30px" class="ml-1" src="{{site.baseurl}}/{{page.next.image}}"> {% endif %}</a>
-            </div>
-          {% endif %}
-        </div>
+<div class="container">
+  <div class="row mb-4">
+    <div class="col-md-12">{% include pagination.html %}</div>
+  </div>
+  <div class="row">
+    <div class="col-md-12">
+      <h3 class="text-primary">{{page.location}}</h3>
+      {% if page.summary_title %}
+      <strong>{{page.summary_title }}</strong>
+      {% endif %}
     </div>
+  </div>
+
+  <div class="row">
+    <div class="col-md-6">
+      <p class="scene-summary text-muted">{{ page.summary }}</p>
+    </div>
+
+    <div class="col-md-6">{% if page.personnages %} {% include personnages_scene.html %} {% endif %}</div>
+  </div>
+
+  <div class="container pt-4 pb-4">
+    <div class="row justify-content-center">
+      <div class="col-md-12">
+        <div class="row">
+          <div class="line-gutter"></div>
+          <div class="col-md-5 justify-content-left text-dark spanborder">
+            <h4>Version Moderne</h4>
+          </div>
+          <div class="col-md-1"></div>
+
+          <div class="col-md-5 justify-content-right text-right spanborder">
+            <h4 class="text-original-version font-italic">Version Originale</h4>
+          </div>
+        </div>
+
+        {% for verse in verses %}
+
+        <div class="row mt-1">
+          <div class="text-gray small line-gutter mt-1">
+            <a id="v{{verse.verse_id}}"> {{verse.verse_id}} </a>
+          </div>
+
+          <div class="flex-grow-1 font-weight-bold text-success">{{ verse.char }}</div>
+        </div>
+
+        <div class="row">
+          <div class="line-gutter d-none d-md-block"></div>
+          <div class="col-md-5 text-modern2 mb-2 pl-0">{{ verse.modern }}</div>
+          <div class="col-md-1 align-self-center d-none d-md-block">
+            <div style="border-right: 1px dashed #bbb; height: 1rem"></div>
+          </div>
+          <div class="col-md-5 text-original">{{ verse.text }}</div>
+        </div>
+
+        {% endfor %}
+
+        <!-- Article -->
+        <article class="article-post">{{ content }}</article>
+
+        <div class="row mt-12 justify-content-center">
+          <div class="col-md-1" style="border-bottom: 4px double #ccc; margin: 2rem; width: 20%"></div>
+        </div>
+
+        <div class="row mt-4">
+          <!-- Author Box -->
+          {% if page.author %} {% assign author = site.authors[page.author] %}
+          <div class="col-md-2 align-self-center">
+            {% if author.avatar %}
+            <img class="rounded-circle" src="{{site.baseurl}}/{{author.avatar}}" alt="{{author.name}}" width="90" />
+            {% endif %}
+          </div>
+          <div class="col-md-4 align-self-center">
+            <h5 class="font-weight-bold">
+              Écrit par {{ author.name }} {% if author.twitter %}<span
+                ><a target="_blank" href="{{ author.twitter }}" class="btn btn-outline-success btn-sm btn-round ml-2"
+                  >Suivre</a
+                ></span
+              >{% endif %}
+            </h5>
+          </div>
+          {% endif %}
+
+          <div class="col-md-3"></div>
+
+          <!-- Next scene / acte -->
+          <div class="col-md-3 align-self-center">
+            {% if page.scene < scenes_array.size %}
+            <a
+              class="page-link btn btn-lg btn-primary"
+              href="/{{page.categories}}/acte-{{page.acte}}-scene-{{page.scene | plus: 1}}/"
+              >Scène suivante</a
+            >
+            {% else %} {% if page.acte < actes_array.size %}
+            <a
+              class="next page-link btn btn-lg btn-primary"
+              href="/{{page.categories}}/acte-{{page.acte | plus: 1}}-scene-1/"
+            >
+              Acte suivant</a
+            >
+
+            {% endif %} {% endif %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Alertbar Prev/Next -->
+  <div class="alertbar">
+    <div class="container">
+      <div class="row prevnextlinks small font-weight-bold">
+        {% if page.previous.url %}
+        <div class="col-md-6 rightborder pl-0">
+          <a class="text-dark" href="{{ site.baseurl }}{{ page.previous.url }}"
+            >{% if page.previous.image %}
+            <img height="30px" class="mr-1" src="{{site.baseurl}}/{{page.previous.image}}" alt="{{page.previous.location}}" /> {% endif %}
+            {{page.previous.location}} &laquo;
+          </a>
+        </div>
+        {% endif %} {% if page.next.url %}
+        <div class="col-md-6 text-right pr-0">
+          <a class="text-dark" href="{{ site.baseurl }}{{ page.next.url }}"
+            >&raquo; {{page.next.location}} {% if page.next.image %}
+            <img height="30px" class="ml-1" src="{{site.baseurl}}/{{page.next.image}}" alt="{{page.next.location}}" /> {% endif %}</a
+          >
+        </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
 </div>

@@ -1,0 +1,14 @@
+# Ignore Jekyll build output
+_site/
+
+# Ignore files with complex Liquid templating that Prettier can't handle well
+_layouts/default.html
+_layouts/page-sidebar.html
+_layouts/post.html
+_includes/main-loop-card.html
+_includes/pagination.html
+
+# Keep node_modules and other standard ignores
+node_modules/
+.git/
+*.log

@@ -2,29 +2,19 @@
 layout: default
 ---
 
-<div class="container" >
-    <div class="row  mt-4">
-        <!-- latest post -->
-        <div class="col-md-6">
-            <div class="sticky-top sticky-top-offset">
-                <h2 class="font-weight-bold spanborder"><span>
-                Analyse de la pièce
-                </span></h2>
+<div class="container">
+  <div class="row mt-4">
+    <!-- latest post -->
+    <div class="col-md-6">
+      <div class="sticky-top sticky-top-offset">
+        <h2 class="font-weight-bold spanborder"><span> Analyse de la pièce </span></h2>
 
-                <p class="excerpt" style="color: dark; text-align:left;">
-                    {{page.left_text}}
-                </p>
+        <p class="excerpt" style="color: dark; text-align: left">{{page.left_text}}</p>
 
-                <p class="excerpt" style="color: dark; text-align:left;">
-                    {{page.right_text}}
-                </p>
-
-            </div>
-        </div>
-
-        <div class="col-md-6">
-            {% include scenes-featured.html %}
-        </div>
+        <p class="excerpt" style="color: dark; text-align: left">{{page.right_text}}</p>
+      </div>
     </div>
 
+    <div class="col-md-6">{% include scenes-featured.html %}</div>
+  </div>
 </div>

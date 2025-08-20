@@ -25,15 +25,26 @@ jekyll_serve_local:
 	JEKYLL_ENV=production bundle exec jekyll serve --port 4000
 	@echo 'go to:   http://0.0.0.0:4000'
 
-.PHONY: build run clean
+
+.PHONY: build run
 build:
 	docker build --tag $(DOCKER_USERNAME)/$(IMAGE_NAME):latest  .
 
+.PHONY: run
 run:
 	@echo 'go to:   http://0.0.0.0'
 	docker run --rm -it -p 80:80 -v ${PWD}/_site:/usr/share/nginx/html/ --name ubiquitus-haragon $(DOCKER_USERNAME)/$(IMAGE_NAME):latest
 
+.PHONY: clean
 clean:
 	docker rmi $(DOCKER_USERNAME)/$(IMAGE_NAME):latest
+
+.PHONY: lint
+lint: ## Lint HTML files for errors and best practices
+	npm run lint
+
+.PHONY: pretty
+pretty: ## Format HTML, CSS, JS, and config files with Prettier
+	npm run format:html
 
 .SILENT: clean

@@ -9,6 +9,8 @@ permalink: "/moliere_app_store.html"
 
 Découvrez 7 pièces de Molière adaptées en français d'aujourd'hui. Fidèles à l'esprit original, simples à lire, et accessibles à tous.
 
+[Télécharger l'appli Molière.love sur l'App Store](https://apps.apple.com/app/moliere-love/id6749472602)
+
 ---
 
 ### 📚 Les fonctionnalités
@@ -53,6 +55,8 @@ Molière.love suit les recommandations du **RGAA** pour offrir une expérience d
 ### 🚀 Pourquoi Molière.love ?
 
 Lire Molière ne devrait pas être une épreuve. Nous avons modernisé le texte sans en dénaturer l'humour ni la beauté, pour que chacun puisse profiter de ces chefs-d'œuvre.
+
+[Télécharger l'appli Molière.love sur l'App Store](https://apps.apple.com/app/moliere-love/id6749472602)
 
 ---
 

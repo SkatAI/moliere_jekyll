@@ -1,0 +1,21 @@
+{
+  "name": "moliere-jekyll",
+  "version": "1.0.0",
+  "description": "Molière plays in modern French - Jekyll site",
+  "scripts": {
+    "format": "prettier --write \"**/*.{html,md,css,js,json,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{html,md,css,js,json,yml,yaml}\"",
+    "format:html": "prettier --write \"index.html\" \"_layouts/**/*.html\" \"_includes/**/*.html\"",
+    "lint": "htmlhint \"index.html\" \"_layouts/**/*.html\" \"_includes/**/*.html\"",
+    "lint:fix": "htmlhint \"index.html\" \"_layouts/**/*.html\" \"_includes/**/*.html\" --fix"
+  },
+  "devDependencies": {
+    "prettier": "^3.0.0",
+    "htmlhint": "^1.1.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-repo/moliere-jekyll"
+  },
+  "license": "MIT"
+}

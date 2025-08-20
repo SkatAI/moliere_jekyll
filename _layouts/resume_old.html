@@ -2,71 +2,52 @@
 layout: default
 ---
 
-
-
 <div class="container">
-    <div class="row" >
-        <div class="col-md-12">
-        <h1 class="font-weight-bold "><span>{{page.title}}</span></h1>
-        </div>
-        <div class="col-md-6 mt-4">
-        <div class="d-flex align-items-center justify-content-center">
-            <img src = "{{site.baseurl}}{{page.image}}" class = " w-50" >
-        </div>
+  <div class="row">
+    <div class="col-md-12">
+      <h1 class="font-weight-bold"><span>{{page.title}}</span></h1>
+    </div>
+    <div class="col-md-6 mt-4">
+      <div class="d-flex align-items-center justify-content-center">
+        <img src="{{site.baseurl}}{{page.image}}" class="w-50" alt="{{page.title}}" />
+      </div>
 
-            <h2 class=" spanborder mt-4"><span>L'histoire</span></h2>
-            {{ content }}
-        </div>
-            
+      <h2 class="spanborder mt-4"><span>L'histoire</span></h2>
+      {{ content }}
+    </div>
 
+    <div class="col-md-5 mt-4 ml-2">
+      <h2 class="spanborder"><span>Le résumé scène par scène</span></h2>
+      <ul class="list-inline">
+        {% assign current_acte = "0" %} {% for post in site.posts reversed %} {% assign scene_play = post.categories |
+        first %} {% if scene_play == page.play %} {% if post.summary %} {% if current_acte != post.acte %} {% assign
+        current_acte = post.acte %}
+      </ul>
+      <h4 class="spanborder">Acte {{ current_acte }}</h4>
 
-        <div class="col-md-5 mt-4 ml-2">
+      <ul class="list-inline">
+        {% endif %}
 
-            <h2 class=" spanborder"><span>Le résumé scène par scène</span></h2>
-                <ul class = "list-inline">
-                {% assign current_acte = "0" %}
-                {% for post in site.posts reversed %}
-                    {% assign scene_play = post.categories | first  %}
-                    {% if scene_play == page.play  %}
-                        {% if post.summary  %}
-                            {% if current_acte != post.acte  %}
-                                {% assign current_acte =  post.acte  %}
-                                </ul>
-                                <h4 class = "spanborder">
-                                    Acte {{ current_acte }}
-                                </h4>
+        <li class="mb-4">
+          <span>
+            {% assign tag = post.tags | first %}
+            <span class="d-table text-muted">
+              {% if tag == 'featured' %}
+              <img src="{{post.image}}" class="w-33 float-right ml-2" alt="{{post.title}}" />
+              {% endif %}
 
-                                <ul class = "list-inline">
-
-
-                            {% endif %}
-
-                        <li class="mb-4">
-                        <span>
-                            {% assign tag = post.tags | first %}
-                            <span class="d-table text-muted">
-                                {% if tag  == 'featured'  %}
-                                    <img src = "{{post.image}}" class = "w-33 float-right ml-2" >
-                                {% endif %}
-
-                                <a href="{{site.baseurl}}{{ post.url }}" class="{% if tag  == 'featured'  %} text-danger font-weight-bold {% else %}  text-dark {% endif %} " >
-                                    Scène {{ post.scene }} 
-                                </a> {{ post.summary }}
-
-                            </span>
-                        </span>
-                        </li>
-                        {% endif %}
-                    {% endif %}
-                {% endfor %}
-            </ul>
-        </div>
-
-
+              <a
+                href="{{site.baseurl}}{{ post.url }}"
+                class="{% if tag == 'featured' %} text-danger font-weight-bold {% else %} text-dark {% endif %}"
+              >
+                Scène {{ post.scene }}
+              </a>
+              {{ post.summary }}
+            </span>
+          </span>
+        </li>
+        {% endif %} {% endif %} {% endfor %}
+      </ul>
+    </div>
+  </div>
 </div>
-
-
-</div>
-
-
-
