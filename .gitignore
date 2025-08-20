@@ -1,9 +1,38 @@
+# Jekyll
+_site/
 .sass-cache
 .jekyll-metadata
-.jekyll_cache/
-node_modules
+.jekyll-cache/
+
+# Dependencies
+node_modules/
+vendor/
+.bundle/
 Gemfile.lock
+
+# System files
 .DS_Store
 **/.DS_Store
+Thumbs.db
+
+# Development files
 todo.md
 apple_store_description.md
+next.md
+
+# Logs
+*.log
+
+# Temporary files
+.tmp/
+.temp/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Docker
+.dockerignore
