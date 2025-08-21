@@ -12,8 +12,8 @@ help:
 	$(call find.functions)
 .PHONY: help
 
-.PHONY: jekyll_build_local
-jekyll_build_local:
+.PHONY: jekyll_build_prod
+jekyll_build_prod:
 	JEKYLL_ENV=production bundle exec jekyll build
 
 .PHONY: jekyll_build_watch
@@ -26,7 +26,7 @@ jekyll_serve_local:
 	@echo 'go to:   http://0.0.0.0:4000'
 
 
-.PHONY: build run
+.PHONY: build
 build:
 	docker build --tag $(DOCKER_USERNAME)/$(IMAGE_NAME):latest  .
 
