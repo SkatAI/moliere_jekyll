@@ -2,12 +2,12 @@
 layout: post
 acte: 1
 scene: 1
-title: "De qui Molière se moque-t-il ?"
+title: "Lancement de Moliere.love sur l'App store"
 excerpt: "Molière accessible à tous : appli iOS avec textes en français moderne, police dyslexique, mode sombre. 7 pièces complètes à lire sans prise de tête."
-author: alexis
+author: moliere
 categories: [blog]
 tags: []
-image: assets/images/blog/de-qui-se-moque-moliere.png
+image: assets/images/blog/moliere_et_son_iphone.webp
 ---
 
 # L'appli smartphone Moliere.love est enfin disponible!
