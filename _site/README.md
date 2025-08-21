@@ -12,6 +12,15 @@ goto http://0.0.0.0/
 > git commit ... ; git push ...
 
 
+## URL Parameters for Testing
+
+### App Banner
+- `?show-banner=true` - Forces the app store banner to show (resets user dismissal)
+
+### Cookie Consent
+- `?reset-cookies=true` - Resets cookie consent and shows cookie banner again
+
+
 ## cookies consent
 
 https://manage.cookiebot.com/en/manage

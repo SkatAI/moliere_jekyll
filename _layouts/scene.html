@@ -122,32 +122,4 @@ endif %} {% assign verses = acte_scenes | where: "scene", page.scene %} {% inclu
   </div>
 
   <!-- Alertbar Prev/Next -->
-  <div class="alertbar">
-    <div class="container">
-      <div class="row prevnextlinks small font-weight-bold">
-        {% if page.previous.url %}
-        <div class="col-md-6 rightborder pl-0">
-          <a class="text-dark" href="{{ site.baseurl }}{{ page.previous.url }}"
-            >{% if page.previous.image %}
-            <img
-              height="30px"
-              class="mr-1"
-              src="{{site.baseurl}}/{{page.previous.image}}"
-              alt="{{page.previous.location}}"
-            />
-            {% endif %} {{page.previous.location}} &laquo;
-          </a>
-        </div>
-        {% endif %} {% if page.next.url %}
-        <div class="col-md-6 text-right pr-0">
-          <a class="text-dark" href="{{ site.baseurl }}{{ page.next.url }}"
-            >&raquo; {{page.next.location}} {% if page.next.image %}
-            <img height="30px" class="ml-1" src="{{site.baseurl}}/{{page.next.image}}" alt="{{page.next.location}}" />
-            {% endif %}</a
-          >
-        </div>
-        {% endif %}
-      </div>
-    </div>
-  </div>
 </div>
