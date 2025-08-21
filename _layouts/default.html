@@ -39,7 +39,8 @@
 
     <!-- Navbar -->
     <nav id="MagicMenu" class="topnav navbar navbar-expand-lg navbar-light bg-white fixed-top" >
-    <div class="container" >
+    <!-- logo + plays navigation -->
+    <div class="container" style=" background-color: #EaEaEa;">
         <a class="navbar-brand text-indigo" href="/"><strong>Moliere.love</strong></a>
         <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
@@ -51,12 +52,15 @@
     </nav>
 
     <div class="container " >
+        {% include banner.html %}
+
         <div class="row mt-4" >
             <div class="col-md-6" >
                 <h1 class=" text-primary " >
                     <a href="/{{page.play}}/" title="{{page.title}}" class="text-primary">{{ page.page_title }}</a>
                 </h1>
             </div>
+            <!-- Texts, Resume, Personnages, sub menu header -->
             <div class="col-md-6 mt-2" >
                 {% include sub-menu-header.html %}
             </div>

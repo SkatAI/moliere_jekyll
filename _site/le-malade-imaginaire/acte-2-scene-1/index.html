@@ -77,7 +77,8 @@
 
     <!-- Navbar -->
     <nav id="MagicMenu" class="topnav navbar navbar-expand-lg navbar-light bg-white fixed-top" >
-    <div class="container" >
+    <!-- logo + plays navigation -->
+    <div class="container" style=" background-color: #EaEaEa;">
         <a class="navbar-brand text-indigo" href="/"><strong>Moliere.love</strong></a>
         <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
@@ -139,12 +140,79 @@
     </nav>
 
     <div class="container " >
+        <!-- top page banner that can be used for news and apple store download CTA -->
+<div class="row" id="moliere-banner" style="display: none;">
+    <div class="col-md-12" style="margin-top: 10px; min-height: 80px; text-align: center;">
+        <div style="position: relative; background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); border: 2px dashed #6c757d; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+            <!-- Close button with visual cues -->
+            <button onclick="closeBanner()" style="position: absolute; top: 8px; right: 8px; background: #dc3545; color: white; border: none; border-radius: 50%; width: 28px; height: 28px; cursor: pointer; font-size: 16px; line-height: 1; transition: all 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.2);" 
+                    onmouseover="this.style.background='#c82333'; this.style.transform='scale(1.1)'" 
+                    onmouseout="this.style.background='#dc3545'; this.style.transform='scale(1)'"
+                    title="Fermer cette bannière">×</button>
+            
+            <!-- Dismissible indicator -->
+            <div style="position: absolute; top: 8px; left: 8px; color: #6c757d; font-size: 12px; opacity: 0.7;">
+                <i class="fas fa-times-circle"></i> Cliquez sur × pour fermer
+            </div>
+            
+            <div style="display: flex; align-items: center; justify-content: center; max-width: 800px; margin: 0 auto; margin-top: 10px;">
+                <div style="flex: 1; text-align: center; padding-right: 10px;">
+                    <p class="text-primary mb-0" style="font-weight: 500;">
+                      🎭 Molière.love est sur
+                      <a href="https://apple.co/3Vd6TzW" target="_blank" style="text-decoration: underline; color: #007bff; font-weight: bold;" title="Telecharger sur l'App Store">l'App Store</a>
+                      et sur
+                      <a href="https://www.instagram.com/moliere.love/" target="_blank" style="text-decoration: underline; color: #e4405f; font-weight: bold;" title="Moliere.love sur Insta">Insta!</a>
+                      <br />
+                      📚 Avec Le Misanthrope et Tartuffe!
+                      <br />
+                      💡 Pour enfin comprendre Molière!
+                    </p>
+                </div>
+
+                <div style="flex: 0 0 auto;">
+                    <a href="https://www.instagram.com/moliere.love/" target="_blank" style="text-decoration: none;">
+                      <div style="display: inline-flex; align-items: center; border-radius: 8px; padding: 8px 16px; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                        <img src="/assets/images/Instagram_Glyph_Gradient.png" alt="Moliere.love sur Insta" style="height: 60px;">
+                      </div>
+                    </a>
+                </div>
+                <div style="flex: 0 0 auto;">
+                    <a href="https://apple.co/3Vd6TzW" target="_blank" style="text-decoration: none;">
+                      <div style="display: inline-flex; align-items: center; border-radius: 8px; padding: 8px 16px; transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                        <img src="/assets/images/app-store/black.svg" alt="Télécharger sur l'App Store" style="height: 60px;">
+                      </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function closeBanner() {
+    document.getElementById('moliere-banner').style.display = 'none';
+    localStorage.setItem('moliere-banner-dismissed', 'true');
+}
+
+// Show banner if not previously dismissed or if force parameter is present
+document.addEventListener('DOMContentLoaded', function() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const forceShowBanner = urlParams.get('show-banner') === 'true';
+    
+    if (!localStorage.getItem('moliere-banner-dismissed') || forceShowBanner) {
+        document.getElementById('moliere-banner').style.display = 'block';
+    }
+});
+</script>
+
+
         <div class="row mt-4" >
             <div class="col-md-6" >
                 <h1 class=" text-primary " >
                     <a href="/le-malade-imaginaire/" title="Le Malade Imaginaire, Acte 2, Scène 1" class="text-primary">Le Malade Imaginaire</a>
                 </h1>
             </div>
+            <!-- Texts, Resume, Personnages, sub menu header -->
             <div class="col-md-6 mt-2" >
                  
 
