@@ -38,21 +38,69 @@
 <body class="{% if page.url == "/" %} homefirstpage {% endif %}">
 
     <!-- Navbar -->
-    <nav id="MagicMenu" class="topnav navbar navbar-expand-lg navbar-light bg-white fixed-top" >
-    <!-- logo + plays navigation -->
-    <div class="container" style=" background-color: #EaEaEa;">
-        <a class="navbar-brand text-indigo" href="/"><strong>Moliere.love</strong></a>
-        <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="navbar-collapse collapse" id="navbarColor02">
-               {% include menu-header.html %}
+    <nav id="MagicMenu" class="topnav navbar navbar-light bg-white fixed-top" style="padding: 0;">
+        <div class="container">
+            <!-- First row: Logo + Brand (left) and Blog/App (right) -->
+            <div class="w-100 d-flex justify-content-between align-items-center" style="height: 50px; padding: 0.5rem 0;">
+                <a class="navbar-brand text-indigo mb-0" href="/" style="display: flex; align-items: center;">
+                    <img src="{{site.baseurl}}/assets/images/app-store/moliere-love-32.png" alt="Molière" style="width: 32px; height: 32px; margin-right: 8px;">
+                    <strong>Moliere.love</strong>
+                </a>
+
+                <!-- Blog and App links -->
+                <div class="d-flex align-items-center">
+                    <a class="nav-link text-primary" href="{{site.baseurl}}/blog/" style="padding: 0.375rem 0.75rem;">Blog</a>
+                    <a class="nav-link" href="/moliere_app_store.html" style="background-color: #fbb500; color: #212529; border-radius: 4px; padding: 0.375rem 0.75rem; margin-left: 0.5rem;">App</a>
+                </div>
+            </div>
+
+            <!-- Second row: Play names -->
+            <div class="w-100 border-top" style="padding: 0.5rem 0;">
+                <ul class="nav justify-content-center mb-0" style="flex-wrap: nowrap;">
+                    <li class="nav-item">
+                        {% assign cp = 'dom-juan' %}
+                        <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/" 
+                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; {% if page.url contains cp %}color: #495057; font-weight: 500; background-color: #f1f3f4;{% endif %}"
+                           onmouseover="{% unless page.url contains cp %}this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';{% endunless %}"
+                           onmouseout="{% unless page.url contains cp %}this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';{% endunless %}">Dom Juan</a>
+                    </li>
+                    <li class="nav-item">
+                        {% assign cp = 'l-avare' %}
+                        <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/" 
+                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; {% if page.url contains cp %}color: #495057; font-weight: 500; background-color: #f1f3f4;{% endif %}"
+                           onmouseover="{% unless page.url contains cp %}this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';{% endunless %}"
+                           onmouseout="{% unless page.url contains cp %}this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';{% endunless %}">L'Avare</a>
+                    </li>
+                    <li class="nav-item">
+                        {% assign cp = 'le-medecin-malgre-lui' %}
+                        <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/" 
+                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; {% if page.url contains cp %}color: #495057; font-weight: 500; background-color: #f1f3f4;{% endif %}"
+                           onmouseover="{% unless page.url contains cp %}this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';{% endunless %}"
+                           onmouseout="{% unless page.url contains cp %}this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';{% endunless %}">Le Médecin Malgré Lui</a>
+                    </li>
+                    <li class="nav-item">
+                        {% assign cp = 'les-fourberies-de-scapin' %}
+                        <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/" 
+                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; {% if page.url contains cp %}color: #495057; font-weight: 500; background-color: #f1f3f4;{% endif %}"
+                           onmouseover="{% unless page.url contains cp %}this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';{% endunless %}"
+                           onmouseout="{% unless page.url contains cp %}this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';{% endunless %}">Les Fourberies de Scapin</a>
+                    </li>
+                    <li class="nav-item">
+                        {% assign cp = 'le-malade-imaginaire' %}
+                        <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/" 
+                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; {% if page.url contains cp %}color: #495057; font-weight: 500; background-color: #f1f3f4;{% endif %}"
+                           onmouseover="{% unless page.url contains cp %}this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';{% endunless %}"
+                           onmouseout="{% unless page.url contains cp %}this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';{% endunless %}">Le Malade Imaginaire</a>
+                    </li>
+                </ul>
+            </div>
         </div>
-    </div>
     </nav>
 
-    <div class="container " >
+    <div class="container" style="margin-top: 30px;">
         {% include banner.html %}
+    </div>
+    <div class="container " >
 
         <div class="row mt-4" >
             <div class="col-md-6" >
