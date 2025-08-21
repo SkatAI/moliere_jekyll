@@ -785,6 +785,13 @@ ingress:
       authority: moliere.love
       redirect_code: 301
       uri: /confidentialite.html
+  - match:
+      path:
+        prefix: /something.html
+    redirect:
+      authority: moliere.love
+      redirect_code: 301
+      uri: /
 name: moliere-love-static
 region: lon
 services:
