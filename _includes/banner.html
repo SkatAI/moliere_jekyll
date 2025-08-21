@@ -127,19 +127,53 @@
 <script>
   function closeBanner() {
     document.getElementById("moliere-banner").style.display = "none";
-    localStorage.setItem("moliere-banner-dismissed", "true");
+    // Store timestamp instead of boolean
+    localStorage.setItem("moliere-banner-dismissed", Date.now().toString());
+    // Show subtle badge after dismissal
+    showAppBadge();
   }
 
-  // Show banner if not previously dismissed or if force parameter is present
+  function showAppBadge() {
+    const badge = document.getElementById("app-reminder-badge");
+    if (badge) {
+      badge.style.display = "inline-block";
+      // Add gentle pulse animation on first show (3 pulses, then stops)
+      badge.style.animation = "gentlePulse 1s ease-in-out 3";
+      
+      // Remove animation after it completes (3 seconds)
+      setTimeout(() => {
+        badge.style.animation = "none";
+      }, 3000);
+    }
+  }
+
+  // Show banner if not previously dismissed, expired, or force parameter is present
   document.addEventListener("DOMContentLoaded", function () {
     const urlParams = new URLSearchParams(window.location.search);
     const forceShowBanner = urlParams.get("show-banner") === "true";
+    const dismissedTimestamp = localStorage.getItem("moliere-banner-dismissed");
 
     // If show-banner=true, reset the user's dismissal choice
     if (forceShowBanner) {
       localStorage.removeItem("moliere-banner-dismissed");
       document.getElementById("moliere-banner").style.display = "block";
-    } else if (!localStorage.getItem("moliere-banner-dismissed")) {
+      return;
+    }
+
+    // Check if banner was dismissed
+    if (dismissedTimestamp) {
+      const daysPassed = (Date.now() - parseInt(dismissedTimestamp)) / (1000 * 60 * 60 * 24);
+      
+      // Show banner again after 30 days
+      if (daysPassed >= 30) {
+        localStorage.removeItem("moliere-banner-dismissed");
+        document.getElementById("moliere-banner").style.display = "block";
+      } else {
+        // Banner still dismissed, show badge instead
+        showAppBadge();
+      }
+    } else {
+      // Never dismissed, show banner
       document.getElementById("moliere-banner").style.display = "block";
     }
   });

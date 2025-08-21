@@ -41,6 +41,13 @@
 
     <!-- Moliere Stylesheet -->
     <link rel="stylesheet" href="/assets/css/moliere.min.css">
+    
+    <style>
+    @keyframes gentlePulse {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.05); opacity: 0.9; }
+    }
+    </style>
 
     <!-- Jquery on header to make sure everything works, the rest  of the scripts in footer for fast loading -->
     <script
@@ -89,6 +96,16 @@
                 <div class="d-flex align-items-center">
                     <a class="nav-link text-primary" href="/blog/" style="padding: 0.375rem 0.75rem;">Blog</a>
                     <a class="nav-link" href="/moliere_app_store.html" style="background-color: #fbb500; color: #212529; border-radius: 4px; padding: 0.375rem 0.75rem; margin-left: 0.5rem;">App</a>
+                    
+                    <!-- Subtle app reminder badge (shown when banner is dismissed) -->
+                    <a id="app-reminder-badge" href="https://apple.co/3Vd6TzW" target="_blank" 
+                       style="display: none; margin-left: 0.5rem; padding: 0.25rem 0.5rem; background: linear-gradient(135deg, #007bff 0%, #6f42c1 100%); color: white; border-radius: 20px; text-decoration: none; font-size: 0.75rem; font-weight: 500; box-shadow: 0 2px 4px rgba(0,123,255,0.3); transition: all 0.2s ease;"
+                       onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 3px 8px rgba(0,123,255,0.4)';"
+                       onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 2px 4px rgba(0,123,255,0.3)';"
+                       title="Molière.love est sur l'App Store!">
+                        <img src="/assets/images/app-store/moliere-love-32.png" alt="App" style="width: 16px; height: 16px; margin-right: 4px; vertical-align: middle;">
+                        App Store
+                    </a>
                 </div>
             </div>
 
@@ -265,19 +282,53 @@
 <script>
   function closeBanner() {
     document.getElementById("moliere-banner").style.display = "none";
-    localStorage.setItem("moliere-banner-dismissed", "true");
+    // Store timestamp instead of boolean
+    localStorage.setItem("moliere-banner-dismissed", Date.now().toString());
+    // Show subtle badge after dismissal
+    showAppBadge();
   }
 
-  // Show banner if not previously dismissed or if force parameter is present
+  function showAppBadge() {
+    const badge = document.getElementById("app-reminder-badge");
+    if (badge) {
+      badge.style.display = "inline-block";
+      // Add gentle pulse animation on first show (3 pulses, then stops)
+      badge.style.animation = "gentlePulse 1s ease-in-out 3";
+      
+      // Remove animation after it completes (3 seconds)
+      setTimeout(() => {
+        badge.style.animation = "none";
+      }, 3000);
+    }
+  }
+
+  // Show banner if not previously dismissed, expired, or force parameter is present
   document.addEventListener("DOMContentLoaded", function () {
     const urlParams = new URLSearchParams(window.location.search);
     const forceShowBanner = urlParams.get("show-banner") === "true";
+    const dismissedTimestamp = localStorage.getItem("moliere-banner-dismissed");
 
     // If show-banner=true, reset the user's dismissal choice
     if (forceShowBanner) {
       localStorage.removeItem("moliere-banner-dismissed");
       document.getElementById("moliere-banner").style.display = "block";
-    } else if (!localStorage.getItem("moliere-banner-dismissed")) {
+      return;
+    }
+
+    // Check if banner was dismissed
+    if (dismissedTimestamp) {
+      const daysPassed = (Date.now() - parseInt(dismissedTimestamp)) / (1000 * 60 * 60 * 24);
+      
+      // Show banner again after 30 days
+      if (daysPassed >= 30) {
+        localStorage.removeItem("moliere-banner-dismissed");
+        document.getElementById("moliere-banner").style.display = "block";
+      } else {
+        // Banner still dismissed, show badge instead
+        showAppBadge();
+      }
+    } else {
+      // Never dismissed, show banner
       document.getElementById("moliere-banner").style.display = "block";
     }
   });
@@ -928,6 +979,14 @@ De quoi vous mêlez-vous de vous opposer aux ordonnances de la médecine, et d�
             </div>
             <div>
                 <a href="/confidentialite.html" target="_blank" title="politique de confidentialité">Politique de confidentialité.</a>
+            </div>
+            <div>
+                <a href="https://apple.co/3Vd6TzW" target="_blank" 
+                   style="color: #007bff; text-decoration: none; display: flex; align-items: center; font-weight: 500;" 
+                   title="Télécharger l'app Molière.love">
+                    <img src="/assets/images/app-store/moliere-love-32.png" alt="App" style="width: 16px; height: 16px; margin-right: 4px;">
+                    📱 Découvrez l'app Molière.love
+                </a>
             </div>
         </div>
         </div>
