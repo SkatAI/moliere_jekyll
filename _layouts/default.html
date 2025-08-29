@@ -57,16 +57,31 @@
                 <!-- Blog and App links -->
                 <div class="d-flex align-items-center">
                     <a class="nav-link text-primary" href="{{site.baseurl}}/blog/" style="padding: 0.375rem 0.75rem;">Blog</a>
-                    <a class="nav-link" href="/moliere_app_store.html" style="background-color: #fbb500; color: #212529; border-radius: 4px; padding: 0.375rem 0.75rem; margin-left: 0.5rem;">App</a>
+                    <a class="nav-link" href="/moliere_app_store.html" style=" color: #212529; border-radius: 4px; padding: 0.375rem 0.75rem; margin-left: 0.5rem;">App</a>
 
-                    <!-- Subtle app reminder badge (shown when banner is dismissed) -->
+                    <!-- Subtle app reminder badges (shown when banner is dismissed) -->
                     <a id="app-reminder-badge" href="https://apple.co/3Vd6TzW" target="_blank"
-                       style="display: none; margin-left: 0.5rem; padding: 0.25rem 0.5rem; background: linear-gradient(135deg, #007bff 0%, #6f42c1 100%); color: white; border-radius: 20px; text-decoration: none; font-size: 0.75rem; font-weight: 500; box-shadow: 0 2px 4px rgba(0,123,255,0.3); transition: all 0.2s ease;"
-                       onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 3px 8px rgba(0,123,255,0.4)';"
-                       onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 2px 4px rgba(0,123,255,0.3)';"
+                       style="display: none; margin-left: 0.25rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
+                       onmouseover="this.style.transform='scale(1.1)';"
+                       onmouseout="this.style.transform='scale(1)';"
                        title="Molière.love est sur l'App Store!">
-                        <img src="{{site.baseurl}}/assets/images/app-store/moliere-love-32.png" alt="App" style="width: 16px; height: 16px; margin-right: 4px; vertical-align: middle;">
-                        App Store
+                        <img src="{{site.baseurl}}/assets/images/app-store/black.svg" alt="App Store" style="height: 24px;">
+                    </a>
+                    <a id="google-play-reminder-badge" href="https://play.google.com/store/apps/details?id=com.skatai.molierelove&referrer=utm_source%3Dmoliere.love%26utm_medium%3Dbadge%26utm_campaign%3Dlaunch" target="_blank"
+                       style="display: none; margin-left: 0.25rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
+                       onmouseover="this.style.transform='scale(1.1)';"
+                       onmouseout="this.style.transform='scale(1)';"
+                       title="Molière.love est sur Google Play!">
+                        <img src="{{site.baseurl}}/assets/images/app-store/icon_Play_RGB_color_24px.svg" alt="Google Play" style="width: 24px; height: 24px;">
+                    </a>
+
+                    <!-- Instagram icon (always visible) -->
+                    <a href="https://www.instagram.com/moliere.love/" target="_blank"
+                       style="margin-left: 0.5rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
+                       onmouseover="this.style.transform='scale(1.1)';"
+                       onmouseout="this.style.transform='scale(1)';"
+                       title="Suivez Molière.love sur Instagram!">
+                        <img src="{{site.baseurl}}/assets/images/Instagram_Glyph_Gradient.png" alt="Instagram" style="width: 24px; height: 24px;">
                     </a>
                 </div>
             </div>

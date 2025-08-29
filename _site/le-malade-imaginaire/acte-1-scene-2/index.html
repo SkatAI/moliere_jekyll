@@ -95,16 +95,31 @@
                 <!-- Blog and App links -->
                 <div class="d-flex align-items-center">
                     <a class="nav-link text-primary" href="/blog/" style="padding: 0.375rem 0.75rem;">Blog</a>
-                    <a class="nav-link" href="/moliere_app_store.html" style="background-color: #fbb500; color: #212529; border-radius: 4px; padding: 0.375rem 0.75rem; margin-left: 0.5rem;">App</a>
+                    <a class="nav-link" href="/moliere_app_store.html" style=" color: #212529; border-radius: 4px; padding: 0.375rem 0.75rem; margin-left: 0.5rem;">App</a>
 
-                    <!-- Subtle app reminder badge (shown when banner is dismissed) -->
+                    <!-- Subtle app reminder badges (shown when banner is dismissed) -->
                     <a id="app-reminder-badge" href="https://apple.co/3Vd6TzW" target="_blank"
-                       style="display: none; margin-left: 0.5rem; padding: 0.25rem 0.5rem; background: linear-gradient(135deg, #007bff 0%, #6f42c1 100%); color: white; border-radius: 20px; text-decoration: none; font-size: 0.75rem; font-weight: 500; box-shadow: 0 2px 4px rgba(0,123,255,0.3); transition: all 0.2s ease;"
-                       onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 3px 8px rgba(0,123,255,0.4)';"
-                       onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 2px 4px rgba(0,123,255,0.3)';"
+                       style="display: none; margin-left: 0.25rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
+                       onmouseover="this.style.transform='scale(1.1)';"
+                       onmouseout="this.style.transform='scale(1)';"
                        title="Molière.love est sur l'App Store!">
-                        <img src="/assets/images/app-store/moliere-love-32.png" alt="App" style="width: 16px; height: 16px; margin-right: 4px; vertical-align: middle;">
-                        App Store
+                        <img src="/assets/images/app-store/black.svg" alt="App Store" style="height: 24px;">
+                    </a>
+                    <a id="google-play-reminder-badge" href="https://play.google.com/store/apps/details?id=com.skatai.molierelove&referrer=utm_source%3Dmoliere.love%26utm_medium%3Dbadge%26utm_campaign%3Dlaunch" target="_blank"
+                       style="display: none; margin-left: 0.25rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
+                       onmouseover="this.style.transform='scale(1.1)';"
+                       onmouseout="this.style.transform='scale(1)';"
+                       title="Molière.love est sur Google Play!">
+                        <img src="/assets/images/app-store/icon_Play_RGB_color_24px.svg" alt="Google Play" style="width: 24px; height: 24px;">
+                    </a>
+
+                    <!-- Instagram icon (always visible) -->
+                    <a href="https://www.instagram.com/moliere.love/" target="_blank"
+                       style="margin-left: 0.5rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
+                       onmouseover="this.style.transform='scale(1.1)';"
+                       onmouseout="this.style.transform='scale(1)';"
+                       title="Suivez Molière.love sur Instagram!">
+                        <img src="/assets/images/Instagram_Glyph_Gradient.png" alt="Instagram" style="width: 24px; height: 24px;">
                     </a>
                 </div>
             </div>
@@ -216,6 +231,13 @@
               style="text-decoration: underline; color: #007bff; font-weight: bold"
               title="Telecharger sur l'App Store"
               >l'App Store</a
+            >,
+            <a
+              href="https://play.google.com/store/apps/details?id=com.skatai.molierelove&referrer=utm_source%3Dmoliere.love%26utm_medium%3Dbadge%26utm_campaign%3Dlaunch"
+              target="_blank"
+              style="text-decoration: underline; color: #01875f; font-weight: bold"
+              title="Télécharger sur Google Play"
+              >Google Play</a
             >
             et sur
             <a
@@ -274,6 +296,31 @@
             </div>
           </a>
         </div>
+        <div style="flex: 0 0 auto">
+          <a
+            href="https://play.google.com/store/apps/details?id=com.skatai.molierelove&referrer=utm_source%3Dmoliere.love%26utm_medium%3Dbadge%26utm_campaign%3Dlaunch"
+            target="_blank"
+            style="text-decoration: none"
+          >
+            <div
+              style="
+                display: inline-flex;
+                align-items: center;
+                border-radius: 8px;
+                padding: 8px 16px;
+                transition: transform 0.2s;
+              "
+              onmouseover="this.style.transform='scale(1.05)'"
+              onmouseout="this.style.transform='scale(1)'"
+            >
+              <img
+                src="/assets/images/app-store/GetItOnGooglePlay_Badge_Web_color_French.png"
+                alt="Disponible sur Google Play"
+                style="height: 60px"
+              />
+            </div>
+          </a>
+        </div>
       </div>
     </div>
   </div>
@@ -290,15 +337,12 @@
 
   function showAppBadge() {
     const badge = document.getElementById("app-reminder-badge");
+    const googlePlayBadge = document.getElementById("google-play-reminder-badge");
     if (badge) {
       badge.style.display = "inline-block";
-      // Add gentle pulse animation on first show (3 pulses, then stops)
-      badge.style.animation = "gentlePulse 1s ease-in-out 3";
-      
-      // Remove animation after it completes (3 seconds)
-      setTimeout(() => {
-        badge.style.animation = "none";
-      }, 3000);
+    }
+    if (googlePlayBadge) {
+      googlePlayBadge.style.display = "inline-block";
     }
   }
 
@@ -318,7 +362,7 @@
     // Check if banner was dismissed
     if (dismissedTimestamp) {
       const daysPassed = (Date.now() - parseInt(dismissedTimestamp)) / (1000 * 60 * 60 * 24);
-      
+
       // Show banner again after 30 days
       if (daysPassed >= 30) {
         localStorage.removeItem("moliere-banner-dismissed");
@@ -1314,262 +1358,437 @@ Mon lavement d’aujourd’hui a-t-il bien opéré ?</div>
     </footer>
     <!-- New GDPR-Compliant Cookie Consent Banner -->
     <!-- GDPR-Compliant Cookie Consent Banner -->
-<div id="cookie-consent-banner" style="display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 9999; background: white; border-top: 2px solid #e9ecef; box-shadow: 0 -4px 20px rgba(0,0,0,0.15); padding: 20px 0; animation: slideUp 0.3s ease-out;">
-    <div class="container">
-        <div class="row align-items-center">
-            <div class="col-lg-8 col-md-7">
-                <div class="d-flex align-items-start">
-                    <div style="margin-right: 15px; margin-top: 2px;">
-                        🍪
-                    </div>
-                    <div>
-                        <h6 style="margin: 0 0 8px 0; font-weight: 600; color: #333;">Cookies et confidentialité</h6>
-                        <p style="margin: 0; font-size: 0.9rem; color: #666; line-height: 1.4;">
-                            Nous utilisons des cookies pour améliorer votre expérience sur Molière.love et analyser le trafic du site. 
-                            <a href="/confidentialite.html" target="_blank" style="color: #007bff; text-decoration: none;">En savoir plus</a>
-                        </p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-4 col-md-5">
-                <div class="d-flex flex-column flex-md-row align-items-stretch" style="gap: 8px;">
-                    <button id="accept-all-cookies" 
-                            style="background: #28a745; color: white; border: none; padding: 10px 16px; border-radius: 6px; font-weight: 500; font-size: 0.9rem; cursor: pointer; transition: all 0.2s; flex: 1; white-space: nowrap;"
-                            onmouseover="this.style.background='#218838'"
-                            onmouseout="this.style.background='#28a745'">
-                        Accepter tout
-                    </button>
-                    <button id="reject-all-cookies" 
-                            style="background: transparent; color: #6c757d; border: 2px solid #dee2e6; padding: 8px 16px; border-radius: 6px; font-weight: 500; font-size: 0.9rem; cursor: pointer; transition: all 0.2s; flex: 1; white-space: nowrap;"
-                            onmouseover="this.style.borderColor='#adb5bd'; this.style.color='#495057'"
-                            onmouseout="this.style.borderColor='#dee2e6'; this.style.color='#6c757d'">
-                        Rejeter tout
-                    </button>
-                    <button id="customize-cookies" 
-                            style="background: transparent; color: #007bff; border: none; padding: 10px 16px; font-weight: 500; font-size: 0.9rem; cursor: pointer; transition: all 0.2s; text-decoration: underline; white-space: nowrap;"
-                            onmouseover="this.style.color='#0056b3'"
-                            onmouseout="this.style.color='#007bff'">
-                        Personnaliser
-                    </button>
-                </div>
-            </div>
+<div
+  id="cookie-consent-banner"
+  style="
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    background: white;
+    border-top: 2px solid #e9ecef;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15);
+    padding: 20px 0;
+    animation: slideUp 0.3s ease-out;
+  "
+>
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-8 col-md-7">
+        <div class="d-flex align-items-start">
+          <div style="margin-right: 15px; margin-top: 2px">🍪</div>
+          <div>
+            <h6 style="margin: 0 0 8px 0; font-weight: 600; color: #333">Cookies et confidentialité</h6>
+            <p style="margin: 0; font-size: 0.9rem; color: #666; line-height: 1.4">
+              Nous utilisons des cookies pour améliorer votre expérience sur Molière.love et analyser le trafic du site.
+              <a href="/confidentialite.html" target="_blank" style="color: #007bff; text-decoration: none"
+                >En savoir plus</a
+              >
+            </p>
+          </div>
         </div>
+      </div>
+      <div class="col-lg-4 col-md-5">
+        <div class="d-flex flex-column flex-md-row align-items-stretch" style="gap: 8px">
+          <button
+            id="accept-all-cookies"
+            style="
+              background: #28a745;
+              color: white;
+              border: none;
+              padding: 10px 16px;
+              border-radius: 6px;
+              font-weight: 500;
+              font-size: 0.9rem;
+              cursor: pointer;
+              transition: all 0.2s;
+              flex: 1;
+              white-space: nowrap;
+            "
+            onmouseover="this.style.background='#218838'"
+            onmouseout="this.style.background='#28a745'"
+          >
+            Accepter tout
+          </button>
+          <button
+            id="reject-all-cookies"
+            style="
+              background: transparent;
+              color: #6c757d;
+              border: 2px solid #dee2e6;
+              padding: 8px 16px;
+              border-radius: 6px;
+              font-weight: 500;
+              font-size: 0.9rem;
+              cursor: pointer;
+              transition: all 0.2s;
+              flex: 1;
+              white-space: nowrap;
+            "
+            onmouseover="this.style.borderColor='#adb5bd'; this.style.color='#495057'"
+            onmouseout="this.style.borderColor='#dee2e6'; this.style.color='#6c757d'"
+          >
+            Rejeter tout
+          </button>
+          <button
+            id="customize-cookies"
+            style="
+              background: transparent;
+              color: #007bff;
+              border: none;
+              padding: 10px 16px;
+              font-weight: 500;
+              font-size: 0.9rem;
+              cursor: pointer;
+              transition: all 0.2s;
+              text-decoration: underline;
+              white-space: nowrap;
+            "
+            onmouseover="this.style.color='#0056b3'"
+            onmouseout="this.style.color='#007bff'"
+          >
+            Personnaliser
+          </button>
+        </div>
+      </div>
     </div>
+  </div>
 </div>
 
 <!-- Cookie Settings Modal -->
-<div id="cookie-settings-modal" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 10000; background: rgba(0,0,0,0.5); animation: fadeIn 0.3s ease-out;">
-    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; border-radius: 12px; padding: 30px; max-width: 500px; width: 90%; max-height: 80vh; overflow-y: auto; box-shadow: 0 10px 40px rgba(0,0,0,0.2);">
-        <div style="display: flex; justify-content: between; align-items: center; margin-bottom: 20px;">
-            <h5 style="margin: 0; color: #333;">Paramètres des cookies</h5>
-            <button id="close-settings" style="background: none; border: none; font-size: 24px; cursor: pointer; color: #6c757d; padding: 0; margin-left: auto;">&times;</button>
-        </div>
-        
-        <div style="margin-bottom: 20px;">
-            <div style="border: 1px solid #e9ecef; border-radius: 8px; padding: 15px; margin-bottom: 15px;">
-                <div style="display: flex; justify-content: between; align-items: center; margin-bottom: 8px;">
-                    <strong style="color: #333;">Cookies essentiels</strong>
-                    <span style="background: #28a745; color: white; padding: 2px 8px; border-radius: 12px; font-size: 0.75rem; font-weight: 500;">Obligatoire</span>
-                </div>
-                <p style="margin: 0; font-size: 0.85rem; color: #666;">
-                    Nécessaires au fonctionnement du site (navigation, sécurité, préférences).
-                </p>
-            </div>
-            
-            <div style="border: 1px solid #e9ecef; border-radius: 8px; padding: 15px;">
-                <div style="display: flex; justify-content: between; align-items: center; margin-bottom: 8px;">
-                    <strong style="color: #333;">Cookies d'analyse</strong>
-                    <label style="position: relative; display: inline-block; width: 50px; height: 24px;">
-                        <input type="checkbox" id="analytics-toggle" style="opacity: 0; width: 0; height: 0;">
-                        <span style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: 0.2s; border-radius: 24px;"></span>
-                        <span style="position: absolute; content: ''; height: 18px; width: 18px; left: 3px; bottom: 3px; background-color: white; transition: 0.2s; border-radius: 50%;"></span>
-                    </label>
-                </div>
-                <p style="margin: 0; font-size: 0.85rem; color: #666;">
-                    Nous aident à comprendre comment vous utilisez notre site pour l'améliorer.
-                </p>
-            </div>
-        </div>
-        
-        <div style="display: flex; gap: 10px;">
-            <button id="save-settings" 
-                    style="background: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 6px; font-weight: 500; cursor: pointer; transition: all 0.2s; flex: 1;"
-                    onmouseover="this.style.background='#0056b3'"
-                    onmouseout="this.style.background='#007bff'">
-                Sauvegarder
-            </button>
-            <button id="cancel-settings" 
-                    style="background: transparent; color: #6c757d; border: 2px solid #dee2e6; padding: 8px 20px; border-radius: 6px; font-weight: 500; cursor: pointer; transition: all 0.2s;"
-                    onmouseover="this.style.borderColor='#adb5bd'; this.style.color='#495057'"
-                    onmouseout="this.style.borderColor='#dee2e6'; this.style.color='#6c757d'">
-                Annuler
-            </button>
-        </div>
+<div
+  id="cookie-settings-modal"
+  style="
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10000;
+    background: rgba(0, 0, 0, 0.5);
+    animation: fadeIn 0.3s ease-out;
+  "
+>
+  <div
+    style="
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: white;
+      border-radius: 12px;
+      padding: 30px;
+      max-width: 500px;
+      width: 90%;
+      max-height: 80vh;
+      overflow-y: auto;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    "
+  >
+    <div style="display: flex; justify-content: between; align-items: center; margin-bottom: 20px">
+      <h5 style="margin: 0; color: #333">Paramètres des cookies</h5>
+      <button
+        id="close-settings"
+        style="
+          background: none;
+          border: none;
+          font-size: 24px;
+          cursor: pointer;
+          color: #6c757d;
+          padding: 0;
+          margin-left: auto;
+        "
+      >
+        &times;
+      </button>
     </div>
+
+    <div style="margin-bottom: 20px">
+      <div style="border: 1px solid #e9ecef; border-radius: 8px; padding: 15px; margin-bottom: 15px">
+        <div style="display: flex; justify-content: between; align-items: center; margin-bottom: 8px">
+          <strong style="color: #333">Cookies essentiels</strong>
+          <span
+            style="
+              background: #28a745;
+              color: white;
+              padding: 2px 8px;
+              border-radius: 12px;
+              font-size: 0.75rem;
+              font-weight: 500;
+            "
+            >Obligatoire</span
+          >
+        </div>
+        <p style="margin: 0; font-size: 0.85rem; color: #666">
+          Nécessaires au fonctionnement du site (navigation, sécurité, préférences).
+        </p>
+      </div>
+
+      <div style="border: 1px solid #e9ecef; border-radius: 8px; padding: 15px">
+        <div style="display: flex; justify-content: between; align-items: center; margin-bottom: 8px">
+          <strong style="color: #333">Cookies d'analyse</strong>
+          <label style="position: relative; display: inline-block; width: 50px; height: 24px">
+            <input type="checkbox" id="analytics-toggle" style="opacity: 0; width: 0; height: 0" />
+            <span
+              style="
+                position: absolute;
+                cursor: pointer;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-color: #ccc;
+                transition: 0.2s;
+                border-radius: 24px;
+              "
+            ></span>
+            <span
+              style="
+                position: absolute;
+                content: &quot;&quot;;
+                height: 18px;
+                width: 18px;
+                left: 3px;
+                bottom: 3px;
+                background-color: white;
+                transition: 0.2s;
+                border-radius: 50%;
+              "
+            ></span>
+          </label>
+        </div>
+        <p style="margin: 0; font-size: 0.85rem; color: #666">
+          Nous aident à comprendre comment vous utilisez notre site pour l'améliorer.
+        </p>
+      </div>
+    </div>
+
+    <div style="display: flex; gap: 10px">
+      <button
+        id="save-settings"
+        style="
+          background: #007bff;
+          color: white;
+          border: none;
+          padding: 10px 20px;
+          border-radius: 6px;
+          font-weight: 500;
+          cursor: pointer;
+          transition: all 0.2s;
+          flex: 1;
+        "
+        onmouseover="this.style.background='#0056b3'"
+        onmouseout="this.style.background='#007bff'"
+      >
+        Sauvegarder
+      </button>
+      <button
+        id="cancel-settings"
+        style="
+          background: transparent;
+          color: #6c757d;
+          border: 2px solid #dee2e6;
+          padding: 8px 20px;
+          border-radius: 6px;
+          font-weight: 500;
+          cursor: pointer;
+          transition: all 0.2s;
+        "
+        onmouseover="this.style.borderColor='#adb5bd'; this.style.color='#495057'"
+        onmouseout="this.style.borderColor='#dee2e6'; this.style.color='#6c757d'"
+      >
+        Annuler
+      </button>
+    </div>
+  </div>
 </div>
 
 <!-- Cookie Settings Link (shown after consent) -->
-<div id="cookie-settings-link" style="display: none; position: fixed; bottom: 20px; right: 20px; z-index: 1000;">
-    <button onclick="showCookieSettings()" 
-            style="background: rgba(0,0,0,0.7); color: white; border: none; padding: 8px 10px; border-radius: 50%; cursor: pointer; font-size: 16px; transition: all 0.2s; box-shadow: 0 2px 10px rgba(0,0,0,0.3);"
-            onmouseover="this.style.background='rgba(0,0,0,0.9)'"
-            onmouseout="this.style.background='rgba(0,0,0,0.7)'"
-            title="Paramètres des cookies">
-        🍪
-    </button>
+<div id="cookie-settings-link" style="display: none; position: fixed; bottom: 20px; right: 20px; z-index: 1000">
+  <button
+    onclick="showCookieSettings()"
+    style="
+      background: rgba(0, 0, 0, 0.7);
+      color: white;
+      border: none;
+      padding: 8px 10px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 16px;
+      transition: all 0.2s;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    "
+    onmouseover="this.style.background='rgba(0,0,0,0.9)'"
+    onmouseout="this.style.background='rgba(0,0,0,0.7)'"
+    title="Paramètres des cookies"
+  >
+    🍪
+  </button>
 </div>
 
 <style>
-@keyframes slideUp {
-    from { transform: translateY(100%); }
-    to { transform: translateY(0); }
-}
+  @keyframes slideUp {
+    from {
+      transform: translateY(100%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
 
-@keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
-}
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
 
-/* Toggle switch styling */
-#analytics-toggle:checked + span {
+  /* Toggle switch styling */
+  #analytics-toggle:checked + span {
     background-color: #007bff;
-}
+  }
 
-#analytics-toggle:checked + span + span {
+  #analytics-toggle:checked + span + span {
     transform: translateX(26px);
-}
+  }
 </style>
 
 <script>
-// Cookie consent management
-function getCookieConsent() {
-    return localStorage.getItem('cookie-consent');
-}
+  // Cookie consent management
+  function getCookieConsent() {
+    return localStorage.getItem("cookie-consent");
+  }
 
-function setCookieConsent(consent) {
-    localStorage.setItem('cookie-consent', JSON.stringify(consent));
-}
+  function setCookieConsent(consent) {
+    localStorage.setItem("cookie-consent", JSON.stringify(consent));
+  }
 
-function showCookieBanner() {
-    document.getElementById('cookie-consent-banner').style.display = 'block';
-}
+  function showCookieBanner() {
+    document.getElementById("cookie-consent-banner").style.display = "block";
+  }
 
-function hideCookieBanner() {
-    document.getElementById('cookie-consent-banner').style.display = 'none';
-}
+  function hideCookieBanner() {
+    document.getElementById("cookie-consent-banner").style.display = "none";
+  }
 
-function showCookieSettings() {
+  function showCookieSettings() {
     // Load current settings
     const consent = getCookieConsent();
     if (consent) {
-        const settings = JSON.parse(consent);
-        document.getElementById('analytics-toggle').checked = settings.analytics;
+      const settings = JSON.parse(consent);
+      document.getElementById("analytics-toggle").checked = settings.analytics;
     }
-    document.getElementById('cookie-settings-modal').style.display = 'block';
-}
+    document.getElementById("cookie-settings-modal").style.display = "block";
+  }
 
-function hideCookieSettings() {
-    document.getElementById('cookie-settings-modal').style.display = 'none';
-}
+  function hideCookieSettings() {
+    document.getElementById("cookie-settings-modal").style.display = "none";
+  }
 
-function showCookieSettingsLink() {
-    document.getElementById('cookie-settings-link').style.display = 'block';
-}
+  function showCookieSettingsLink() {
+    document.getElementById("cookie-settings-link").style.display = "block";
+  }
 
-function acceptAllCookies() {
+  function acceptAllCookies() {
     const consent = {
-        essential: true,
-        analytics: true,
-        timestamp: Date.now()
+      essential: true,
+      analytics: true,
+      timestamp: Date.now(),
     };
     setCookieConsent(consent);
     hideCookieBanner();
     showCookieSettingsLink();
     enableAnalytics();
-}
+  }
 
-function rejectAllCookies() {
+  function rejectAllCookies() {
     const consent = {
-        essential: true,
-        analytics: false,
-        timestamp: Date.now()
+      essential: true,
+      analytics: false,
+      timestamp: Date.now(),
     };
     setCookieConsent(consent);
     hideCookieBanner();
     showCookieSettingsLink();
     disableAnalytics();
-}
+  }
 
-function saveCustomSettings() {
-    const analyticsEnabled = document.getElementById('analytics-toggle').checked;
+  function saveCustomSettings() {
+    const analyticsEnabled = document.getElementById("analytics-toggle").checked;
     const consent = {
-        essential: true,
-        analytics: analyticsEnabled,
-        timestamp: Date.now()
+      essential: true,
+      analytics: analyticsEnabled,
+      timestamp: Date.now(),
     };
     setCookieConsent(consent);
     hideCookieSettings();
     hideCookieBanner();
     showCookieSettingsLink();
-    
+
     if (analyticsEnabled) {
-        enableAnalytics();
+      enableAnalytics();
     } else {
-        disableAnalytics();
+      disableAnalytics();
     }
-}
+  }
 
-function enableAnalytics() {
+  function enableAnalytics() {
     // Enable Google Analytics or other tracking here
-    console.log('Analytics cookies enabled');
-}
+    console.log("Analytics cookies enabled");
+  }
 
-function disableAnalytics() {
+  function disableAnalytics() {
     // Disable Google Analytics or other tracking here
-    console.log('Analytics cookies disabled');
-}
+    console.log("Analytics cookies disabled");
+  }
 
-// Event listeners
-document.addEventListener('DOMContentLoaded', function() {
+  // Event listeners
+  document.addEventListener("DOMContentLoaded", function () {
     // Check URL parameters
     const urlParams = new URLSearchParams(window.location.search);
-    const resetCookies = urlParams.get('reset-cookies') === 'true';
-    
+    const resetCookies = urlParams.get("reset-cookies") === "true";
+
     if (resetCookies) {
-        localStorage.removeItem('cookie-consent');
-        showCookieBanner();
-        return;
+      localStorage.removeItem("cookie-consent");
+      showCookieBanner();
+      return;
     }
-    
+
     // Check existing consent
     const existingConsent = getCookieConsent();
     if (!existingConsent) {
-        showCookieBanner();
+      showCookieBanner();
     } else {
-        showCookieSettingsLink();
-        const settings = JSON.parse(existingConsent);
-        if (settings.analytics) {
-            enableAnalytics();
-        }
+      showCookieSettingsLink();
+      const settings = JSON.parse(existingConsent);
+      if (settings.analytics) {
+        enableAnalytics();
+      }
     }
-    
+
     // Button event listeners
-    document.getElementById('accept-all-cookies').addEventListener('click', acceptAllCookies);
-    document.getElementById('reject-all-cookies').addEventListener('click', rejectAllCookies);
-    document.getElementById('customize-cookies').addEventListener('click', showCookieSettings);
-    
-    document.getElementById('save-settings').addEventListener('click', saveCustomSettings);
-    document.getElementById('cancel-settings').addEventListener('click', hideCookieSettings);
-    document.getElementById('close-settings').addEventListener('click', hideCookieSettings);
-    
+    document.getElementById("accept-all-cookies").addEventListener("click", acceptAllCookies);
+    document.getElementById("reject-all-cookies").addEventListener("click", rejectAllCookies);
+    document.getElementById("customize-cookies").addEventListener("click", showCookieSettings);
+
+    document.getElementById("save-settings").addEventListener("click", saveCustomSettings);
+    document.getElementById("cancel-settings").addEventListener("click", hideCookieSettings);
+    document.getElementById("close-settings").addEventListener("click", hideCookieSettings);
+
     // Close modal when clicking outside
-    document.getElementById('cookie-settings-modal').addEventListener('click', function(e) {
-        if (e.target === this) {
-            hideCookieSettings();
-        }
+    document.getElementById("cookie-settings-modal").addEventListener("click", function (e) {
+      if (e.target === this) {
+        hideCookieSettings();
+      }
     });
-});
+  });
 </script>
+
 
 </body>
 

@@ -9,7 +9,11 @@ permalink: "/moliere_app_store.html"
 
 Découvrez 7 pièces de Molière adaptées en français d'aujourd'hui. Fidèles à l'esprit original, simples à lire, et accessibles à tous.
 
-[Télécharger l'appli Molière.love sur l'App Store](https://apps.apple.com/app/moliere-love/id6749472602)
+### Télécharger l'application
+
+<img src="{{site.baseurl}}/assets/images/app-store/black.svg" alt="App Store" style="height: 60px; vertical-align: middle;"> [**Télécharger sur l'App Store**](https://apps.apple.com/app/moliere-love/id6749472602)
+
+<img src="{{site.baseurl}}/assets/images/app-store/GetItOnGooglePlay_Badge_Web_color_French.png" alt="Google Play" style="height: 60px; vertical-align: middle;"> [**Télécharger sur Google Play**](https://play.google.com/store/apps/details?id=com.skatai.molierelove&referrer=utm_source%3Dmoliere.love%26utm_medium%3Dbadge%26utm_campaign%3Dlaunch)
 
 ---
 
@@ -56,7 +60,11 @@ Molière.love suit les recommandations du **RGAA** pour offrir une expérience d
 
 Lire Molière ne devrait pas être une épreuve. Nous avons modernisé le texte sans en dénaturer l'humour ni la beauté, pour que chacun puisse profiter de ces chefs-d'œuvre.
 
-[Télécharger l'appli Molière.love sur l'App Store](https://apps.apple.com/app/moliere-love/id6749472602)
+### Télécharger l'application
+
+<img src="{{site.baseurl}}/assets/images/app-store/black.svg" alt="App Store" style="height: 60px; vertical-align: middle;"> [**Télécharger sur l'App Store**](https://apps.apple.com/app/moliere-love/id6749472602)
+
+<img src="{{site.baseurl}}/assets/images/app-store/GetItOnGooglePlay_Badge_Web_color_French.png" alt="Google Play" style="height: 60px; vertical-align: middle;"> [**Télécharger sur Google Play**](https://play.google.com/store/apps/details?id=com.skatai.molierelove&referrer=utm_source%3Dmoliere.love%26utm_medium%3Dbadge%26utm_campaign%3Dlaunch)
 
 ---
 
