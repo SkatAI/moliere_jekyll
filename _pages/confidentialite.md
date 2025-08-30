@@ -61,10 +61,10 @@ Les traitements de données effectués sont fondés sur les bases légales suiva
 Les données peuvent être transmises au(x) tiers ci-après énuméré(s) :
 Google
 ## C. HÉBERGEMENT DES DONNÉES
-Le site Moliere.love est hébergé par : digital ocean, dont le siège est situé à l'adresse ci-après :
-<a remplir>
+Le site Moliere.love est hébergé par : DigitalOcean, LLC, dont le siège est situé à l'adresse ci-après :
+101 Avenue of the Americas, 10th Floor, New York, NY 10013, United States
 
-L'hébergeur peut être contacté au numéro de téléphone suivant: <a remplir>
+L'hébergeur peut être contacté au numéro de téléphone suivant: +1 (347) 875-6044
 
 Les données collectées et traitées par le site sont transférées vers le(s) pavs suivant(s) : Etats Unis d'amerique
 
@@ -148,8 +148,7 @@ Ce consentement de l'utilisateur est considéré comme valide pour une durée de
 ## a. Opposition de l'utilisateur à l'utilisation de fichiers "cookies" par le site
 Les cookies non essentiels au fonctionnement du site ne sont déposés sur le terminal de l'utilisateur qu'après avoir obtenu son consentement. L'utilisateur peut retirer son consentement à tout moment, de la manière suivante:
 
-Supprimer les cookie de Cookiebot dans votre navigateur et recharger le site
-De manière plus générale, il est porté à la connaissance de l'utilisateur qu'il peut s'opposer à l'enregistrement de ces fichiers "cookies" en configurant son logiciel de navigation.
+Il est porté à la connaissance de l'utilisateur qu'il peut s'opposer à l'enregistrement de ces fichiers "cookies" en configurant son logiciel de navigation.
 
 Pour information, l'utilisateur peut trouver aux adresses suivantes les démarches à suivre afin de configurer son logiciel de navigation pour s'opposer à l'enregistrement des fichiers "cookies"
 
@@ -170,7 +169,7 @@ https://moliere.love/confidentialite.html
 L'éditeur du site se réserve le droit de la modifier afin de garantir sa conformité avec le droit en vigueur.
 Par conséquent, l'utilisateur est invité à venir consulter régulièrement cette politique de confidentialité afin de se tenir informé des derniers changements qui lui seront apportés.
 
-Il est porté à la connaissance de l'utilisateur que la dernière mise à jour de la présente politique de confidentialité date du 04/08/2025
+Il est porté à la connaissance de l'utilisateur que la dernière mise à jour de la présente politique de confidentialité date du 30/08/2024
 
 
 ### **Protection des données des enfants**

@@ -57,25 +57,56 @@
     integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8="
     crossorigin="anonymous"></script>
 
-    <script
-  async
-  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990"
-  crossorigin="anonymous"
-></script>
-
-<!-- This goes before </head> closing tag, Google Analytics can be placed here -->
-
-<!-- Google tag (gtag.js) -->
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1TWLXFT1YQ"></script>
+    <!-- Google Ads and Analytics scripts will be loaded only after user consent -->
 <script>
+  // Initialize gtag function as early as possible to prevent errors
   window.dataLayer = window.dataLayer || [];
   function gtag() {
     dataLayer.push(arguments);
   }
-  gtag("js", new Date());
-
-  gtag("config", "G-1TWLXFT1YQ");
+  
+  // Function to load Google Analytics
+  function loadGoogleAnalytics() {
+    if (!window.analyticsLoaded) {
+      window.analyticsLoaded = true;
+      
+      // Load Google Analytics
+      const gtagScript = document.createElement('script');
+      gtagScript.async = true;
+      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-1TWLXFT1YQ';
+      document.head.appendChild(gtagScript);
+      
+      gtagScript.onload = function() {
+        gtag('js', new Date());
+        gtag('config', 'G-1TWLXFT1YQ');
+      };
+    }
+  }
+  
+  // Function to load Google Ads
+  function loadGoogleAds() {
+    if (!window.adsLoaded) {
+      window.adsLoaded = true;
+      
+      const adsScript = document.createElement('script');
+      adsScript.async = true;
+      adsScript.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990';
+      adsScript.crossOrigin = 'anonymous';
+      document.head.appendChild(adsScript);
+    }
+  }
+  
+  // Check for existing consent on page load
+  document.addEventListener('DOMContentLoaded', function() {
+    const consent = localStorage.getItem('cookie-consent');
+    if (consent) {
+      const settings = JSON.parse(consent);
+      if (settings.analytics) {
+        loadGoogleAnalytics();
+        loadGoogleAds();
+      }
+    }
+  });
 </script>
 
 
@@ -1106,7 +1137,13 @@ Se tournant du côté d’Argante et de Scapin.
                 <a href="/plan-du-site.html" title="Plan du site">Plan du site</a>
             </div>
             <div>
-                <a href="/confidentialite.html" target="_blank" title="politique de confidentialité">Politique de confidentialité.</a>
+                <a href="/confidentialite.html" title="politique de confidentialité">Politique de confidentialité</a>
+            </div>
+            <div>
+                <a href="/mentions-legales.html" title="mentions légales">Mentions légales</a>
+            </div>
+            <div>
+                <a href="/cgu.html" title="conditions générales d'utilisation">CGU</a>
             </div>
             <div>
                 <a href="https://apple.co/3Vd6TzW" target="_blank"
@@ -1501,13 +1538,26 @@ Se tournant du côté d’Argante et de Scapin.
   }
 
   function enableAnalytics() {
-    // Enable Google Analytics or other tracking here
+    // Enable Google Analytics and Ads tracking
     console.log("Analytics cookies enabled");
+    if (typeof loadGoogleAnalytics === 'function') {
+      loadGoogleAnalytics();
+    }
+    if (typeof loadGoogleAds === 'function') {
+      loadGoogleAds();
+    }
   }
 
   function disableAnalytics() {
-    // Disable Google Analytics or other tracking here
+    // Disable Google Analytics and Ads tracking
     console.log("Analytics cookies disabled");
+    // Clear any existing tracking data
+    if (typeof gtag === 'function') {
+      gtag('consent', 'default', {
+        'analytics_storage': 'denied',
+        'ad_storage': 'denied'
+      });
+    }
   }
 
   // Event listeners

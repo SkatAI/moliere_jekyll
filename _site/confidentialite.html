@@ -54,25 +54,56 @@
     integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8="
     crossorigin="anonymous"></script>
 
-    <script
-  async
-  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990"
-  crossorigin="anonymous"
-></script>
-
-<!-- This goes before </head> closing tag, Google Analytics can be placed here -->
-
-<!-- Google tag (gtag.js) -->
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1TWLXFT1YQ"></script>
+    <!-- Google Ads and Analytics scripts will be loaded only after user consent -->
 <script>
+  // Initialize gtag function as early as possible to prevent errors
   window.dataLayer = window.dataLayer || [];
   function gtag() {
     dataLayer.push(arguments);
   }
-  gtag("js", new Date());
-
-  gtag("config", "G-1TWLXFT1YQ");
+  
+  // Function to load Google Analytics
+  function loadGoogleAnalytics() {
+    if (!window.analyticsLoaded) {
+      window.analyticsLoaded = true;
+      
+      // Load Google Analytics
+      const gtagScript = document.createElement('script');
+      gtagScript.async = true;
+      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-1TWLXFT1YQ';
+      document.head.appendChild(gtagScript);
+      
+      gtagScript.onload = function() {
+        gtag('js', new Date());
+        gtag('config', 'G-1TWLXFT1YQ');
+      };
+    }
+  }
+  
+  // Function to load Google Ads
+  function loadGoogleAds() {
+    if (!window.adsLoaded) {
+      window.adsLoaded = true;
+      
+      const adsScript = document.createElement('script');
+      adsScript.async = true;
+      adsScript.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990';
+      adsScript.crossOrigin = 'anonymous';
+      document.head.appendChild(adsScript);
+    }
+  }
+  
+  // Check for existing consent on page load
+  document.addEventListener('DOMContentLoaded', function() {
+    const consent = localStorage.getItem('cookie-consent');
+    if (consent) {
+      const settings = JSON.parse(consent);
+      if (settings.analytics) {
+        loadGoogleAnalytics();
+        loadGoogleAds();
+      }
+    }
+  });
 </script>
 
 
@@ -458,10 +489,10 @@ moliere.love/</p>
 <p>Les données peuvent être transmises au(x) tiers ci-après énuméré(s) :
 Google</p>
 <h2 id="c-hébergement-des-données">C. HÉBERGEMENT DES DONNÉES</h2>
-<p>Le site Moliere.love est hébergé par : digital ocean, dont le siège est situé à l’adresse ci-après :
-<a remplir=""></a></p>
+<p>Le site Moliere.love est hébergé par : DigitalOcean, LLC, dont le siège est situé à l’adresse ci-après :
+101 Avenue of the Americas, 10th Floor, New York, NY 10013, United States</p>
 
-<p>L’hébergeur peut être contacté au numéro de téléphone suivant: <a remplir=""></a></p>
+<p>L’hébergeur peut être contacté au numéro de téléphone suivant: +1 (347) 875-6044</p>
 
 <p>Les données collectées et traitées par le site sont transférées vers le(s) pavs suivant(s) : Etats Unis d’amerique</p>
 
@@ -543,8 +574,7 @@ Ce consentement de l’utilisateur est considéré comme valide pour une durée 
 <h2 id="a-opposition-de-lutilisateur-à-lutilisation-de-fichiers-cookies-par-le-site">a. Opposition de l’utilisateur à l’utilisation de fichiers “cookies” par le site</h2>
 <p>Les cookies non essentiels au fonctionnement du site ne sont déposés sur le terminal de l’utilisateur qu’après avoir obtenu son consentement. L’utilisateur peut retirer son consentement à tout moment, de la manière suivante:</p>
 
-<p>Supprimer les cookie de Cookiebot dans votre navigateur et recharger le site
-De manière plus générale, il est porté à la connaissance de l’utilisateur qu’il peut s’opposer à l’enregistrement de ces fichiers “cookies” en configurant son logiciel de navigation.</p>
+<p>Il est porté à la connaissance de l’utilisateur qu’il peut s’opposer à l’enregistrement de ces fichiers “cookies” en configurant son logiciel de navigation.</p>
 
 <p>Pour information, l’utilisateur peut trouver aux adresses suivantes les démarches à suivre afin de configurer son logiciel de navigation pour s’opposer à l’enregistrement des fichiers “cookies”</p>
 
@@ -567,7 +597,7 @@ https://moliere.love/confidentialite.html</p>
 <p>L’éditeur du site se réserve le droit de la modifier afin de garantir sa conformité avec le droit en vigueur.
 Par conséquent, l’utilisateur est invité à venir consulter régulièrement cette politique de confidentialité afin de se tenir informé des derniers changements qui lui seront apportés.</p>
 
-<p>Il est porté à la connaissance de l’utilisateur que la dernière mise à jour de la présente politique de confidentialité date du 04/08/2025</p>
+<p>Il est porté à la connaissance de l’utilisateur que la dernière mise à jour de la présente politique de confidentialité date du 30/08/2024</p>
 
 <h3 id="protection-des-données-des-enfants"><strong>Protection des données des enfants</strong></h3>
 
@@ -672,7 +702,13 @@ Par conséquent, l’utilisateur est invité à venir consulter régulièrement 
                 <a href="/plan-du-site.html" title="Plan du site">Plan du site</a>
             </div>
             <div>
-                <a href="/confidentialite.html" target="_blank" title="politique de confidentialité">Politique de confidentialité.</a>
+                <a href="/confidentialite.html" title="politique de confidentialité">Politique de confidentialité</a>
+            </div>
+            <div>
+                <a href="/mentions-legales.html" title="mentions légales">Mentions légales</a>
+            </div>
+            <div>
+                <a href="/cgu.html" title="conditions générales d'utilisation">CGU</a>
             </div>
             <div>
                 <a href="https://apple.co/3Vd6TzW" target="_blank"
@@ -1067,13 +1103,26 @@ Par conséquent, l’utilisateur est invité à venir consulter régulièrement 
   }
 
   function enableAnalytics() {
-    // Enable Google Analytics or other tracking here
+    // Enable Google Analytics and Ads tracking
     console.log("Analytics cookies enabled");
+    if (typeof loadGoogleAnalytics === 'function') {
+      loadGoogleAnalytics();
+    }
+    if (typeof loadGoogleAds === 'function') {
+      loadGoogleAds();
+    }
   }
 
   function disableAnalytics() {
-    // Disable Google Analytics or other tracking here
+    // Disable Google Analytics and Ads tracking
     console.log("Analytics cookies disabled");
+    // Clear any existing tracking data
+    if (typeof gtag === 'function') {
+      gtag('consent', 'default', {
+        'analytics_storage': 'denied',
+        'ad_storage': 'denied'
+      });
+    }
   }
 
   // Event listeners

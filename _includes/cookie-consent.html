@@ -379,13 +379,26 @@
   }
 
   function enableAnalytics() {
-    // Enable Google Analytics or other tracking here
+    // Enable Google Analytics and Ads tracking
     console.log("Analytics cookies enabled");
+    if (typeof loadGoogleAnalytics === 'function') {
+      loadGoogleAnalytics();
+    }
+    if (typeof loadGoogleAds === 'function') {
+      loadGoogleAds();
+    }
   }
 
   function disableAnalytics() {
-    // Disable Google Analytics or other tracking here
+    // Disable Google Analytics and Ads tracking
     console.log("Analytics cookies disabled");
+    // Clear any existing tracking data
+    if (typeof gtag === 'function') {
+      gtag('consent', 'default', {
+        'analytics_storage': 'denied',
+        'ad_storage': 'denied'
+      });
+    }
   }
 
   // Event listeners
