@@ -67,10 +67,12 @@
     dataLayer.push(arguments);
   }
 
-  // Set default consent state for Google services
+  // Set default consent state for Google services (Consent Mode v2)
   gtag('consent', 'default', {
     'analytics_storage': 'denied',
     'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
     'functionality_storage': 'denied',
     'personalization_storage': 'denied',
     'security_storage': 'granted',
@@ -114,6 +116,8 @@
     gtag('consent', 'update', {
       'analytics_storage': analyticsConsent ? 'granted' : 'denied',
       'ad_storage': analyticsConsent ? 'granted' : 'denied',
+      'ad_user_data': analyticsConsent ? 'granted' : 'denied',
+      'ad_personalization': analyticsConsent ? 'granted' : 'denied',
       'functionality_storage': analyticsConsent ? 'granted' : 'denied',
       'personalization_storage': analyticsConsent ? 'granted' : 'denied'
     });
