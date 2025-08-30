@@ -99,16 +99,16 @@
                     <a class="nav-link text-primary" href="/blog/" style="padding: 0.375rem 0.75rem;">Blog</a>
                     <a class="nav-link" href="/moliere_app_store.html" style=" color: #212529; border-radius: 4px; padding: 0.375rem 0.75rem; margin-left: 0.5rem;">App</a>
 
-                    <!-- Subtle app reminder badges (shown when banner is dismissed) -->
+                    <!-- App store badges (always visible) -->
                     <a id="app-reminder-badge" href="https://apple.co/3Vd6TzW" target="_blank"
-                       style="display: none; margin-left: 0.25rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
+                       style="margin-left: 0.25rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
                        onmouseover="this.style.transform='scale(1.1)';"
                        onmouseout="this.style.transform='scale(1)';"
                        title="Molière.love est sur l'App Store!">
                         <img src="/assets/images/app-store/black.svg" alt="App Store" style="height: 24px;">
                     </a>
                     <a id="google-play-reminder-badge" href="https://play.google.com/store/apps/details?id=com.skatai.molierelove&referrer=utm_source%3Dmoliere.love%26utm_medium%3Dbadge%26utm_campaign%3Dlaunch" target="_blank"
-                       style="display: none; margin-left: 0.25rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
+                       style="margin-left: 0.25rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
                        onmouseover="this.style.transform='scale(1.1)';"
                        onmouseout="this.style.transform='scale(1)';"
                        title="Molière.love est sur Google Play!">
@@ -179,7 +179,7 @@
         background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
         border: 2px dashed #6c757d;
         border-radius: 12px;
-        padding: 20px;
+        padding: 10px;
         box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
       "
     >
@@ -188,8 +188,8 @@
         onclick="closeBanner()"
         style="
           position: absolute;
-          top: 8px;
-          right: 8px;
+          top: 2px;
+          right: 2px;
           background: #dc3545;
           color: white;
           border: none;
@@ -214,19 +214,18 @@
           display: flex;
           align-items: center;
           justify-content: center;
-          max-width: 800px;
           margin: 0 auto;
           margin-top: 10px;
         "
       >
-        <div style="flex: 1; text-align: center; padding-right: 10px">
+        <div style="flex: 1; text-align: center; padding-right: 20px;">
           <p class="text-primary mb-0" style="font-weight: 500">
             <img
               src="/assets/images/app-store/moliere-love-32.png"
               alt="Molière"
               style="width: 24px; height: 24px; vertical-align: middle; margin-right: 6px"
             />
-            Molière.love est sur
+            Moliere.love est sur
             <a
               href="https://apple.co/3Vd6TzW"
               target="_blank"
@@ -241,42 +240,13 @@
               title="Télécharger sur Google Play"
               >Google Play</a
             >
-            et sur
-            <a
-              href="https://www.instagram.com/moliere.love/"
-              target="_blank"
-              style="text-decoration: underline; color: #e4405f; font-weight: bold"
-              title="Moliere.love sur Insta"
-              >Insta!</a
-            >
             <br />
-            📚 Avec Le Misanthrope et Tartuffe!
+            📚 Avec en plus: Le Misanthrope et Tartuffe!
             <br />
             💡 Pour enfin comprendre Molière!
           </p>
         </div>
 
-        <div style="flex: 0 0 auto">
-          <a href="https://www.instagram.com/moliere.love/" target="_blank" style="text-decoration: none">
-            <div
-              style="
-                display: inline-flex;
-                align-items: center;
-                border-radius: 8px;
-                padding: 8px 16px;
-                transition: transform 0.2s;
-              "
-              onmouseover="this.style.transform='scale(1.05)'"
-              onmouseout="this.style.transform='scale(1)'"
-            >
-              <img
-                src="/assets/images/Instagram_Glyph_Gradient.png"
-                alt="Moliere.love sur Insta"
-                style="height: 60px"
-              />
-            </div>
-          </a>
-        </div>
         <div style="flex: 0 0 auto">
           <a href="https://apple.co/3Vd6TzW" target="_blank" style="text-decoration: none">
             <div
@@ -323,6 +293,28 @@
             </div>
           </a>
         </div>
+        <div style="flex: 0 0 auto">
+          <a href="https://www.instagram.com/moliere.love/" target="_blank" style="text-decoration: none">
+            <div
+              style="
+                display: inline-flex;
+                align-items: center;
+                border-radius: 8px;
+                padding: 8px 16px;
+                transition: transform 0.2s;
+              "
+              onmouseover="this.style.transform='scale(1.05)'"
+              onmouseout="this.style.transform='scale(1)'"
+            >
+              <img
+                src="/assets/images/Instagram_Glyph_Gradient.png"
+                alt="Moliere.love sur Insta"
+                style="height: 60px"
+              />
+            </div>
+          </a>
+        </div>
+
       </div>
     </div>
   </div>
@@ -338,14 +330,7 @@
   }
 
   function showAppBadge() {
-    const badge = document.getElementById("app-reminder-badge");
-    const googlePlayBadge = document.getElementById("google-play-reminder-badge");
-    if (badge) {
-      badge.style.display = "inline-block";
-    }
-    if (googlePlayBadge) {
-      googlePlayBadge.style.display = "inline-block";
-    }
+    // App badges are now always visible, no need to show/hide them
   }
 
   // Show banner if not previously dismissed, expired, or force parameter is present
