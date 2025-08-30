@@ -58,23 +58,33 @@
     crossorigin="anonymous"></script>
 
 
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990"
-     crossorigin="anonymous"></script>
+    <!-- AdSense scripts are loaded dynamically after user consent -->
+<!-- This is handled by tracking-header.html - DO NOT add direct script tags here -->
+<!-- This prevents duplicate loading and ensures GDPR compliance -->
 
-    <!-- Google Ads and Analytics scripts will be loaded only after user consent -->
+    <!-- Google Ads and Analytics - GDPR Compliant Loading -->
 <script>
-  // Initialize gtag function as early as possible to prevent errors
+  // Initialize gtag function early to prevent errors
   window.dataLayer = window.dataLayer || [];
   function gtag() {
     dataLayer.push(arguments);
   }
+
+  // Set default consent state for Google services
+  gtag('consent', 'default', {
+    'analytics_storage': 'denied',
+    'ad_storage': 'denied',
+    'functionality_storage': 'denied',
+    'personalization_storage': 'denied',
+    'security_storage': 'granted',
+    'wait_for_update': 2000
+  });
   
   // Function to load Google Analytics
   function loadGoogleAnalytics() {
     if (!window.analyticsLoaded) {
       window.analyticsLoaded = true;
       
-      // Load Google Analytics
       const gtagScript = document.createElement('script');
       gtagScript.async = true;
       gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-1TWLXFT1YQ';
@@ -82,7 +92,9 @@
       
       gtagScript.onload = function() {
         gtag('js', new Date());
-        gtag('config', 'G-1TWLXFT1YQ');
+        gtag('config', 'G-1TWLXFT1YQ', {
+          'anonymize_ip': true
+        });
       };
     }
   }
@@ -99,18 +111,40 @@
       document.head.appendChild(adsScript);
     }
   }
-  
+
+  // Function to update consent when user makes choice
+  function updateGoogleConsent(analyticsConsent) {
+    gtag('consent', 'update', {
+      'analytics_storage': analyticsConsent ? 'granted' : 'denied',
+      'ad_storage': analyticsConsent ? 'granted' : 'denied',
+      'functionality_storage': analyticsConsent ? 'granted' : 'denied',
+      'personalization_storage': analyticsConsent ? 'granted' : 'denied'
+    });
+
+    if (analyticsConsent) {
+      loadGoogleAnalytics();
+      loadGoogleAds();
+    }
+  }
+
   // Check for existing consent on page load
   document.addEventListener('DOMContentLoaded', function() {
+    // Check for Google CMP consent first, fallback to localStorage
+    if (typeof window.googlefc !== 'undefined') {
+      // Google CMP is present - let it handle consent
+      return;
+    }
+
+    // Fallback to localStorage consent
     const consent = localStorage.getItem('cookie-consent');
     if (consent) {
       const settings = JSON.parse(consent);
-      if (settings.analytics) {
-        loadGoogleAnalytics();
-        loadGoogleAds();
-      }
+      updateGoogleConsent(settings.analytics);
     }
   });
+  
+  // Make updateGoogleConsent available globally for cookie consent banner
+  window.updateGoogleConsent = updateGoogleConsent;
 </script>
 
 
@@ -1534,25 +1568,18 @@
   }
 
   function enableAnalytics() {
-    // Enable Google Analytics and Ads tracking
+    // Enable Google Analytics and Ads tracking with proper consent
     console.log("Analytics cookies enabled");
-    if (typeof loadGoogleAnalytics === 'function') {
-      loadGoogleAnalytics();
-    }
-    if (typeof loadGoogleAds === 'function') {
-      loadGoogleAds();
+    if (typeof window.updateGoogleConsent === 'function') {
+      window.updateGoogleConsent(true);
     }
   }
 
   function disableAnalytics() {
-    // Disable Google Analytics and Ads tracking
+    // Disable Google Analytics and Ads tracking with proper consent
     console.log("Analytics cookies disabled");
-    // Clear any existing tracking data
-    if (typeof gtag === 'function') {
-      gtag('consent', 'default', {
-        'analytics_storage': 'denied',
-        'ad_storage': 'denied'
-      });
+    if (typeof window.updateGoogleConsent === 'function') {
+      window.updateGoogleConsent(false);
     }
   }
 
