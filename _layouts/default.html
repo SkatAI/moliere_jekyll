@@ -109,6 +109,7 @@
         {% include banner.html %}
     </div>
 
+    {% if page.url != "/" %}
     <div class="container" >
         <div class="row mt-4" >
             <div class="col-md-6" >
@@ -122,6 +123,7 @@
             </div>
         </div>
     </div>
+    {% endif %}
 
     <main role="main" class="site-content">
 
