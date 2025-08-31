@@ -52,6 +52,23 @@ module Jekyll
 
       # Make plays available to templates
       site.data['plays'] = plays
+
+      # Load individual play data with joined extra table for play pages
+      play_details = {}
+      db.execute(
+        "SELECT p.play_key, p.slug, p.presentation, e.right_text 
+         FROM plays p 
+         LEFT JOIN extra e ON p.play_key = e.play_key"
+      ).each do |row|
+        play_details[row['slug']] = {
+          'play_key' => row['play_key'],
+          'presentation' => row['presentation'],
+          'right_text' => row['right_text']
+        }
+      end
+
+      # Make individual play details available to templates
+      site.data['play_details'] = play_details
     end
   end
 end
