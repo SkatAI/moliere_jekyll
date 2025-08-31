@@ -621,7 +621,7 @@ ol.list-featured li {
 	font-size:0.8rem;
 }
 ol.list-featured li:before {
-    content: "0" counter(my-awesome-counter);
+    content: attr(data-roman) "." attr(data-scene);
     font-weight: bold;
     font-size: 2rem;
     margin-right: 0.5rem;

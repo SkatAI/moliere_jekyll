@@ -2,14 +2,23 @@
 layout: default
 ---
 
+
+
+<p> page play :{{page.play}}</p>
+<p> page network :{{page.graph_network}}</p>
+<p> page title :{{page.title}}</p>
+
+
+
 {% include load_personnages.html %}
+
 <div class="container">
   {% if page.network %}
   <div class="char-network-container">
     <img
       class="char-network-image"
       alt="réseau des personnages de {{page.page_title}}"
-      src="/assets/images/{{page.play}}/{{page.network}}"
+      src="/assets/images/{{page.play}}/{{page.graph_network}}"
     />
   </div>
   {% endif %}

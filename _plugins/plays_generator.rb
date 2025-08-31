@@ -35,20 +35,8 @@ module Jekyll
       plays.each do |play|
         play['button_color'] = button_colors[play['play_key']] || 'primary'
         play['image'] = image_paths[play['play_key']] || ''
+        play['graph_network'] = 'graph-characters.png'
       end
-
-      # Debug: Print plays array to terminal
-      # puts "\n========== PLAYS FROM DATABASE =========="
-      # plays.each do |play|
-      #   puts "Play: #{play['play_key']} - #{play['title']}"
-      #   puts "  Slug: #{play['slug']}"
-      #   puts "  Button Color: #{play['button_color']}"
-      #   puts "  Image: #{play['image']}"
-      #   puts "  Quote: #{play['quote'][0..100]}..." if play['quote']
-      #   puts "---"
-      # end
-      # puts "Total plays loaded: #{plays.length}"
-      # puts "=========================================\n"
 
       # Make plays available to templates
       site.data['plays'] = plays
@@ -56,8 +44,8 @@ module Jekyll
       # Load individual play data with joined extra table for play pages
       play_details = {}
       db.execute(
-        "SELECT p.play_key, p.slug, p.presentation, e.right_text 
-         FROM plays p 
+        "SELECT p.play_key, p.slug, p.presentation, e.right_text
+         FROM plays p
          LEFT JOIN extra e ON p.play_key = e.play_key"
       ).each do |row|
         play_details[row['slug']] = {
@@ -69,6 +57,34 @@ module Jekyll
 
       # Make individual play details available to templates
       site.data['play_details'] = play_details
+
+      # Load featured scenes for each play
+      featured_scenes = {}
+      db.execute(
+        "SELECT p.slug, s.act, s.scene, s.title, s.subtitle, s.summary
+         FROM plays p
+         JOIN scenes s ON p.play_key = s.play_key
+         WHERE s.featured = 1
+         ORDER BY p.slug, s.act, s.scene"
+      ).each do |row|
+        play_slug = row['slug']
+        featured_scenes[play_slug] ||= []
+        featured_scenes[play_slug] << {
+          'act' => row['act'],
+          'scene' => row['scene'],
+          'title' => row['title'],
+          'subtitle' => row['subtitle'],
+          'summary' => row['summary']
+        }
+      end
+
+      # Charaters
+
+      characters = db.execute("SELECT * FROM characters ORDER BY slug ASC")
+      site.data['characters'] = characters
+
+      # Make featured scenes available to templates
+      site.data['featured_scenes'] = featured_scenes
     end
   end
 end

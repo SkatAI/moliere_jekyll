@@ -1,22 +1,24 @@
 <div class="sticky-top sticky-top-offset">
   <h2 class="font-weight-bold spanborder"><span>Les scènes importantes</span></h2>
-
   <ol class="list-featured">
-    {% for post in site.tags.featured reversed %} {% assign scene_play = post.categories | first %} {% if scene_play ==
-    page.play %}
-    <li class="mb-4">
+    {% for scene in site.data.featured_scenes[page.play] %}
+    <li class="mb-4" data-roman="{{ scene.act | to_roman }}" data-scene="{{ scene.scene }}">
       <span>
         <h6 class="font-weight-bold">
-          <a href="{{site.baseurl}}{{ post.url }}" class="text-dark">{{ post.location }}</a>
+          <a href="{{site.baseurl}}/{{ page.play }}/acte-{{ scene.act }}-scene-{{ scene.scene }}/" class="text-dark">{{ scene.title }}</a>
         </h6>
         <span class="d-block text-muted">
           <span class="catlist">
-            {{ post.summary | truncatewords: 30 }}
+            {% if scene.subtitle and scene.subtitle != "" %}
+              <em>{{ scene.subtitle }}</em><br/>{{ scene.summary | truncatewords: 30 }}
+            {% else %}
+              {{ scene.summary | truncatewords: 30 }}
+            {% endif %}
             <span class="sep">, </span>
           </span>
         </span>
       </span>
     </li>
-    {% endif %} {% endfor %}
+    {% endfor %}
   </ol>
 </div>

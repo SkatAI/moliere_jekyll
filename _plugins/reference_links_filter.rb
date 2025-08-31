@@ -25,6 +25,24 @@ module Jekyll
       end
     end
 
+    def to_roman(number)
+      return number.to_s unless number.is_a?(Integer)
+      
+      case number
+      when 1 then 'I'
+      when 2 then 'II'
+      when 3 then 'III'
+      when 4 then 'IV'
+      when 5 then 'V'
+      when 6 then 'VI'
+      when 7 then 'VII'
+      when 8 then 'VIII'
+      when 9 then 'IX'
+      when 10 then 'X'
+      else number.to_s
+      end
+    end
+
     private
 
     def roman_to_arabic(roman)
