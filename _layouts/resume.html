@@ -9,7 +9,7 @@ layout: default
       <div class="">
         <img src="{{site.baseurl}}{{page.image}}" class="w-33 float-right ml-4" alt="{{page.title}}" />
       </div>
-      {{ content }}
+      {{ site.data.play_details[page.play].detailed_summary | markdownify | transform_references: page.play }}
     </div>
   </div>
 
@@ -17,35 +17,36 @@ layout: default
     <div class="col-md-12 mt-4">
       <h2 class="spanborder"><span>Le résumé scène par scène</span></h2>
       <ul class="list-inline">
-        {% assign current_acte = "0" %} {% for post in site.posts reversed %} {% assign scene_play = post.categories |
-        first %} {% if scene_play == page.play %} {% if post.summary %} {% if current_acte != post.acte %} {% assign
-        current_acte = post.acte %}
-      </ul>
-      <h4 class="spanborder">Acte {{ current_acte }}</h4>
-      <ul class="list-inline">
-        {% endif %}
+        {% assign current_acte = 0 %}
+        {% assign play_scenes = site.data.scenes_by_play[page.play] %}
+        {% for scene in play_scenes %}
+          {% if scene.summary %}
+            {% if current_acte != scene.act %}
+              {% assign current_acte = scene.act %}
+              </ul>
+              <h4 class="spanborder">Acte {{ current_acte }}</h4>
+              <ul class="list-inline">
+            {% endif %}
 
-        <li class="mb-4">
-          {% assign tag = post.tags | first %}
-          <div class="row">
-            <div class="col-md-12">
-              <a
-                href="{{site.baseurl}}{{ post.url }}"
-                class="{% if tag == 'featured' %} text-danger font-weight-bold {% else %} text-dark {% endif %}"
-              >
-                Scène {{ post.scene }}
-              </a>
-              {% if post.summary_title %} : {{post.summary_title }} {% endif %}
+            <li class="mb-4">
+              <div class="row">
+                <div class="col-md-12">
+                  <a
+                    href="{{site.baseurl}}/{{ page.play }}/acte-{{ scene.act }}-scene-{{ scene.scene }}/"
+                    class="{% if scene.featured == 1 %} text-danger font-weight-bold {% else %} text-dark {% endif %}"
+                  >
+                    Scène {{ scene.scene }}
+                  </a>
+                  {% if scene.subtitle and scene.subtitle != "" %} : {{ scene.subtitle }} {% endif %}
 
-              <div class="text-muted">
-                {% if post.image %}
-                <img src="{{post.image}}" class="ml-4" alt="{{post.title}}" width="50%" style="float: right" />
-                {% endif %} {{ post.summary }}
+                  <div class="text-muted">
+                    {{ scene.summary | transform_references: page.play }}
+                  </div>
+                </div>
               </div>
-            </div>
-          </div>
-        </li>
-        {% endif %} {% endif %} {% endfor %}
+            </li>
+          {% endif %}
+        {% endfor %}
       </ul>
     </div>
   </div>

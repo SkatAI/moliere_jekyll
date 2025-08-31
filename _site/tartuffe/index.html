@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Analyse de Tartuffe | Moliere en français moderne</title>
+<meta name="generator" content="Jekyll v4.3.2" />
+<meta property="og:title" content="Analyse de Tartuffe" />
+<meta name="author" content="moliere" />
+<meta property="og:locale" content="fr_FR" />
+<meta name="description" content="Les pièces de Molière en français moderne" />
+<meta property="og:description" content="Les pièces de Molière en français moderne" />
+<link rel="canonical" href="http://localhost:4000/tartuffe/" />
+<meta property="og:url" content="http://localhost:4000/tartuffe/" />
+<meta property="og:site_name" content="Moliere en français moderne" />
+<meta property="og:image" content="http://localhost:4000/assets/images/tartuffe/tartuffe.png" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="http://localhost:4000/assets/images/tartuffe/tartuffe.png" />
+<meta property="twitter:title" content="Analyse de Tartuffe" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"moliere"},"dateModified":"2025-08-31T14:40:57+02:00","description":"Les pièces de Molière en français moderne","headline":"Analyse de Tartuffe","image":"http://localhost:4000/assets/images/tartuffe/tartuffe.png","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/images/logo.png"},"name":"moliere"},"url":"http://localhost:4000/tartuffe/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+    <link rel="shortcut icon" type="image/x-icon" href="/assets/images/favicon.ico">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+
+    <!-- Google Fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Lora:400,400i,700" rel="stylesheet">
+
+    <!-- Bootstrap Modified -->
+    <link rel="stylesheet" href="/assets/css/main.min.css">
+
+    <!-- Theme Stylesheet -->
+    <link rel="stylesheet" href="/assets/css/theme.min.css">
+
+    <!-- Moliere Stylesheet -->
+    <link rel="stylesheet" href="/assets/css/moliere.min.css">
+
+    <style>
+    @keyframes gentlePulse {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.05); opacity: 0.9; }
+    }
+    </style>
+
+    <!-- Jquery on header to make sure everything works, the rest  of the scripts in footer for fast loading -->
+    <script
+    src="https://code.jquery.com/jquery-3.3.1.min.js"
+    integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8="
+    crossorigin="anonymous"></script>
+
+
+    <!-- AdSense scripts are loaded dynamically after user consent -->
+<!-- This is handled by tracking-header.html - DO NOT add direct script tags here -->
+<!-- This prevents duplicate loading and ensures GDPR compliance -->
+
+
+    <!-- Google Ads and Analytics - GDPR Compliant Loading -->
+<script>
+  // Initialize gtag function early to prevent errors
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    dataLayer.push(arguments);
+  }
+
+  // Set default consent state for Google services (Consent Mode v2)
+  gtag("consent", "default", {
+    analytics_storage: "denied",
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied",
+    functionality_storage: "denied",
+    personalization_storage: "denied",
+    security_storage: "granted",
+    wait_for_update: 2000,
+  });
+
+  // Function to load Google Analytics
+  function loadGoogleAnalytics() {
+    if (!window.analyticsLoaded) {
+      window.analyticsLoaded = true;
+
+      const gtagScript = document.createElement("script");
+      gtagScript.async = true;
+      gtagScript.src = "https://www.googletagmanager.com/gtag/js?id=G-1TWLXFT1YQ";
+      document.head.appendChild(gtagScript);
+
+      gtagScript.onload = function () {
+        gtag("js", new Date());
+        gtag("config", "G-1TWLXFT1YQ", {
+          anonymize_ip: true,
+        });
+      };
+    }
+  }
+
+  // Function to load Google Ads
+  function loadGoogleAds() {
+    if (!window.adsLoaded) {
+      window.adsLoaded = true;
+
+      const adsScript = document.createElement("script");
+      adsScript.async = true;
+      adsScript.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990";
+      adsScript.crossOrigin = "anonymous";
+      document.head.appendChild(adsScript);
+    }
+  }
+
+  // Function to update consent when user makes choice
+  function updateGoogleConsent(analyticsConsent) {
+    gtag("consent", "update", {
+      analytics_storage: analyticsConsent ? "granted" : "denied",
+      ad_storage: analyticsConsent ? "granted" : "denied",
+      ad_user_data: analyticsConsent ? "granted" : "denied",
+      ad_personalization: analyticsConsent ? "granted" : "denied",
+      functionality_storage: analyticsConsent ? "granted" : "denied",
+      personalization_storage: analyticsConsent ? "granted" : "denied",
+    });
+
+    if (analyticsConsent) {
+      loadGoogleAnalytics();
+      loadGoogleAds();
+    }
+  }
+
+  // Check for existing consent on page load
+  document.addEventListener("DOMContentLoaded", function () {
+    // Check for Google CMP consent first, fallback to localStorage
+    if (typeof window.googlefc !== "undefined") {
+      // Google CMP is present - let it handle consent
+      return;
+    }
+
+    // Fallback to localStorage consent
+    const consent = localStorage.getItem("cookie-consent");
+    if (consent) {
+      const settings = JSON.parse(consent);
+      updateGoogleConsent(settings.analytics);
+    }
+  });
+
+  // Make updateGoogleConsent available globally for cookie consent banner
+  window.updateGoogleConsent = updateGoogleConsent;
+</script>
+
+
+
+</head>
+
+<body class="">
+
+    <!-- Navbar -->
+    <nav id="MagicMenu" class="topnav navbar navbar-light bg-white fixed-top" style="padding: 0;">
+        <div class="container">
+            <!-- First row: Logo + Brand (left) and Blog/App (right) -->
+            <div class="w-100 d-flex justify-content-between align-items-center" style="height: 50px; padding: 0.5rem 0;">
+                <a class="navbar-brand text-indigo mb-0" href="/" style="display: flex; align-items: center;">
+                    <img src="/assets/images/app-store/moliere-love-32.png" alt="Molière" style="width: 32px; height: 32px; margin-right: 8px;">
+                    <strong>Moliere.love</strong>
+                </a>
+
+                <!-- Blog and App links -->
+                <div class="d-flex align-items-center">
+                    <a class="nav-link text-primary" href="/blog/" style="padding: 0.375rem 0.75rem;">Blog</a>
+                    <a class="nav-link" href="/moliere_app_store.html" style=" color: #212529; border-radius: 4px; padding: 0.375rem 0.75rem; margin-left: 0.5rem;">App</a>
+
+                    <!-- App store badges (always visible) -->
+                    <a id="app-reminder-badge" href="https://apple.co/3Vd6TzW" target="_blank"
+                       style="margin-left: 0.25rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
+                       onmouseover="this.style.transform='scale(1.1)';"
+                       onmouseout="this.style.transform='scale(1)';"
+                       title="Molière.love est sur l'App Store!">
+                        <img src="/assets/images/app-store/black.svg" alt="App Store" style="height: 24px;">
+                    </a>
+                    <a id="google-play-reminder-badge" href="https://play.google.com/store/apps/details?id=com.skatai.molierelove&referrer=utm_source%3Dmoliere.love%26utm_medium%3Dbadge%26utm_campaign%3Dlaunch" target="_blank"
+                       style="margin-left: 0.25rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
+                       onmouseover="this.style.transform='scale(1.1)';"
+                       onmouseout="this.style.transform='scale(1)';"
+                       title="Molière.love est sur Google Play!">
+                        <img src="/assets/images/app-store/icon_Play_RGB_color_24px.svg" alt="Google Play" style="width: 24px; height: 24px;">
+                    </a>
+
+                    <!-- Instagram icon (always visible) -->
+                    <a href="https://www.instagram.com/moliere.love/" target="_blank"
+                       style="margin-left: 0.5rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
+                       onmouseover="this.style.transform='scale(1.1)';"
+                       onmouseout="this.style.transform='scale(1)';"
+                       title="Suivez Molière.love sur Instagram!">
+                        <img src="/assets/images/Instagram_Glyph_Gradient.png" alt="Instagram" style="width: 24px; height: 24px;">
+                    </a>
+                </div>
+            </div>
+
+            <!-- Second row: Play names -->
+            <div class="w-100 border-top" style="padding: 0.5rem 0;">
+                <ul class="nav justify-content-center mb-0" style="flex-wrap: nowrap;">
+                    
+                    <li class="nav-item">
+                        <a class="nav-link " href="/dom-juan/"
+                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; "
+                           onmouseover="this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';"
+                           onmouseout="this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">Dom Juan</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link " href="/l-avare/"
+                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; "
+                           onmouseover="this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';"
+                           onmouseout="this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">L'Avare</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link " href="/le-malade-imaginaire/"
+                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; "
+                           onmouseover="this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';"
+                           onmouseout="this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">Le Malade Imaginaire</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link " href="/le-medecin-malgre-lui/"
+                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; "
+                           onmouseover="this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';"
+                           onmouseout="this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">Le Médecin malgré lui</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link " href="/les-fourberies-de-scapin/"
+                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; "
+                           onmouseover="this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';"
+                           onmouseout="this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">Les Fourberies de Scapin</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link " href="/misanthrope/"
+                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; "
+                           onmouseover="this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';"
+                           onmouseout="this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">Le Misanthrope</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/tartuffe/"
+                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; color: #495057; font-weight: 500; background-color: #f1f3f4;"
+                           onmouseover=""
+                           onmouseout="">Tartuffe</a>
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container" style="margin-top: 30px;">
+        <!-- top page banner that can be used for news and apple store download CTA -->
+<div class="row" id="moliere-banner" style="display: none">
+  <div class="col-md-12" style="min-height: 80px; text-align: center">
+    <div
+      style="
+        position: relative;
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        border: 2px dashed #6c757d;
+        border-radius: 12px;
+        padding: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      "
+    >
+      <!-- Close button with visual cues -->
+      <button
+        onclick="closeBanner()"
+        style="
+          position: absolute;
+          top: 2px;
+          right: 2px;
+          background: #dc3545;
+          color: white;
+          border: none;
+          border-radius: 50%;
+          width: 28px;
+          height: 28px;
+          cursor: pointer;
+          font-size: 16px;
+          line-height: 1;
+          transition: all 0.2s;
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        "
+        onmouseover="this.style.background='#c82333'; this.style.transform='scale(1.1)'"
+        onmouseout="this.style.background='#dc3545'; this.style.transform='scale(1)'"
+        title="Fermer cette bannière"
+      >
+        ×
+      </button>
+
+      <div style="display: flex; align-items: center; justify-content: center; margin: 0 auto; margin-top: 10px">
+        <div style="flex: 1; text-align: center; padding-right: 20px">
+          <p class="text-primary mb-0" style="font-weight: 500">
+            <img
+              src="/assets/images/app-store/moliere-love-32.png"
+              alt="Molière"
+              style="width: 24px; height: 24px; vertical-align: middle; margin-right: 6px"
+            />
+            Moliere.love est sur
+            <a
+              href="https://apple.co/3Vd6TzW"
+              target="_blank"
+              style="text-decoration: underline; color: #007bff; font-weight: bold"
+              title="Telecharger sur l'App Store"
+              >l'App Store</a
+            >,
+            <a
+              href="https://play.google.com/store/apps/details?id=com.skatai.molierelove&referrer=utm_source%3Dmoliere.love%26utm_medium%3Dbadge%26utm_campaign%3Dlaunch"
+              target="_blank"
+              style="text-decoration: underline; color: #01875f; font-weight: bold"
+              title="Télécharger sur Google Play"
+              >Google Play</a
+            >
+            <br />
+            📚 Avec en plus: Le Misanthrope et Tartuffe!
+            <br />
+            💡 Pour enfin comprendre Molière!
+          </p>
+        </div>
+
+        <div style="flex: 0 0 auto">
+          <a href="https://apple.co/3Vd6TzW" target="_blank" style="text-decoration: none">
+            <div
+              style="
+                display: inline-flex;
+                align-items: center;
+                border-radius: 8px;
+                padding: 8px 16px;
+                transition: transform 0.2s;
+              "
+              onmouseover="this.style.transform='scale(1.05)'"
+              onmouseout="this.style.transform='scale(1)'"
+            >
+              <img
+                src="/assets/images/app-store/black.svg"
+                alt="Télécharger sur l'App Store"
+                style="height: 60px"
+              />
+            </div>
+          </a>
+        </div>
+        <div style="flex: 0 0 auto">
+          <a
+            href="https://play.google.com/store/apps/details?id=com.skatai.molierelove&referrer=utm_source%3Dmoliere.love%26utm_medium%3Dbadge%26utm_campaign%3Dlaunch"
+            target="_blank"
+            style="text-decoration: none"
+          >
+            <div
+              style="
+                display: inline-flex;
+                align-items: center;
+                border-radius: 8px;
+                padding: 8px 16px;
+                transition: transform 0.2s;
+              "
+              onmouseover="this.style.transform='scale(1.05)'"
+              onmouseout="this.style.transform='scale(1)'"
+            >
+              <img
+                src="/assets/images/app-store/GetItOnGooglePlay_Badge_Web_color_French.png"
+                alt="Disponible sur Google Play"
+                style="height: 60px"
+              />
+            </div>
+          </a>
+        </div>
+        <div style="flex: 0 0 auto">
+          <a href="https://www.instagram.com/moliere.love/" target="_blank" style="text-decoration: none">
+            <div
+              style="
+                display: inline-flex;
+                align-items: center;
+                border-radius: 8px;
+                padding: 8px 16px;
+                transition: transform 0.2s;
+              "
+              onmouseover="this.style.transform='scale(1.05)'"
+              onmouseout="this.style.transform='scale(1)'"
+            >
+              <img
+                src="/assets/images/Instagram_Glyph_Gradient.png"
+                alt="Moliere.love sur Insta"
+                style="height: 60px"
+              />
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function closeBanner() {
+    document.getElementById("moliere-banner").style.display = "none";
+    // Store timestamp instead of boolean
+    localStorage.setItem("moliere-banner-dismissed", Date.now().toString());
+    // Show subtle badge after dismissal
+    showAppBadge();
+  }
+
+  function showAppBadge() {
+    // App badges are now always visible, no need to show/hide them
+  }
+
+  // Show banner if not previously dismissed, expired, or force parameter is present
+  document.addEventListener("DOMContentLoaded", function () {
+    const urlParams = new URLSearchParams(window.location.search);
+    const forceShowBanner = urlParams.get("show-banner") === "true";
+    const dismissedTimestamp = localStorage.getItem("moliere-banner-dismissed");
+
+    // If show-banner=true, reset the user's dismissal choice
+    if (forceShowBanner) {
+      localStorage.removeItem("moliere-banner-dismissed");
+      document.getElementById("moliere-banner").style.display = "block";
+      return;
+    }
+
+    // Check if banner was dismissed
+    if (dismissedTimestamp) {
+      const daysPassed = (Date.now() - parseInt(dismissedTimestamp)) / (1000 * 60 * 60 * 24);
+
+      // Show banner again after 30 days
+      if (daysPassed >= 30) {
+        localStorage.removeItem("moliere-banner-dismissed");
+        document.getElementById("moliere-banner").style.display = "block";
+      } else {
+        // Banner still dismissed, show badge instead
+        showAppBadge();
+      }
+    } else {
+      // Never dismissed, show banner
+      document.getElementById("moliere-banner").style.display = "block";
+    }
+  });
+</script>
+
+    </div>
+
+    <div class="container" >
+        <div class="row mt-4" >
+            <div class="col-md-6" >
+                <h1 class=" text-primary " >
+                    <a href="/tartuffe//" title="Analyse de Tartuffe" class="text-primary">Tartuffe</a>
+                </h1>
+            </div>
+            <!-- Texts, Resume, Personnages, sub menu header -->
+            <div class="col-md-6 mt-2" >
+                
+
+            </div>
+        </div>
+    </div>
+
+    <main role="main" class="site-content">
+
+        <div class="container">
+  <div class="row mt-4">
+    <!-- latest post -->
+    <div class="col-md-6">
+      <div class="sticky-top sticky-top-offset">
+        <h2 class="font-weight-bold spanborder"><span> Analyse de la pièce </span></h2>
+
+        <p class="excerpt" style="color: dark; text-align: left"></p>
+
+        <p class="excerpt" style="color: dark; text-align: left"></p>
+      </div>
+    </div>
+
+    <div class="col-md-6"><div class="sticky-top sticky-top-offset">
+  <h2 class="font-weight-bold spanborder"><span>Les scènes importantes</span></h2>
+  <ol class="list-featured">
+    
+  </ol>
+</div>
+</div>
+  </div>
+</div>
+
+    </main>
+
+    <!-- see https://formspree.io/formbutton/docs/ -->
+
+<script src="https://formspree.io/js/formbutton-v1.min.js" defer></script>
+
+<script>
+  /* paste this in verbatim */
+  window.formbutton =
+    window.formbutton ||
+    function () {
+      (formbutton.q = formbutton.q || []).push(arguments);
+    };
+
+  /* customize formbutton here*/
+  formbutton("create", {
+    action: "https://formspree.io/f/mwkgzgja",
+    title: "Dites-nous tout",
+    fields: [
+      {
+        type: "textarea",
+        label: "Votre message:",
+        name: "message",
+        placeholder: "Une question, un commentaire, un souhait ?",
+      },
+      {
+        name: "email",
+        type: "email",
+        label: "Votre Email",
+        required: false,
+      },
+      { type: "submit" },
+    ],
+    styles: {
+      title: {
+        backgroundColor: "#03a87c",
+      },
+      button: {
+        backgroundColor: "#09ebaf",
+      },
+      input: {
+        backgroundColor: "#eee",
+        padding: "10px",
+      },
+    },
+    initiallyVisible: false,
+  });
+</script>
+
+
+    <!-- Scripts: popper, bootstrap, theme, lunr -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js" integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut" crossorigin="anonymous"></script>
+
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js" integrity="sha384-B0UglyR+jN6CkvvICOB2joaf5I4l3gm9GU6Hc1og6Ls7i6U/mkkaduKaBhlAXv9k" crossorigin="anonymous"></script>
+
+    <script src="/assets/js/theme.min.js"></script>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top p-3 text-muted small">
+        <div class="container">
+        <div class="row align-items-center justify-content-between">
+            <div>
+
+                <span class="navbar-brand mr-2 mb-0 text-indigo">
+                    <a class="navbar-brand text-indigo" href="/"><strong>Moliere.love</strong></a>
+                </span>
+                <span>Copyright © 2025.</span>
+            </div>
+            <div>
+                <a href="/contact.html" title="Contactez-nous">Contact</a>
+            </div>
+            <div>
+                <a href="/plan-du-site.html" title="Plan du site">Plan du site</a>
+            </div>
+            <div>
+                <a href="/confidentialite.html" title="politique de confidentialité">Politique de confidentialité</a>
+            </div>
+            <div>
+                <a href="/mentions-legales.html" title="mentions légales">Mentions légales</a>
+            </div>
+            <div>
+                <a href="/cgu.html" title="conditions générales d'utilisation">CGU</a>
+            </div>
+            <div>
+                <a id="footer-cookie-settings"
+                   href="javascript:void(0)"
+                   onclick="showCookieSettings()"
+                   title="Gérer les préférences de cookies"
+                   style="display: none;">
+                    Paramètres des cookies
+                </a>
+            </div>
+            <div style="display: flex; align-items: center; gap: 12px;">
+                <a href="https://apple.co/3Vd6TzW" target="_blank"
+                   style="text-decoration: none; transition: transform 0.2s ease;"
+                   onmouseover="this.style.transform='scale(1.1)';"
+                   onmouseout="this.style.transform='scale(1)';"
+                   title="Molière.love sur l'App Store">
+                    <img src="/assets/images/app-store/black.svg" alt="App Store" style="height: 24px;">
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.skatai.molierelove&referrer=utm_source%3Dmoliere.love%26utm_medium%3Dbadge%26utm_campaign%3Dlaunch" target="_blank"
+                   style="text-decoration: none; transition: transform 0.2s ease;"
+                   onmouseover="this.style.transform='scale(1.1)';"
+                   onmouseout="this.style.transform='scale(1)';"
+                   title="Molière.love sur Google Play">
+                    <img src="/assets/images/app-store/icon_Play_RGB_color_24px.svg" alt="Google Play" style="width: 24px; height: 24px;">
+                </a>
+                <a href="https://www.instagram.com/moliere.love/" target="_blank"
+                   style="text-decoration: none; transition: transform 0.2s ease;"
+                   onmouseover="this.style.transform='scale(1.1)';"
+                   onmouseout="this.style.transform='scale(1)';"
+                   title="Suivez Molière.love sur Instagram">
+                    <img src="/assets/images/Instagram_Glyph_Gradient.png" alt="Instagram" style="width: 24px; height: 24px;">
+                </a>
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- New GDPR-Compliant Cookie Consent Banner -->
+    <!-- GDPR-Compliant Cookie Consent Banner -->
+<div
+  id="cookie-consent-banner"
+  style="
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    background: white;
+    border-top: 2px solid #e9ecef;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15);
+    padding: 20px 0;
+    animation: slideUp 0.3s ease-out;
+  "
+>
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-8 col-md-7">
+        <div class="d-flex align-items-start">
+          <div style="margin-right: 15px; margin-top: 2px">🍪</div>
+          <div>
+            <h6 style="margin: 0 0 8px 0; font-weight: 600; color: #333">Cookies et confidentialité</h6>
+            <p style="margin: 0; font-size: 0.9rem; color: #666; line-height: 1.4">
+              Nous utilisons des cookies pour améliorer votre expérience sur Molière.love et analyser le trafic du site.
+              <a href="/confidentialite.html" target="_blank" style="color: #007bff; text-decoration: none"
+                >En savoir plus</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-5">
+        <div class="d-flex flex-column flex-md-row align-items-stretch" style="gap: 8px">
+          <button
+            id="accept-all-cookies"
+            style="
+              background: #28a745;
+              color: white;
+              border: none;
+              padding: 10px 16px;
+              border-radius: 6px;
+              font-weight: 500;
+              font-size: 0.9rem;
+              cursor: pointer;
+              transition: all 0.2s;
+              flex: 1;
+              white-space: nowrap;
+            "
+            onmouseover="this.style.background='#218838'"
+            onmouseout="this.style.background='#28a745'"
+          >
+            Accepter tout
+          </button>
+          <button
+            id="reject-all-cookies"
+            style="
+              background: transparent;
+              color: #6c757d;
+              border: 2px solid #dee2e6;
+              padding: 8px 16px;
+              border-radius: 6px;
+              font-weight: 500;
+              font-size: 0.9rem;
+              cursor: pointer;
+              transition: all 0.2s;
+              flex: 1;
+              white-space: nowrap;
+            "
+            onmouseover="this.style.borderColor='#adb5bd'; this.style.color='#495057'"
+            onmouseout="this.style.borderColor='#dee2e6'; this.style.color='#6c757d'"
+          >
+            Rejeter tout
+          </button>
+          <button
+            id="customize-cookies"
+            style="
+              background: transparent;
+              color: #007bff;
+              border: 2px solid #007bff;
+              padding: 8px 16px;
+              border-radius: 6px;
+              font-weight: 500;
+              font-size: 0.9rem;
+              cursor: pointer;
+              transition: all 0.2s;
+              flex: 1;
+              white-space: nowrap;
+            "
+            onmouseover="this.style.borderColor='#0056b3'; this.style.color='#0056b3'"
+            onmouseout="this.style.borderColor='#007bff'; this.style.color='#007bff'"
+          >
+            Personnaliser
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Cookie Settings Modal -->
+<div
+  id="cookie-settings-modal"
+  style="
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10000;
+    background: rgba(0, 0, 0, 0.5);
+    animation: fadeIn 0.3s ease-out;
+  "
+>
+  <div
+    style="
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: white;
+      border-radius: 12px;
+      padding: 30px;
+      max-width: 500px;
+      width: 90%;
+      max-height: 80vh;
+      overflow-y: auto;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    "
+  >
+    <div style="display: flex; justify-content: between; align-items: center; margin-bottom: 20px">
+      <h5 style="margin: 0; color: #333">Paramètres des cookies</h5>
+      <button
+        id="close-settings"
+        style="
+          background: none;
+          border: none;
+          font-size: 24px;
+          cursor: pointer;
+          color: #6c757d;
+          padding: 0;
+          margin-left: auto;
+        "
+      >
+        &times;
+      </button>
+    </div>
+
+    <div style="margin-bottom: 20px">
+      <div style="border: 1px solid #e9ecef; border-radius: 8px; padding: 15px; margin-bottom: 15px">
+        <div style="display: flex; justify-content: between; align-items: center; margin-bottom: 8px">
+          <strong style="color: #333">Cookies essentiels</strong>
+          <span
+            style="
+              background: #28a745;
+              color: white;
+              padding: 2px 8px;
+              border-radius: 12px;
+              font-size: 0.75rem;
+              font-weight: 500;
+            "
+            >Obligatoire</span
+          >
+        </div>
+        <p style="margin: 0; font-size: 0.85rem; color: #666">
+          Nécessaires au fonctionnement du site (navigation, sécurité, préférences).
+        </p>
+      </div>
+
+      <div style="border: 1px solid #e9ecef; border-radius: 8px; padding: 15px">
+        <div style="display: flex; justify-content: between; align-items: center; margin-bottom: 8px">
+          <strong style="color: #333">Cookies d'analyse</strong>
+          <label style="position: relative; display: inline-block; width: 50px; height: 24px">
+            <input type="checkbox" id="analytics-toggle" style="opacity: 0; width: 0; height: 0" />
+            <span
+              style="
+                position: absolute;
+                cursor: pointer;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-color: #ccc;
+                transition: 0.2s;
+                border-radius: 24px;
+              "
+            ></span>
+            <span
+              style="
+                position: absolute;
+                content: &quot;&quot;;
+                height: 18px;
+                width: 18px;
+                left: 3px;
+                bottom: 3px;
+                background-color: white;
+                transition: 0.2s;
+                border-radius: 50%;
+              "
+            ></span>
+          </label>
+        </div>
+        <p style="margin: 0; font-size: 0.85rem; color: #666">
+          Nous aident à comprendre comment vous utilisez notre site pour l'améliorer.
+        </p>
+      </div>
+    </div>
+
+    <div style="display: flex; gap: 10px">
+      <button
+        id="save-settings"
+        style="
+          background: #007bff;
+          color: white;
+          border: none;
+          padding: 10px 20px;
+          border-radius: 6px;
+          font-weight: 500;
+          cursor: pointer;
+          transition: all 0.2s;
+          flex: 1;
+        "
+        onmouseover="this.style.background='#0056b3'"
+        onmouseout="this.style.background='#007bff'"
+      >
+        Sauvegarder
+      </button>
+      <button
+        id="cancel-settings"
+        style="
+          background: transparent;
+          color: #6c757d;
+          border: 2px solid #dee2e6;
+          padding: 8px 20px;
+          border-radius: 6px;
+          font-weight: 500;
+          cursor: pointer;
+          transition: all 0.2s;
+        "
+        onmouseover="this.style.borderColor='#adb5bd'; this.style.color='#495057'"
+        onmouseout="this.style.borderColor='#dee2e6'; this.style.color='#6c757d'"
+      >
+        Annuler
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Cookie Settings Link (shown after consent) - now moved to footer -->
+
+<style>
+  @keyframes slideUp {
+    from {
+      transform: translateY(100%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  /* Toggle switch styling */
+  #analytics-toggle:checked + span {
+    background-color: #007bff;
+  }
+
+  #analytics-toggle:checked + span + span {
+    transform: translateX(26px);
+  }
+</style>
+
+<script>
+  // Cookie consent management
+  function getCookieConsent() {
+    return localStorage.getItem("cookie-consent");
+  }
+
+  function setCookieConsent(consent) {
+    localStorage.setItem("cookie-consent", JSON.stringify(consent));
+  }
+
+  function showCookieBanner() {
+    document.getElementById("cookie-consent-banner").style.display = "block";
+  }
+
+  function hideCookieBanner() {
+    document.getElementById("cookie-consent-banner").style.display = "none";
+  }
+
+  function showCookieSettings() {
+    // Load current settings
+    const consent = getCookieConsent();
+    if (consent) {
+      const settings = JSON.parse(consent);
+      document.getElementById("analytics-toggle").checked = settings.analytics;
+    }
+    document.getElementById("cookie-settings-modal").style.display = "block";
+  }
+
+  function hideCookieSettings() {
+    document.getElementById("cookie-settings-modal").style.display = "none";
+  }
+
+  function showCookieSettingsLink() {
+    const footerLink = document.getElementById("footer-cookie-settings");
+    if (footerLink) {
+      footerLink.style.display = "inline";
+    }
+  }
+
+  function acceptAllCookies() {
+    const consent = {
+      essential: true,
+      analytics: true,
+      timestamp: Date.now(),
+    };
+    setCookieConsent(consent);
+    hideCookieBanner();
+    showCookieSettingsLink();
+    enableAnalytics();
+  }
+
+  function rejectAllCookies() {
+    const consent = {
+      essential: true,
+      analytics: false,
+      timestamp: Date.now(),
+    };
+    setCookieConsent(consent);
+    hideCookieBanner();
+    showCookieSettingsLink();
+    disableAnalytics();
+  }
+
+  function saveCustomSettings() {
+    const analyticsEnabled = document.getElementById("analytics-toggle").checked;
+    const consent = {
+      essential: true,
+      analytics: analyticsEnabled,
+      timestamp: Date.now(),
+    };
+    setCookieConsent(consent);
+    hideCookieSettings();
+    hideCookieBanner();
+    showCookieSettingsLink();
+
+    if (analyticsEnabled) {
+      enableAnalytics();
+    } else {
+      disableAnalytics();
+    }
+  }
+
+  function enableAnalytics() {
+    // Enable Google Analytics and Ads tracking with proper consent
+    console.log("Analytics cookies enabled");
+    if (typeof window.updateGoogleConsent === "function") {
+      window.updateGoogleConsent(true);
+    }
+  }
+
+  function disableAnalytics() {
+    // Disable Google Analytics and Ads tracking with proper consent
+    console.log("Analytics cookies disabled");
+    if (typeof window.updateGoogleConsent === "function") {
+      window.updateGoogleConsent(false);
+    }
+  }
+
+  // Event listeners
+  document.addEventListener("DOMContentLoaded", function () {
+    // Check URL parameters
+    const urlParams = new URLSearchParams(window.location.search);
+    const resetCookies = urlParams.get("reset-cookies") === "true";
+
+    if (resetCookies) {
+      localStorage.removeItem("cookie-consent");
+      showCookieBanner();
+      return;
+    }
+
+    // Check existing consent
+    const existingConsent = getCookieConsent();
+    if (!existingConsent) {
+      showCookieBanner();
+    } else {
+      showCookieSettingsLink();
+      const settings = JSON.parse(existingConsent);
+      if (settings.analytics) {
+        enableAnalytics();
+      }
+    }
+
+    // Button event listeners
+    document.getElementById("accept-all-cookies").addEventListener("click", acceptAllCookies);
+    document.getElementById("reject-all-cookies").addEventListener("click", rejectAllCookies);
+    document.getElementById("customize-cookies").addEventListener("click", showCookieSettings);
+
+    document.getElementById("save-settings").addEventListener("click", saveCustomSettings);
+    document.getElementById("cancel-settings").addEventListener("click", hideCookieSettings);
+    document.getElementById("close-settings").addEventListener("click", hideCookieSettings);
+
+    // Close modal when clicking outside
+    document.getElementById("cookie-settings-modal").addEventListener("click", function (e) {
+      if (e.target === this) {
+        hideCookieSettings();
+      }
+    });
+  });
+</script>
+
+
+</body>
+
+</html>

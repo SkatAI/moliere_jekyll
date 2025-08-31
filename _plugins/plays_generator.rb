@@ -43,13 +43,14 @@ module Jekyll
       # Load individual play data with joined extra table for play pages
       play_details = {}
       db.execute(
-        "SELECT p.play_key, p.slug, p.presentation, e.right_text, e.personnages
+        "SELECT p.play_key, p.slug, p.presentation, p.detailed_summary, e.right_text, e.personnages
         FROM plays p
         LEFT JOIN extra e ON p.play_key = e.play_key"
         ).each do |row|
           play_details[row['slug']] = {
             'play_key' => row['play_key'],
             'presentation' => row['presentation'],
+            'detailed_summary' => row['detailed_summary'],
             'right_text' => row['right_text'],
             'personnages' => row['personnages'],
             'graph_network' => 'graph-characters.png'
@@ -82,10 +83,50 @@ module Jekyll
       # Make featured scenes available to templates
       site.data['featured_scenes'] = featured_scenes
 
-      # Charaters
-      characters = db.execute("SELECT * FROM characters ORDER BY play_key, principal desc, featured desc, slug ASC")
-      site.data['characters'] = characters
+      # Load all scenes for resume pages (scene by scene)
+      scenes_by_play = {}
+      db.execute(
+        "SELECT p.slug, s.act, s.scene, s.title, s.subtitle, s.summary, s.featured
+         FROM plays p 
+         JOIN scenes s ON p.play_key = s.play_key 
+         ORDER BY p.slug, s.act, s.scene"
+      ).each do |row|
+        play_slug = row['slug']
+        scenes_by_play[play_slug] ||= []
+        scenes_by_play[play_slug] << {
+          'act' => row['act'],
+          'scene' => row['scene'],
+          'title' => row['title'],
+          'subtitle' => row['subtitle'],
+          'summary' => row['summary'],
+          'featured' => row['featured']
+        }
+      end
 
+      # Make scenes by play available to templates
+      site.data['scenes_by_play'] = scenes_by_play
+
+      # Charaters
+
+      characters = {}
+
+      db.execute(
+        "SELECT c.*, p.slug as play_slug FROM characters c
+        join plays p on c.play_key = p.play_key
+        ORDER BY c.play_key, c.principal desc, c.featured desc, c.slug ASC"
+      ).each do |row|
+        characters[row['play_slug']] ||= []
+        characters[row['play_slug']] << {
+          'char_slug' => row['slug'],
+          'name' => row['name'],
+          'principal' => row['principal'],
+          'featured' => row['featured'],
+          'bio' => row['bio'],
+          'long_bio' => row['long_bio'],
+          'avatar' => "/assets/images/#{row['play_slug']}/characters/#{row['slug']}.webp"
+        }
+      end
+      site.data['characters'] = characters
     end
   end
 end

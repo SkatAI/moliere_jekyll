@@ -2,8 +2,6 @@
 layout: default
 ---
 
-{% include load_personnages.html %}
-
 <div class="container">
   {% if page.network %}
   <div class="char-network-container">
@@ -17,14 +15,17 @@ layout: default
 
   <div class="row mt-4">
     <div class="col-md-12 mt-4">
-      {{site.data.play_details[page.play].personnages | markdownify}}
+      {{site.data.play_details[page.play].personnages | markdownify }}
     </div>
 
     <div class="col-md-12 mt-4 main-loop">
-      <h2 class="font-weight-bold spanborder"><span>Les personnages principaux</span></h2>
+      {% assign principal_chars = site.data.characters[page.play] | where: "principal", 1 %}
+      {% assign featured_chars = site.data.characters[page.play] | where: "principal", 0 | where: "featured", 1 %}
+      {% assign secondary_chars = site.data.characters[page.play] | where: "principal", 0 | where: "featured", 0 %}
 
-      {% assign principal_chars = personnages | where: "featured", "True" %} {% assign secondaire_chars = personnages |
-      where: "featured", "False" %} {% for char in principal_chars %}
+      <h2 class="spanborder mt-5">Le personnage principal</h2>
+
+      {% for char in principal_chars %}
       <div class="mb-4">
         <div class="row">
           {% if char.avatar %}
@@ -37,7 +38,29 @@ layout: default
             <h4 class="">
               <a id="{{char.name }}" class=""> {{ char.name }} </a>
             </h4>
-            <p class="excerpt pr-4">{% if char.long_bio %} {{ char.long_bio }} {% else %} {{ char.bio }} {% endif %}</p>
+            <p class="excerpt pr-4">{% if char.long_bio %} {{ char.long_bio | newline_to_br | transform_references: page.play }} {% else %} {{ char.bio | newline_to_br }} {% endif %}</p>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+
+      <h2 class="font-weight-bold spanborder"><span>Les autres personnages principaux</span></h2>
+
+      {% for char in featured_chars %}
+      <div class="mb-4">
+        <div class="row">
+          {% if char.avatar %}
+          <div class="col-md-3">
+            <img class="w-100 pl-2 pr-2" src="{{ char.avatar }}" alt="{{ char.name }}" />
+          </div>
+
+          {% endif %}
+
+          <div class="col-md-9 text-left">
+            <h4 class="">
+              <a id="{{char.name }}" class=""> {{ char.name }} </a>
+            </h4>
+            <p class="excerpt pr-4">{% if char.long_bio %} {{ char.long_bio | newline_to_br | transform_references: page.play }} {% else %} {{ char.bio | newline_to_br | transform_references: page.play  }} {% endif %}</p>
           </div>
         </div>
       </div>
@@ -45,7 +68,7 @@ layout: default
 
       <h2 class="spanborder mt-5">Les personnages secondaires</h2>
 
-      {% for char in secondaire_chars %}
+      {% for char in secondary_chars %}
 
       <div class="mb-2">
         <div class="row">
@@ -58,7 +81,7 @@ layout: default
           <div class="col-md-9 text-left">
             <h2 class="mb-1 h4">{{ char.name }}</h2>
 
-            <p class="excerpt">{% if char.long_bio %} {{ char.long_bio }} {% else %} {{ char.bio }} {% endif %}</p>
+            <p class="excerpt">{% if char.long_bio %} {{ char.long_bio | newline_to_br | transform_references: page.play }} {% else %} {{ char.bio | newline_to_br }} {% endif %}</p>
           </div>
         </div>
       </div>
