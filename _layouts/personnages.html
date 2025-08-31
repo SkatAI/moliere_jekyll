@@ -8,7 +8,7 @@ layout: default
     <img
       class="char-network-image"
       alt="réseau des personnages de {{site.data.plays[page.play].title}}"
-      src="/assets/images/{{page.play}}/{{site.data.play_details[page.play].graph_network}}"
+      src="/assets/graph/{{site.data.play_details[page.play].play_key | downcase}}_graph_large.webp"
     />
   </div>
   {% endif %}
