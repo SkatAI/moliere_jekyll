@@ -2,14 +2,6 @@
 layout: default
 ---
 
-
-
-<p> page play :{{page.play}}</p>
-<p> page network :{{page.graph_network}}</p>
-<p> page title :{{page.title}}</p>
-
-
-
 {% include load_personnages.html %}
 
 <div class="container">
@@ -17,16 +9,15 @@ layout: default
   <div class="char-network-container">
     <img
       class="char-network-image"
-      alt="réseau des personnages de {{page.page_title}}"
-      src="/assets/images/{{page.play}}/{{page.graph_network}}"
+      alt="réseau des personnages de {{site.data.plays[page.play].title}}"
+      src="/assets/images/{{page.play}}/{{site.data.play_details[page.play].graph_network}}"
     />
   </div>
   {% endif %}
 
   <div class="row mt-4">
     <div class="col-md-12 mt-4">
-      <!-- <img src = "{{site.baseurl}}{{page.image}}" class = "pl-4 pt-4 mb-2 w-50 float-right" alt="{{page.page_title}}"> -->
-      {{ content }}
+      {{site.data.play_details[page.play].personnages | markdownify}}
     </div>
 
     <div class="col-md-12 mt-4 main-loop">

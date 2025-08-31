@@ -35,7 +35,6 @@ module Jekyll
       plays.each do |play|
         play['button_color'] = button_colors[play['play_key']] || 'primary'
         play['image'] = image_paths[play['play_key']] || ''
-        play['graph_network'] = 'graph-characters.png'
       end
 
       # Make plays available to templates
@@ -44,14 +43,16 @@ module Jekyll
       # Load individual play data with joined extra table for play pages
       play_details = {}
       db.execute(
-        "SELECT p.play_key, p.slug, p.presentation, e.right_text
-         FROM plays p
-         LEFT JOIN extra e ON p.play_key = e.play_key"
-      ).each do |row|
-        play_details[row['slug']] = {
-          'play_key' => row['play_key'],
-          'presentation' => row['presentation'],
-          'right_text' => row['right_text']
+        "SELECT p.play_key, p.slug, p.presentation, e.right_text, e.personnages
+        FROM plays p
+        LEFT JOIN extra e ON p.play_key = e.play_key"
+        ).each do |row|
+          play_details[row['slug']] = {
+            'play_key' => row['play_key'],
+            'presentation' => row['presentation'],
+            'right_text' => row['right_text'],
+            'personnages' => row['personnages'],
+            'graph_network' => 'graph-characters.png'
         }
       end
 
@@ -78,13 +79,13 @@ module Jekyll
         }
       end
 
-      # Charaters
-
-      characters = db.execute("SELECT * FROM characters ORDER BY slug ASC")
-      site.data['characters'] = characters
-
       # Make featured scenes available to templates
       site.data['featured_scenes'] = featured_scenes
+
+      # Charaters
+      characters = db.execute("SELECT * FROM characters ORDER BY play_key, principal desc, featured desc, slug ASC")
+      site.data['characters'] = characters
+
     end
   end
 end
