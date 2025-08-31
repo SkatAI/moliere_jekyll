@@ -14,6 +14,7 @@ description: "plan du site Moliere.love les pièces de Moliere en francais moder
 - [chatGPT à l'assaut de Molière](https://moliere.love/blog/moliere-et-chatgpt/)
 - [Rajeunir Molière, passerelle ou trahison ?](https://moliere.love/blog/moliere-trahison-ou-traduction/)
 - [Moderniser Molière, comme une revanche d'écolier](https://moliere.love/blog/moderniser-moliere/)
+- [Molière App Store en français moderne](https://moliere.love/blog/moliere-app-store-francais-moderne/)
 
 
 # [Le Médecin Malgré Lui](https://moliere.love/le-medecin-malgre-lui/)
@@ -257,6 +258,100 @@ description: "plan du site Moliere.love les pièces de Moliere en francais moder
 - [Acte 5, scène 6 - Dom Juan ou le Festin de Pierre](https://moliere.love/dom-juan/acte-5-scene-6/)
 
 
+# [Tartuffe](https://moliere.love/tartuffe/)
+- [Le résumé](https://moliere.love/tartuffe/resume/)
+- [Les personnages](https://moliere.love/tartuffe/personnages/)
+
+
+## Acte 1
+- [Acte 1, scène 1 - Tartuffe](https://moliere.love/tartuffe/acte-1-scene-1/)
+- [Acte 1, scène 2 - Tartuffe](https://moliere.love/tartuffe/acte-1-scene-2/)
+- [Acte 1, scène 3 - Tartuffe](https://moliere.love/tartuffe/acte-1-scene-3/)
+- [Acte 1, scène 4 - Tartuffe](https://moliere.love/tartuffe/acte-1-scene-4/)
+- [Acte 1, scène 5 - Tartuffe](https://moliere.love/tartuffe/acte-1-scene-5/)
+
+
+## Acte 2
+- [Acte 2, scène 1 - Tartuffe](https://moliere.love/tartuffe/acte-2-scene-1/)
+- [Acte 2, scène 2 - Tartuffe](https://moliere.love/tartuffe/acte-2-scene-2/)
+- [Acte 2, scène 3 - Tartuffe](https://moliere.love/tartuffe/acte-2-scene-3/)
+- [Acte 2, scène 4 - Tartuffe](https://moliere.love/tartuffe/acte-2-scene-4/)
+
+
+## Acte 3
+- [Acte 3, scène 1 - Tartuffe](https://moliere.love/tartuffe/acte-3-scene-1/)
+- [Acte 3, scène 2 - Tartuffe](https://moliere.love/tartuffe/acte-3-scene-2/)
+- [Acte 3, scène 3 - Tartuffe](https://moliere.love/tartuffe/acte-3-scene-3/)
+- [Acte 3, scène 4 - Tartuffe](https://moliere.love/tartuffe/acte-3-scene-4/)
+- [Acte 3, scène 5 - Tartuffe](https://moliere.love/tartuffe/acte-3-scene-5/)
+- [Acte 3, scène 6 - Tartuffe](https://moliere.love/tartuffe/acte-3-scene-6/)
+- [Acte 3, scène 7 - Tartuffe](https://moliere.love/tartuffe/acte-3-scene-7/)
+
+
+## Acte 4
+- [Acte 4, scène 1 - Tartuffe](https://moliere.love/tartuffe/acte-4-scene-1/)
+- [Acte 4, scène 2 - Tartuffe](https://moliere.love/tartuffe/acte-4-scene-2/)
+- [Acte 4, scène 3 - Tartuffe](https://moliere.love/tartuffe/acte-4-scene-3/)
+- [Acte 4, scène 4 - Tartuffe](https://moliere.love/tartuffe/acte-4-scene-4/)
+- [Acte 4, scène 5 - Tartuffe](https://moliere.love/tartuffe/acte-4-scene-5/)
+- [Acte 4, scène 6 - Tartuffe](https://moliere.love/tartuffe/acte-4-scene-6/)
+- [Acte 4, scène 7 - Tartuffe](https://moliere.love/tartuffe/acte-4-scene-7/)
+- [Acte 4, scène 8 - Tartuffe](https://moliere.love/tartuffe/acte-4-scene-8/)
+
+
+## Acte 5
+- [Acte 5, scène 1 - Tartuffe](https://moliere.love/tartuffe/acte-5-scene-1/)
+- [Acte 5, scène 2 - Tartuffe](https://moliere.love/tartuffe/acte-5-scene-2/)
+- [Acte 5, scène 3 - Tartuffe](https://moliere.love/tartuffe/acte-5-scene-3/)
+- [Acte 5, scène 4 - Tartuffe](https://moliere.love/tartuffe/acte-5-scene-4/)
+- [Acte 5, scène 5 - Tartuffe](https://moliere.love/tartuffe/acte-5-scene-5/)
+- [Acte 5, scène 6 - Tartuffe](https://moliere.love/tartuffe/acte-5-scene-6/)
+- [Acte 5, scène 7 - Tartuffe](https://moliere.love/tartuffe/acte-5-scene-7/)
+
+
+# [Le Misanthrope](https://moliere.love/le-misanthrope/)
+- [Le résumé](https://moliere.love/le-misanthrope/resume/)
+- [Les personnages](https://moliere.love/le-misanthrope/personnages/)
+
+
+## Acte 1
+- [Acte 1, scène 1 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-1-scene-1/)
+- [Acte 1, scène 2 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-1-scene-2/)
+- [Acte 1, scène 3 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-1-scene-3/)
+
+
+## Acte 2
+- [Acte 2, scène 1 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-2-scene-1/)
+- [Acte 2, scène 2 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-2-scene-2/)
+- [Acte 2, scène 3 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-2-scene-3/)
+- [Acte 2, scène 4 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-2-scene-4/)
+- [Acte 2, scène 5 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-2-scene-5/)
+- [Acte 2, scène 6 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-2-scene-6/)
+
+
+## Acte 3
+- [Acte 3, scène 1 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-3-scene-1/)
+- [Acte 3, scène 2 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-3-scene-2/)
+- [Acte 3, scène 3 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-3-scene-3/)
+- [Acte 3, scène 4 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-3-scene-4/)
+- [Acte 3, scène 5 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-3-scene-5/)
+
+
+## Acte 4
+- [Acte 4, scène 1 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-4-scene-1/)
+- [Acte 4, scène 2 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-4-scene-2/)
+- [Acte 4, scène 3 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-4-scene-3/)
+- [Acte 4, scène 4 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-4-scene-4/)
+
+
+## Acte 5
+- [Acte 5, scène 1 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-5-scene-1/)
+- [Acte 5, scène 2 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-5-scene-2/)
+- [Acte 5, scène 3 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-5-scene-3/)
+- [Acte 5, scène 4 - Le Misanthrope](https://moliere.love/le-misanthrope/acte-5-scene-4/)
+
+
 # Autres pages
+- [Molière App Store](https://moliere.love/moliere_app_store.html)
 - [Contact](https://moliere.love/contact.html)
 - [Politique de confidentialité](https://moliere.love/confidentialite.html)
