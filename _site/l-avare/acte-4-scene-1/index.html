@@ -13,15 +13,15 @@
 <meta property="og:locale" content="fr_FR" />
 <meta name="description" content="Frosine invente un stratagème pour éviter à Marianne d’épouser Harpagon et lui conseille de faire tout ce qu’elle peut pour convaincre sa propre mère." />
 <meta property="og:description" content="Frosine invente un stratagème pour éviter à Marianne d’épouser Harpagon et lui conseille de faire tout ce qu’elle peut pour convaincre sa propre mère." />
-<link rel="canonical" href="http://localhost:4000/l-avare/acte-4-scene-1/" />
-<meta property="og:url" content="http://localhost:4000/l-avare/acte-4-scene-1/" />
+<link rel="canonical" href="https://moliere.love/l-avare/acte-4-scene-1/" />
+<meta property="og:url" content="https://moliere.love/l-avare/acte-4-scene-1/" />
 <meta property="og:site_name" content="Moliere en français moderne" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2023-08-08T00:00:00+02:00" />
 <meta name="twitter:card" content="summary" />
 <meta property="twitter:title" content="L’Avare, Acte 4, Scène 1" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"moliere"},"dateModified":"2024-05-19T12:47:20+02:00","datePublished":"2023-08-08T00:00:00+02:00","description":"Frosine invente un stratagème pour éviter à Marianne d’épouser Harpagon et lui conseille de faire tout ce qu’elle peut pour convaincre sa propre mère.","headline":"L’Avare, Acte 4, Scène 1","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/l-avare/acte-4-scene-1/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/images/logo.png"},"name":"moliere"},"url":"http://localhost:4000/l-avare/acte-4-scene-1/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"moliere"},"dateModified":"2024-05-19T12:47:20+02:00","datePublished":"2023-08-08T00:00:00+02:00","description":"Frosine invente un stratagème pour éviter à Marianne d’épouser Harpagon et lui conseille de faire tout ce qu’elle peut pour convaincre sa propre mère.","headline":"L’Avare, Acte 4, Scène 1","mainEntityOfPage":{"@type":"WebPage","@id":"https://moliere.love/l-avare/acte-4-scene-1/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://moliere.love/assets/images/logo.png"},"name":"moliere"},"url":"https://moliere.love/l-avare/acte-4-scene-1/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -46,6 +46,62 @@
     @keyframes gentlePulse {
         0%, 100% { transform: scale(1); opacity: 1; }
         50% { transform: scale(1.05); opacity: 0.9; }
+    }
+    
+    /* Mobile navigation improvements */
+    .navbar-toggler:focus {
+        box-shadow: none;
+    }
+    
+    /* Ensure store badges stay visible and properly spaced */
+    @media (max-width: 767.98px) {
+        #app-reminder-badge, #google-play-reminder-badge {
+            margin-left: 0.125rem !important;
+            padding: 0.125rem !important;
+        }
+        
+        /* Mobile hamburger styling */
+        .navbar-toggler {
+            min-width: 44px !important;
+            min-height: 44px !important;
+            display: flex !important;
+            flex-direction: column !important;
+            justify-content: center !important;
+            align-items: center !important;
+        }
+        
+        .navbar-toggler:hover {
+            background-color: #e9ecef !important;
+            border-color: #adb5bd !important;
+        }
+        
+        .navbar-toggler span {
+            transition: all 0.2s ease !important;
+        }
+        
+        .navbar-toggler:hover span {
+            background-color: #495057 !important;
+        }
+        
+        /* Mobile collapsible menu styling */
+        #mobileNavContent {
+            background-color: #fff;
+            border-top: 1px solid #dee2e6;
+        }
+        
+        /* Mobile play list responsive wrapping */
+        #mobileNavContent .nav {
+            gap: 0.25rem;
+        }
+        
+        #mobileNavContent .nav-link {
+            margin: 0.125rem;
+        }
+    }
+    
+    /* Smooth collapse transitions */
+    .collapse {
+        transition: height 0.3s ease;
     }
     </style>
 
@@ -166,11 +222,14 @@
                     <strong>Moliere.love</strong>
                 </a>
 
-                <!-- Blog and App links -->
-                <div class="d-flex align-items-center">
+                <!-- Blog and App links - visible on desktop only -->
+                <div class="d-none d-md-flex align-items-center">
                     <a class="nav-link text-primary" href="/blog/" style="padding: 0.375rem 0.75rem;">Blog</a>
                     <a class="nav-link" href="/moliere_app_store.html" style=" color: #212529; border-radius: 4px; padding: 0.375rem 0.75rem; margin-left: 0.5rem;">App</a>
+                </div>
 
+                <!-- Always-visible badges and mobile menu toggle -->
+                <div class="d-flex align-items-center">
                     <!-- App store badges (always visible) -->
                     <a id="app-reminder-badge" href="https://apple.co/3Vd6TzW" target="_blank"
                        style="margin-left: 0.25rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
@@ -187,19 +246,26 @@
                         <img src="/assets/images/app-store/icon_Play_RGB_color_24px.svg" alt="Google Play" style="width: 24px; height: 24px;">
                     </a>
 
-                    <!-- Instagram icon (always visible) -->
-                    <a href="https://www.instagram.com/moliere.love/" target="_blank"
+                    <!-- Instagram icon (desktop only) -->
+                    <a href="https://www.instagram.com/moliere.love/" target="_blank" class="d-none d-md-inline"
                        style="margin-left: 0.5rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
                        onmouseover="this.style.transform='scale(1.1)';"
                        onmouseout="this.style.transform='scale(1)';"
                        title="Suivez Molière.love sur Instagram!">
                         <img src="/assets/images/Instagram_Glyph_Gradient.png" alt="Instagram" style="width: 24px; height: 24px;">
                     </a>
+
+                    <!-- Hamburger menu toggle - mobile only (positioned after app store badges) -->
+                    <button class="navbar-toggler d-md-none" type="button" data-toggle="collapse" data-target="#mobileNavContent" aria-controls="mobileNavContent" aria-expanded="false" aria-label="Toggle navigation" style="border: 1px solid #dee2e6; background: #f8f9fa; padding: 0.375rem; margin-left: 0.5rem; border-radius: 4px;">
+                        <span style="display: block; width: 18px; height: 2px; background-color: #333; margin: 3px 0; border-radius: 1px;"></span>
+                        <span style="display: block; width: 18px; height: 2px; background-color: #333; margin: 3px 0; border-radius: 1px;"></span>
+                        <span style="display: block; width: 18px; height: 2px; background-color: #333; margin: 3px 0; border-radius: 1px;"></span>
+                    </button>
                 </div>
             </div>
 
-            <!-- Second row: Play names -->
-            <div class="w-100 border-top" style="padding: 0.5rem 0;">
+            <!-- Second row: Play names (desktop only) -->
+            <div class="w-100 border-top d-none d-md-block" style="padding: 0.5rem 0;">
                 <ul class="nav justify-content-center mb-0" style="flex-wrap: nowrap;">
                     
                     <li class="nav-item">
@@ -252,6 +318,79 @@
                     </li>
                     
                 </ul>
+            </div>
+
+            <!-- Mobile collapsible menu -->
+            <div class="collapse d-md-none" id="mobileNavContent">
+                <div class="w-100 border-top" style="padding: 0.5rem 0;">
+                    <!-- Blog and App links for mobile -->
+                    <div class="d-flex justify-content-center mb-2">
+                        <a class="nav-link text-primary" href="/blog/" style="padding: 0.375rem 0.75rem;">Blog</a>
+                        <a class="nav-link" href="/moliere_app_store.html" style="color: #212529; border-radius: 4px; padding: 0.375rem 0.75rem; margin-left: 0.5rem;">App</a>
+                        <!-- Instagram for mobile -->
+                        <a href="https://www.instagram.com/moliere.love/" target="_blank"
+                           style="margin-left: 0.5rem; padding: 0.25rem; text-decoration: none; transition: transform 0.2s ease;"
+                           onmouseover="this.style.transform='scale(1.1)';"
+                           onmouseout="this.style.transform='scale(1)';"
+                           title="Suivez Molière.love sur Instagram!">
+                            <img src="/assets/images/Instagram_Glyph_Gradient.png" alt="Instagram" style="width: 24px; height: 24px;">
+                        </a>
+                    </div>
+                    
+                    <!-- Play list for mobile -->
+                    <ul class="nav justify-content-center mb-0" style="flex-wrap: wrap;">
+                        
+                        <li class="nav-item">
+                            <a class="nav-link " href="/dom-juan/"
+                               style="padding: 0.25rem 0.5rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; font-size: 0.9rem; "
+                               onmouseover="this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';"
+                               onmouseout="this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">Dom Juan</a>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/l-avare/"
+                               style="padding: 0.25rem 0.5rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; font-size: 0.9rem; color: #495057; font-weight: 500; background-color: #f1f3f4;"
+                               onmouseover=""
+                               onmouseout="">L'Avare</a>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a class="nav-link " href="/le-malade-imaginaire/"
+                               style="padding: 0.25rem 0.5rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; font-size: 0.9rem; "
+                               onmouseover="this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';"
+                               onmouseout="this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">Le Malade Imaginaire</a>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a class="nav-link " href="/le-medecin-malgre-lui/"
+                               style="padding: 0.25rem 0.5rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; font-size: 0.9rem; "
+                               onmouseover="this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';"
+                               onmouseout="this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">Le Médecin malgré lui</a>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a class="nav-link " href="/le-misanthrope/"
+                               style="padding: 0.25rem 0.5rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; font-size: 0.9rem; "
+                               onmouseover="this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';"
+                               onmouseout="this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">Le Misanthrope</a>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a class="nav-link " href="/les-fourberies-de-scapin/"
+                               style="padding: 0.25rem 0.5rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; font-size: 0.9rem; "
+                               onmouseover="this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';"
+                               onmouseout="this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">Les Fourberies de Scapin</a>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a class="nav-link " href="/tartuffe/"
+                               style="padding: 0.25rem 0.5rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; font-size: 0.9rem; "
+                               onmouseover="this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';"
+                               onmouseout="this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">Tartuffe</a>
+                        </li>
+                        
+                    </ul>
+                </div>
             </div>
         </div>
     </nav>
