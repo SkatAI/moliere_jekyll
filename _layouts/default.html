@@ -92,41 +92,14 @@
             <!-- Second row: Play names -->
             <div class="w-100 border-top" style="padding: 0.5rem 0;">
                 <ul class="nav justify-content-center mb-0" style="flex-wrap: nowrap;">
+                    {% for play in site.data.plays %}
                     <li class="nav-item">
-                        {% assign cp = 'dom-juan' %}
-                        <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/"
-                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; {% if page.url contains cp %}color: #495057; font-weight: 500; background-color: #f1f3f4;{% endif %}"
-                           onmouseover="{% unless page.url contains cp %}this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';{% endunless %}"
-                           onmouseout="{% unless page.url contains cp %}this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';{% endunless %}">Dom Juan</a>
+                        <a class="nav-link {% if page.url contains play.slug %}active{% endif %}" href="{{site.baseurl}}/{{ play.slug }}/"
+                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; {% if page.url contains play.slug %}color: #495057; font-weight: 500; background-color: #f1f3f4;{% endif %}"
+                           onmouseover="{% unless page.url contains play.slug %}this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';{% endunless %}"
+                           onmouseout="{% unless page.url contains play.slug %}this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';{% endunless %}">{{ play.title }}</a>
                     </li>
-                    <li class="nav-item">
-                        {% assign cp = 'l-avare' %}
-                        <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/"
-                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; {% if page.url contains cp %}color: #495057; font-weight: 500; background-color: #f1f3f4;{% endif %}"
-                           onmouseover="{% unless page.url contains cp %}this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';{% endunless %}"
-                           onmouseout="{% unless page.url contains cp %}this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';{% endunless %}">L'Avare</a>
-                    </li>
-                    <li class="nav-item">
-                        {% assign cp = 'le-medecin-malgre-lui' %}
-                        <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/"
-                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; {% if page.url contains cp %}color: #495057; font-weight: 500; background-color: #f1f3f4;{% endif %}"
-                           onmouseover="{% unless page.url contains cp %}this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';{% endunless %}"
-                           onmouseout="{% unless page.url contains cp %}this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';{% endunless %}">Le Médecin Malgré Lui</a>
-                    </li>
-                    <li class="nav-item">
-                        {% assign cp = 'les-fourberies-de-scapin' %}
-                        <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/"
-                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; {% if page.url contains cp %}color: #495057; font-weight: 500; background-color: #f1f3f4;{% endif %}"
-                           onmouseover="{% unless page.url contains cp %}this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';{% endunless %}"
-                           onmouseout="{% unless page.url contains cp %}this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';{% endunless %}">Les Fourberies de Scapin</a>
-                    </li>
-                    <li class="nav-item">
-                        {% assign cp = 'le-malade-imaginaire' %}
-                        <a class="nav-link {% if page.url contains cp %}active{% endif %}" href="{{site.baseurl}}/{{cp}}/"
-                           style="padding: 0.25rem 0.75rem; white-space: nowrap; border-radius: 6px; transition: all 0.2s ease; {% if page.url contains cp %}color: #495057; font-weight: 500; background-color: #f1f3f4;{% endif %}"
-                           onmouseover="{% unless page.url contains cp %}this.style.backgroundColor='#f8f9fa'; this.style.color='#495057'; this.style.transform='translateY(-1px)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)';{% endunless %}"
-                           onmouseout="{% unless page.url contains cp %}this.style.backgroundColor='transparent'; this.style.color='#6c757d'; this.style.transform='translateY(0)'; this.style.boxShadow='none';{% endunless %}">Le Malade Imaginaire</a>
-                    </li>
+                    {% endfor %}
                 </ul>
             </div>
         </div>
