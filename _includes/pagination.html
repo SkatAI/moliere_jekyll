@@ -1,6 +1,7 @@
-{% assign acte_int = page.acte | plus: 0  %}
-{% assign scenes_array = structure[acte_int]['scenes'] | split: ","  %}
-{% assign actes_array = structure[0]['actes_arr'] | split: ","  %}
+{% assign acte_int = page.acte | plus: 0 %}
+{% assign play_scenes = site.data.scenes_by_play[page.play] %}
+{% assign current_act_scenes = play_scenes | where: "act", acte_int %}
+{% assign all_acts = play_scenes | map: "act" | uniq | sort %}
 
 
 
@@ -11,14 +12,13 @@
     <li class="page-item disabled" >
       <a class="page-link" href="#" tabindex="-1"> Acte </a>
     </li>
-    {% for acte_idx in actes_array  %}
-            {% assign acte_idx_int =  acte_idx | plus: 0 %}
-            {% if acte_idx_int == page.acte %}
+    {% for acte_idx in all_acts %}
+            {% if acte_idx == page.acte %}
                 <li class="page-item active">
-                  <a class="page-link" href="/{{page.categories}}/acte-{{page.acte}}-scene-1/">{{acte_idx }}<span class="sr-only">(current)</span></a>
+                  <a class="page-link" href="/{{page.play}}/acte-{{page.acte}}-scene-1/">{{acte_idx}}<span class="sr-only">(current)</span></a>
                 </li>
             {% else %}
-                <li class="page-item"><a class="page-link" href="/{{page.categories}}/acte-{{acte_idx}}-scene-1/">{{acte_idx}}</a></li>
+                <li class="page-item"><a class="page-link" href="/{{page.play}}/acte-{{acte_idx}}-scene-1/">{{acte_idx}}</a></li>
             {% endif %}
     {% endfor %}
 
@@ -32,14 +32,13 @@
     <li class="page-item disabled"  >
       <a class="page-link" href="#" tabindex="-1">Scène</a>
     </li>
-    {% for scene_idx in scenes_array  %}
-            {% assign scene_int =  scene_idx | plus: 0 %}
-            {% if scene_int == page.scene %}
+    {% for scene in current_act_scenes %}
+            {% if scene.scene == page.scene %}
                 <li class="page-item active">
-                  <a class="page-link" href="/{{page.categories}}/acte-{{page.acte}}-scene-{{scene_idx}}/">{{scene_idx }}<span class="sr-only">(current)</span></a>
+                  <a class="page-link" href="/{{page.play}}/acte-{{page.acte}}-scene-{{scene.scene}}/">{{scene.scene}}<span class="sr-only">(current)</span></a>
                 </li>
             {% else %}
-                <li class="page-item"><a class="page-link" href="/{{page.categories}}/acte-{{page.acte}}-scene-{{scene_idx}}/">{{scene_idx}}</a></li>
+                <li class="page-item"><a class="page-link" href="/{{page.play}}/acte-{{page.acte}}-scene-{{scene.scene}}/">{{scene.scene}}</a></li>
             {% endif %}
     {% endfor %}
   </ul>
