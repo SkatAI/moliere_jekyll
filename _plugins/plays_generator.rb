@@ -8,7 +8,7 @@ module Jekyll
     def generate(site)
       # Load plays from database
       db = DatabaseConnection.instance
-      plays = db.execute("SELECT play_key, title, slug, quote FROM plays ORDER BY slug ASC")
+      plays = db.execute("SELECT play_key, title, subtitle, slug, quote FROM plays ORDER BY slug ASC")
 
       # Add button colors for each play
       button_colors = {
@@ -87,8 +87,8 @@ module Jekyll
       scenes_by_play = {}
       db.execute(
         "SELECT p.slug, s.act, s.scene, s.title, s.subtitle, s.summary, s.featured
-         FROM plays p 
-         JOIN scenes s ON p.play_key = s.play_key 
+         FROM plays p
+         JOIN scenes s ON p.play_key = s.play_key
          ORDER BY p.slug, s.act, s.scene"
       ).each do |row|
         play_slug = row['slug']
@@ -127,6 +127,61 @@ module Jekyll
         }
       end
       site.data['characters'] = characters
+
+      # Load individual scenes with verses and character data for scene pages
+      individual_scenes = {}
+
+      # Load scenes with their metadata
+      db.execute(
+        "SELECT p.slug as play_slug, s.act, s.scene, s.title, s.subtitle, s.summary, s.character_slugs
+         FROM plays p
+         JOIN scenes s ON p.play_key = s.play_key"
+      ).each do |scene_row|
+        scene_key = "#{scene_row['play_slug']}-act-#{scene_row['act']}-scene-#{scene_row['scene']}"
+
+        # Parse character slugs and link to character data
+        scene_characters = []
+        if scene_row['character_slugs'] && !scene_row['character_slugs'].empty?
+          character_slugs = scene_row['character_slugs'].split(',')
+          character_slugs.each do |char_slug|
+            char_slug = char_slug.strip
+            # Find character in the characters data we already loaded
+            play_chars = characters[scene_row['play_slug']] || []
+            character = play_chars.find { |c| c['char_slug'] == char_slug }
+            scene_characters << character if character
+          end
+        end
+
+        # Load verses for this scene
+        scene_verses = []
+        db.execute(
+          "SELECT verse_id, char_slug, char, modern, original
+           FROM verses
+           WHERE play_key = (SELECT play_key FROM plays WHERE slug = ?)
+           AND act = ? AND scene = ?
+           ORDER BY verse_id ASC",
+          [scene_row['play_slug'], scene_row['act'], scene_row['scene']]
+        ).each do |verse_row|
+          scene_verses << {
+            'verse_id' => verse_row['verse_id'],
+            'char_slug' => verse_row['char_slug'],
+            'char' => verse_row['char'],
+            'modern' => verse_row['modern'],
+            'original' => verse_row['original']
+          }
+        end
+
+        individual_scenes[scene_key] = {
+          'title' => scene_row['title'],
+          'subtitle' => scene_row['subtitle'],
+          'summary' => scene_row['summary'],
+          'characters' => scene_characters,
+          'verses' => scene_verses
+        }
+      end
+
+      # Make individual scenes available to templates
+      site.data['individual_scenes'] = individual_scenes
     end
   end
 end

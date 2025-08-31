@@ -75,7 +75,7 @@ pagination:
           <h1 class="mb-3">
             <a href="{{site.baseurl}}/{{ play.slug }}/">{{ play.title }}</a>
           </h1>
-          <p class="mb-3">{{ play.quote | transform_references: play.slug }}</p>
+          <p class="mb-3">{{ play.subtitle | transform_references: play.slug }}</p>
           <a
             href="{{site.baseurl}}/{{ play.slug }}/"
             class="btn btn-cyan mb-1"

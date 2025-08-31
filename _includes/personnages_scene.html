@@ -1,9 +1,9 @@
 <div class="scene-character-vignettes">
-  {% for character_name in page.personnages %} {% assign char = personnages | where: "name", character_name | first %}
+  {% for char in current_scene.characters %}
   <div class="pr-2 mb-3" style="width: 48%; background-color: #fff">
-    <img src="{{char.avatar}}" alt="{{character_name}}" class="float-left mr-2" style="width: 80px" />
+    <img src="{{char.avatar}}" alt="{{char.name}}" class="float-left mr-2" style="width: 80px" />
     <p class="text-left mr-2 character_name text-success" style="line-height: 1.1">
-      {{character_name}}
+      {{char.name}}
       <br />
       <span class="small text-left"> {{char.bio}} </span>
     </p>
