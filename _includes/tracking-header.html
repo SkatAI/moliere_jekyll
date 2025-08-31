@@ -7,58 +7,58 @@
   }
 
   // Set default consent state for Google services (Consent Mode v2)
-  gtag('consent', 'default', {
-    'analytics_storage': 'denied',
-    'ad_storage': 'denied',
-    'ad_user_data': 'denied',
-    'ad_personalization': 'denied',
-    'functionality_storage': 'denied',
-    'personalization_storage': 'denied',
-    'security_storage': 'granted',
-    'wait_for_update': 2000
+  gtag("consent", "default", {
+    analytics_storage: "denied",
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied",
+    functionality_storage: "denied",
+    personalization_storage: "denied",
+    security_storage: "granted",
+    wait_for_update: 2000,
   });
-  
+
   // Function to load Google Analytics
   function loadGoogleAnalytics() {
     if (!window.analyticsLoaded) {
       window.analyticsLoaded = true;
-      
-      const gtagScript = document.createElement('script');
+
+      const gtagScript = document.createElement("script");
       gtagScript.async = true;
-      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-1TWLXFT1YQ';
+      gtagScript.src = "https://www.googletagmanager.com/gtag/js?id=G-1TWLXFT1YQ";
       document.head.appendChild(gtagScript);
-      
-      gtagScript.onload = function() {
-        gtag('js', new Date());
-        gtag('config', 'G-1TWLXFT1YQ', {
-          'anonymize_ip': true
+
+      gtagScript.onload = function () {
+        gtag("js", new Date());
+        gtag("config", "G-1TWLXFT1YQ", {
+          anonymize_ip: true,
         });
       };
     }
   }
-  
+
   // Function to load Google Ads
   function loadGoogleAds() {
     if (!window.adsLoaded) {
       window.adsLoaded = true;
-      
-      const adsScript = document.createElement('script');
+
+      const adsScript = document.createElement("script");
       adsScript.async = true;
-      adsScript.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990';
-      adsScript.crossOrigin = 'anonymous';
+      adsScript.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990";
+      adsScript.crossOrigin = "anonymous";
       document.head.appendChild(adsScript);
     }
   }
 
   // Function to update consent when user makes choice
   function updateGoogleConsent(analyticsConsent) {
-    gtag('consent', 'update', {
-      'analytics_storage': analyticsConsent ? 'granted' : 'denied',
-      'ad_storage': analyticsConsent ? 'granted' : 'denied',
-      'ad_user_data': analyticsConsent ? 'granted' : 'denied',
-      'ad_personalization': analyticsConsent ? 'granted' : 'denied',
-      'functionality_storage': analyticsConsent ? 'granted' : 'denied',
-      'personalization_storage': analyticsConsent ? 'granted' : 'denied'
+    gtag("consent", "update", {
+      analytics_storage: analyticsConsent ? "granted" : "denied",
+      ad_storage: analyticsConsent ? "granted" : "denied",
+      ad_user_data: analyticsConsent ? "granted" : "denied",
+      ad_personalization: analyticsConsent ? "granted" : "denied",
+      functionality_storage: analyticsConsent ? "granted" : "denied",
+      personalization_storage: analyticsConsent ? "granted" : "denied",
     });
 
     if (analyticsConsent) {
@@ -68,21 +68,21 @@
   }
 
   // Check for existing consent on page load
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener("DOMContentLoaded", function () {
     // Check for Google CMP consent first, fallback to localStorage
-    if (typeof window.googlefc !== 'undefined') {
+    if (typeof window.googlefc !== "undefined") {
       // Google CMP is present - let it handle consent
       return;
     }
 
     // Fallback to localStorage consent
-    const consent = localStorage.getItem('cookie-consent');
+    const consent = localStorage.getItem("cookie-consent");
     if (consent) {
       const settings = JSON.parse(consent);
       updateGoogleConsent(settings.analytics);
     }
   });
-  
+
   // Make updateGoogleConsent available globally for cookie consent banner
   window.updateGoogleConsent = updateGoogleConsent;
 </script>

@@ -8,7 +8,7 @@ module Jekyll
     def generate(site)
       # Load plays from database
       db = DatabaseConnection.instance
-      plays = db.execute("SELECT play_key, title, slug FROM plays ORDER BY slug ASC")
+      plays = db.execute("SELECT play_key, title, slug, quote FROM plays ORDER BY slug ASC")
 
       # Add button colors for each play
       button_colors = {
@@ -21,9 +21,34 @@ module Jekyll
         'TTF' => 'warning'   # Yellow for Tartuffe
       }
 
+      # Add image paths for each play
+      image_paths = {
+        'AVR' => 'assets/images/l-avare/lavare.png',
+        'DJP' => 'assets/images/dom-juan/dom-juan.png',
+        'FSC' => 'assets/images/les-fourberies-de-scapin/les-fourberies-de-scapin.png',
+        'LMI' => 'assets/images/le-malade-imaginaire/le-malade-imaginaire.png',
+        'MML' => 'assets/images/le-medecin-malgre-lui/scenes/acte-1-scene-1.png',
+        'MIS' => '',  # Blank for new play
+        'TTF' => ''   # Blank for new play
+      }
+
       plays.each do |play|
         play['button_color'] = button_colors[play['play_key']] || 'primary'
+        play['image'] = image_paths[play['play_key']] || ''
       end
+
+      # Debug: Print plays array to terminal
+      # puts "\n========== PLAYS FROM DATABASE =========="
+      # plays.each do |play|
+      #   puts "Play: #{play['play_key']} - #{play['title']}"
+      #   puts "  Slug: #{play['slug']}"
+      #   puts "  Button Color: #{play['button_color']}"
+      #   puts "  Image: #{play['image']}"
+      #   puts "  Quote: #{play['quote'][0..100]}..." if play['quote']
+      #   puts "---"
+      # end
+      # puts "Total plays loaded: #{plays.length}"
+      # puts "=========================================\n"
 
       # Make plays available to templates
       site.data['plays'] = plays

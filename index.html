@@ -17,7 +17,7 @@ pagination:
         <div class="card-body px-0 pb-0 d-flex flex-column align-items-center">
           <div style="margin-top: 0.2rem">
             <h1 class="font-weight-bold" style="text-align: center">
-              Les pièces de Molière <br />en français moderne!
+              Les pièces de Molière <br />en français d'aujourd'hui!
             </h1>
             <p style="text-align: center">
               Molière! Génial artisan d'un théatre 🎭 de rires&nbsp;🤣 et de vérité,
@@ -29,6 +29,12 @@ pagination:
             </p>
 
             <p style="text-align: center"></p>
+            <p style="text-align: center">
+              Voici donc 🥁
+              <a href="https://moliere.love/" title="Les pièces de Moliere en francais moderne">Moliere.love</a>
+              🥁,
+              <br />Pour enfin <strong>comprendre Molière!</strong>
+            </p>
           </div>
         </div>
       </div>
@@ -39,11 +45,10 @@ pagination:
         <div class="card-body px-0 pb-0 d-flex flex-column align-items-center">
           <div style="margin-top: 2.4rem">
             <p style="text-align: center">
-              Voici donc 🥁
-              <a href="https://moliere.love/" title="Les pièces de Moliere en francais moderne">Moliere.love</a> 🥁,
-              <br />Pour enfin <strong>comprendre Molière!</strong>
-              <br />Tu trouveras en <strong>français moderne</strong>
+              Voici en
+              <strong>français moderne</strong> :
             </p>
+
             <p style="text-align: center">
               {% for play in site.data.plays %}
               <a
@@ -60,45 +65,48 @@ pagination:
     </div>
   </div>
 
-  <!-- Sticky - add sticky tag to the post you want to highlight here - tags: [sticky] -->
-  {% for post in site.posts %} {% if post.tags contains "sticky" %}
+  <!-- All plays from database -->
+  {% for play in site.data.plays %}
 
   <div class="jumbotron jumbotron-fluid jumbotron-home pt-0 pb-0 mt-3 mb-2rem bg-lightblue position-relative">
     <div class="pl-4 pr-0 h-100 tofront">
       <div class="row justify-content-between">
         <div class="col-md-6 pt-4 pb-2 pr-lg-4 align-self-center">
           <h1 class="mb-3">
-            <a href="{{site.baseurl}}/{{ post.play }}/">{{post.page_title}}</a>
+            <a href="{{site.baseurl}}/{{ play.slug }}/">{{ play.title }}</a>
           </h1>
-          <p class="mb-3">{{ post.sticky_quote}}</p>
-          <a href="{{site.baseurl}}{{post.url}}" class="btn btn-cyan mb-1" title="{{post.page_title}} L'analyse"
+          <p class="mb-3">{{ play.quote | transform_references: play.slug }}</p>
+          <a
+            href="{{site.baseurl}}/{{ play.slug }}/"
+            class="btn btn-cyan mb-1"
+            title="{{ play.title }} L'analyse"
             >👀 Analyse</a
           >
           <a
-            href="{{site.baseurl}}{{post.url}}resume/"
+            href="{{site.baseurl}}/{{ play.slug }}/resume/"
             class="btn btn-purple mb-1"
-            title="{{post.page_title}} Le résumé"
+            title="{{ play.title }} Le résumé"
             >📃 Résumé</a
           >
           <a
-            href="{{site.baseurl}}{{post.url}}personnages/"
+            href="{{site.baseurl}}/{{ play.slug }}/personnages/"
             class="btn btn-danger mb-1"
-            title="{{post.page_title}} Les personnages"
+            title="{{ play.title }} Les personnages"
             >👥 Personnages</a
           >
           <a
-            href="{{site.baseurl}}{{post.url}}acte-1-scene-1/"
+            href="{{site.baseurl}}/{{ play.slug }}/acte-1-scene-1/"
             class="btn btn-orange mb-1"
-            title="{{post.page_title}} Acte I scène 1"
+            title="{{ play.title }} Acte I scène 1"
             >🎭 Acte I scène 1</a
           >
         </div>
         <div
           class="col-md-6 d-none d-md-block pr-0"
-          style="background-size:cover;background-image:url({{site.baseurl}}{{ post.image }});"
+          style="background-size:cover;background-image:url({{site.baseurl}}/{{ play.image }});"
         ></div>
       </div>
     </div>
   </div>
-  {% endif %} {% endfor %} {% endif %}
+  {% endfor %} {% endif %}
 </div>

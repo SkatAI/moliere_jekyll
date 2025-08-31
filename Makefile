@@ -16,6 +16,12 @@ help:
 jekyll_build_prod:
 	JEKYLL_ENV=production bundle exec jekyll build
 
+.PHONY: jekyll_clean_serve
+jekyll_clean_serve:
+	bundle exec jekyll clean
+	rm -rf _site .jekyll-cache
+	bundle exec jekyll serve --trace
+
 .PHONY: jekyll_build_watch
 jekyll_build_watch:
 	JEKYLL_ENV=production bundle exec jekyll build --watch
