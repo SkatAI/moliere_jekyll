@@ -68,18 +68,15 @@ pagination:
   <!-- All plays from database -->
   {% for play in site.data.plays %}
 
-  <div class="jumbotron jumbotron-fluid jumbotron-home pt-0 pb-0 mt-3 mb-2rem bg-lightblue position-relative" >
-    <div class="pl-4 pr-0 h-100 tofront" style="min-height: 300px;">
+  <div class="jumbotron jumbotron-fluid jumbotron-home pt-0 pb-0 mt-3 mb-2rem bg-lightblue position-relative">
+    <div class="pl-4 pr-0 h-100 tofront" style="min-height: 300px">
       <div class="row justify-content-between">
-        <div class="col-md-6 pt-4 pb-2 pr-lg-4 align-self-center"  style="min-height: 300px;">
+        <div class="col-md-6 pt-4 pb-2 pr-lg-4 align-self-center" style="min-height: 300px">
           <h1 class="mb-3">
             <a href="{{site.baseurl}}/{{ play.slug }}/">{{ play.title }}</a>
           </h1>
           <p class="mb-3">{{ play.subtitle | transform_references: play.slug }}</p>
-          <a
-            href="{{site.baseurl}}/{{ play.slug }}/"
-            class="btn btn-cyan mb-1"
-            title="{{ play.title }} L'analyse"
+          <a href="{{site.baseurl}}/{{ play.slug }}/" class="btn btn-cyan mb-1" title="{{ play.title }} L'analyse"
             >👀 Analyse</a
           >
           <a

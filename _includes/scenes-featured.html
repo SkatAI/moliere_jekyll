@@ -5,15 +5,15 @@
     <li class="mb-4" data-roman="{{ scene.act | to_roman }}" data-scene="{{ scene.scene }}">
       <span>
         <h6 class="font-weight-bold">
-          <a href="{{site.baseurl}}/{{ page.play }}/acte-{{ scene.act }}-scene-{{ scene.scene }}/" class="text-dark">{{ scene.title }}</a>
+          <a href="{{site.baseurl}}/{{ page.play }}/acte-{{ scene.act }}-scene-{{ scene.scene }}/" class="text-dark"
+            >{{ scene.title }}</a
+          >
         </h6>
         <span class="d-block text-muted">
           <span class="catlist">
             {% if scene.subtitle and scene.subtitle != "" %}
-              <em>{{ scene.subtitle }}</em><br/>{{ scene.summary | truncatewords: 30 }}
-            {% else %}
-              {{ scene.summary | truncatewords: 30 }}
-            {% endif %}
+            <em>{{ scene.subtitle }}</em><br />{{ scene.summary | truncatewords: 30 }} {% else %} {{ scene.summary |
+            truncatewords: 30 }} {% endif %}
             <span class="sep">, </span>
           </span>
         </span>

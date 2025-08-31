@@ -17,36 +17,29 @@ layout: default
     <div class="col-md-12 mt-4">
       <h2 class="spanborder"><span>Le résumé scène par scène</span></h2>
       <ul class="list-inline">
-        {% assign current_acte = 0 %}
-        {% assign play_scenes = site.data.scenes_by_play[page.play] %}
-        {% for scene in play_scenes %}
-          {% if scene.summary %}
-            {% if current_acte != scene.act %}
-              {% assign current_acte = scene.act %}
-              </ul>
-              <h4 class="spanborder">Acte {{ current_acte }}</h4>
-              <ul class="list-inline">
-            {% endif %}
+        {% assign current_acte = 0 %} {% assign play_scenes = site.data.scenes_by_play[page.play] %} {% for scene in
+        play_scenes %} {% if scene.summary %} {% if current_acte != scene.act %} {% assign current_acte = scene.act %}
+      </ul>
+      <h4 class="spanborder">Acte {{ current_acte }}</h4>
+      <ul class="list-inline">
+        {% endif %}
 
-            <li class="mb-4">
-              <div class="row">
-                <div class="col-md-12">
-                  <a
-                    href="{{site.baseurl}}/{{ page.play }}/acte-{{ scene.act }}-scene-{{ scene.scene }}/"
-                    class="{% if scene.featured == 1 %} text-danger font-weight-bold {% else %} text-dark {% endif %}"
-                  >
-                    Scène {{ scene.scene }}
-                  </a>
-                  {% if scene.subtitle and scene.subtitle != "" %} : {{ scene.subtitle }} {% endif %}
+        <li class="mb-4">
+          <div class="row">
+            <div class="col-md-12">
+              <a
+                href="{{site.baseurl}}/{{ page.play }}/acte-{{ scene.act }}-scene-{{ scene.scene }}/"
+                class="{% if scene.featured == 1 %} text-danger font-weight-bold {% else %} text-dark {% endif %}"
+              >
+                Scène {{ scene.scene }}
+              </a>
+              {% if scene.subtitle and scene.subtitle != "" %} : {{ scene.subtitle }} {% endif %}
 
-                  <div class="text-muted">
-                    {{ scene.summary | transform_references: page.play }}
-                  </div>
-                </div>
-              </div>
-            </li>
-          {% endif %}
-        {% endfor %}
+              <div class="text-muted">{{ scene.summary | transform_references: page.play }}</div>
+            </div>
+          </div>
+        </li>
+        {% endif %} {% endfor %}
       </ul>
     </div>
   </div>

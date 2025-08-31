@@ -2,9 +2,8 @@
 layout: default
 ---
 
-{% assign scene_key = page.play | append: "-act-" | append: page.acte | append: "-scene-" | append: page.scene %}
-{% assign current_scene = site.data.individual_scenes[scene_key] %}
-{% assign verses = current_scene.verses %}
+{% assign scene_key = page.play | append: "-act-" | append: page.acte | append: "-scene-" | append: page.scene %} {%
+assign current_scene = site.data.individual_scenes[scene_key] %} {% assign verses = current_scene.verses %}
 
 <div class="container">
   <div class="row mb-4">
@@ -26,7 +25,10 @@ layout: default
       <p class="scene-summary text-muted">{{ current_scene.summary | transform_references: page.play }}</p>
     </div>
 
-    <div class="col-md-6">{% if current_scene.characters and current_scene.characters.size > 0 %} {% include personnages_scene.html %} {% endif %}</div>
+    <div class="col-md-6">
+      {% if current_scene.characters and current_scene.characters.size > 0 %} {% include personnages_scene.html %} {%
+      endif %}
+    </div>
   </div>
 
   <div class="container pt-4 pb-4">
@@ -95,11 +97,9 @@ layout: default
 
           <!-- Next scene / acte -->
           <div class="col-md-3 align-self-center">
-            {% assign play_scenes = site.data.scenes_by_play[page.play] %}
-            {% assign current_act_scenes = play_scenes | where: "act", page.acte %}
-            {% assign all_acts = play_scenes | map: "act" | uniq | sort %}
-            
-            {% if page.scene < current_act_scenes.size %}
+            {% assign play_scenes = site.data.scenes_by_play[page.play] %} {% assign current_act_scenes = play_scenes |
+            where: "act", page.acte %} {% assign all_acts = play_scenes | map: "act" | uniq | sort %} {% if page.scene <
+            current_act_scenes.size %}
             <a
               class="page-link btn btn-lg btn-primary"
               href="/{{page.play}}/acte-{{page.acte}}-scene-{{page.scene | plus: 1}}/"
