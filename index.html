@@ -41,40 +41,18 @@ pagination:
             <p style="text-align: center">
               Voici donc 🥁
               <a href="https://moliere.love/" title="Les pièces de Moliere en francais moderne">Moliere.love</a> 🥁,
-              <br />le site où tu trouveras en <em>français moderne</em> <br /><em>Pour enfin comprendre Molière!</em>
+              <br />Pour enfin <strong>comprendre Molière!</strong>
+              <br />Tu trouveras en <strong>français moderne</strong>
             </p>
             <p style="text-align: center">
-              <a href="/l-avare/" title="L'avare de Molière en français contemporain" class="btn btn-purple mb-2"
-                >L'Avare</a
-              >
-
+              {% for play in site.data.plays %}
               <a
-                href="/le-medecin-malgre-lui/"
-                title="Le médecin malgré lui de Molière en français moderne"
-                class="btn btn-salmon mb-2"
-                >Le Médecin Malgré Lui</a
+                href="/{{ play.slug }}/"
+                title="{{ play.title }} de Molière en français moderne"
+                class="btn btn-{{ play.button_color }} mb-2"
+                >{{ play.title }}</a
               >
-
-              <a
-                href="/les-fourberies-de-scapin/"
-                title="Les Fourberies de Scapin adaptée en français moderne"
-                class="btn btn-cyan mb-2"
-                >Les Fourberies de Scapin</a
-              >
-
-              <a
-                href="/le-malade-imaginaire/"
-                title="Le malade imaginaire adaptée en français moderne"
-                class="btn btn-indigo mb-2"
-                >Le Malade Imaginaire</a
-              >
-
-              <a
-                href="/dom-juan/"
-                title="Dom Juan ou le Festin de Pierre adaptée en français moderne"
-                class="btn btn-orange mb-2"
-                >Dom Juan</a
-              >
+              {% endfor %}
             </p>
           </div>
         </div>
