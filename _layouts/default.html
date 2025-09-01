@@ -29,19 +29,19 @@
         0%, 100% { transform: scale(1); opacity: 1; }
         50% { transform: scale(1.05); opacity: 0.9; }
     }
-    
+
     /* Mobile navigation improvements */
     .navbar-toggler:focus {
         box-shadow: none;
     }
-    
+
     /* Ensure store badges stay visible and properly spaced */
     @media (max-width: 767.98px) {
         #app-reminder-badge, #google-play-reminder-badge {
             margin-left: 0.125rem !important;
             padding: 0.125rem !important;
         }
-        
+
         /* Mobile hamburger styling */
         .navbar-toggler {
             min-width: 44px !important;
@@ -51,36 +51,36 @@
             justify-content: center !important;
             align-items: center !important;
         }
-        
+
         .navbar-toggler:hover {
             background-color: #e9ecef !important;
             border-color: #adb5bd !important;
         }
-        
+
         .navbar-toggler span {
             transition: all 0.2s ease !important;
         }
-        
+
         .navbar-toggler:hover span {
             background-color: #495057 !important;
         }
-        
+
         /* Mobile collapsible menu styling */
         #mobileNavContent {
             background-color: #fff;
             border-top: 1px solid #dee2e6;
         }
-        
+
         /* Mobile play list responsive wrapping */
         #mobileNavContent .nav {
             gap: 0.25rem;
         }
-        
+
         #mobileNavContent .nav-link {
             margin: 0.125rem;
         }
     }
-    
+
     /* Smooth collapse transitions */
     .collapse {
         transition: height 0.3s ease;
@@ -98,7 +98,8 @@
 
     {% include tracking-header.html %}
 
-
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990"
+    crossorigin="anonymous"></script>
 </head>
 
 <body class="{% if page.url == "/" %} homefirstpage {% endif %}">
@@ -185,7 +186,7 @@
                             <img src="{{site.baseurl}}/assets/images/Instagram_Glyph_Gradient.png" alt="Instagram" style="width: 24px; height: 24px;">
                         </a>
                     </div>
-                    
+
                     <!-- Play list for mobile -->
                     <ul class="nav justify-content-center mb-0" style="flex-wrap: wrap;">
                         {% for play in site.data.plays %}
