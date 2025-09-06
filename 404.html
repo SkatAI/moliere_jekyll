@@ -1,24 +1,82 @@
 ---
 layout: default
+title: "Page non trouvée - 404"
+description: "Désolé, la page que vous cherchez n'existe pas. Découvrez les pièces de Molière en français moderne."
+permalink: /404.html
 ---
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 text-center">
+            
+            <!-- 404 Header -->
+            <div class="mb-5">
+                <h1 class="display-1 text-primary font-weight-bold">404</h1>
+                <h2 class="h3 text-muted mb-4">Page non trouvée</h2>
+                <p class="lead">Hélas ! Cette page semble s'être évaporée comme les illusions d'un personnage de Molière...</p>
+            </div>
 
-<div class="container">
-  <h1>404</h1>
+            <!-- Molière Quote -->
+            <blockquote class="blockquote text-center mb-5">
+                <p class="mb-0 text-italic">"Il faut manger pour vivre et non pas vivre pour manger."</p>
+                <footer class="blockquote-footer mt-2">
+                    <cite title="L'Avare">Molière, L'Avare</cite>
+                </footer>
+            </blockquote>
 
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
+            <!-- Navigation Options -->
+            <div class="row mb-5">
+                <div class="col-md-6 mb-3">
+                    <div class="card h-100 border-primary">
+                        <div class="card-body text-center">
+                            <i class="fas fa-home text-primary mb-3" style="font-size: 2rem;"></i>
+                            <h5 class="card-title">Retour à l'accueil</h5>
+                            <p class="card-text">Découvrez toutes les pièces de Molière en français moderne</p>
+                            <a href="/" class="btn btn-primary">Accueil</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <div class="card h-100 border-secondary">
+                        <div class="card-body text-center">
+                            <i class="fas fa-theater-masks text-secondary mb-3" style="font-size: 2rem;"></i>
+                            <h5 class="card-title">Nos pièces populaires</h5>
+                            <p class="card-text">Explorez les chefs-d'œuvre les plus appréciés</p>
+                            <div class="btn-group-vertical" role="group">
+                                <a href="/tartuffe/" class="btn btn-outline-secondary btn-sm">Tartuffe</a>
+                                <a href="/l-avare/" class="btn btn-outline-secondary btn-sm">L'Avare</a>
+                                <a href="/le-malade-imaginaire/" class="btn btn-outline-secondary btn-sm">Le Malade imaginaire</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Search suggestion -->
+            <div class="alert alert-light border" role="alert">
+                <h5 class="alert-heading"><i class="fas fa-lightbulb text-warning"></i> Une suggestion ?</h5>
+                <p class="mb-2">Vous cherchiez peut-être :</p>
+                <div class="d-flex justify-content-center flex-wrap">
+                    <a href="/blog/" class="btn btn-outline-primary btn-sm mx-1 mb-2">Blog</a>
+                    <a href="/plan-du-site.html" class="btn btn-outline-primary btn-sm mx-1 mb-2">Plan du site</a>
+                    <a href="/contact.html" class="btn btn-outline-primary btn-sm mx-1 mb-2">Contact</a>
+                </div>
+            </div>
+
+            <!-- App promotion -->
+            <div class="mt-5 p-4 bg-light rounded">
+                <h5 class="mb-3">📱 Emportez Molière partout avec vous !</h5>
+                <p class="text-muted mb-3">Téléchargez notre application mobile pour lire Molière hors ligne</p>
+                <div class="d-flex justify-content-center align-items-center gap-3">
+                    <a href="https://apple.co/3Vd6TzW" target="_blank" class="text-decoration-none" title="Télécharger sur l'App Store">
+                        <img src="/assets/images/app-store/black.svg" alt="App Store" style="height: 40px;">
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.skatai.molierelove" target="_blank" class="text-decoration-none" title="Télécharger sur Google Play">
+                        <img src="/assets/images/app-store/icon_Play_RGB_color_24px.svg" alt="Google Play" style="height: 40px;">
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
 </div>

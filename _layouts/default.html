@@ -215,10 +215,12 @@
                     <a href="/{{page.play}}/" title="{{page.title}}" class="text-primary">{{ page.page_title }}</a>
                 </h1>
             </div>
-            <!-- Texts, Resume, Personnages, sub menu header -->
+            <!-- Texts, Resume, Personnages, sub menu header - only show for play pages -->
+            {% if page.play %}
             <div class="col-md-6 mt-2" >
                 {% include sub-menu-header.html %}
             </div>
+            {% endif %}
         </div>
     </div>
     {% endif %}
