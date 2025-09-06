@@ -1,0 +1,53 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <generator uri="https://jekyllrb.com/" version="{{ jekyll.version }}">Jekyll</generator>
+  <link href="{{ site.url }}/feed.xml" rel="self" type="application/atom+xml" />
+  <link href="{{ site.url }}/" rel="alternate" type="text/html" />
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  <id>{{ site.url }}/feed.xml</id>
+  <title type="html">{{ site.name | xml_escape }}</title>
+  <subtitle>{{ site.description | xml_escape }}</subtitle>
+  <author>
+    <name>{{ site.author }}</name>
+  </author>
+  
+  {% assign posts = site.posts | limit: site.feed.posts_limit | default: 20 %}
+  {% for post in posts %}
+    <entry>
+      <title type="html">{{ post.title | xml_escape }}</title>
+      <link href="{{ post.url | absolute_url }}" rel="alternate" type="text/html" title="{{ post.title | xml_escape }}" />
+      <published>{{ post.date | date_to_xmlschema }}</published>
+      <updated>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</updated>
+      {% comment %} Custom ID generation with trailing slash fix {% endcomment %}
+      {% assign id_url = post.url | absolute_url %}
+      {% assign last_char = id_url | slice: -1 %}
+      {% unless last_char == "/" %}
+        {% assign id_url = id_url | append: "/" %}
+      {% endunless %}
+      <id>{{ id_url }}</id>
+      {% if post.content %}
+        <content type="html" xml:base="{{ post.url | absolute_url }}"><![CDATA[{{ post.content }}]]></content>
+      {% endif %}
+      <author>
+        <name>{{ post.author | default: site.author }}</name>
+      </author>
+      {% for category in post.categories %}
+        <category term="{{ category }}" />
+      {% endfor %}
+      {% if post.summary %}
+        <summary type="html"><![CDATA[{{ post.summary }}]]></summary>
+      {% elsif post.description %}
+        <summary type="html"><![CDATA[{{ post.description }}]]></summary>
+      {% elsif post.excerpt %}
+        <summary type="html"><![CDATA[{{ post.excerpt | strip_html }}]]></summary>
+      {% endif %}
+      {% if post.image %}
+        <media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="{{ post.image | absolute_url }}" />
+        <media:content medium="image" url="{{ post.image | absolute_url }}" xmlns:media="http://search.yahoo.com/mrss/" />
+      {% endif %}
+    </entry>
+  {% endfor %}
+</feed>
