@@ -29,7 +29,9 @@ layout: null
       {% endunless %}
       <id>{{ id_url }}</id>
       {% if post.content %}
-        <content type="html" xml:base="{{ post.url | absolute_url }}"><![CDATA[{{ post.content }}]]></content>
+        {% assign content_limit = 500 %}
+        {% assign truncated_content = post.content | strip_html | truncate: content_limit %}
+        <content type="html" xml:base="{{ post.url | absolute_url }}"><![CDATA[{{ truncated_content }}]]></content>
       {% endif %}
       <author>
         <name>{{ post.author | default: site.author }}</name>

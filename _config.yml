@@ -74,7 +74,7 @@ pagination:
 # Feed Configuration
 feed:
   path: feed.xml
-  posts_limit: 20
+  posts_limit: 40
   excerpt_separator: "<!-- more -->"
 
 # Exclude metadata and development time dependencies (like Grunt plugins)
