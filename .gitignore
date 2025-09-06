@@ -36,3 +36,6 @@ next.md
 .dockerignore
 
 moliere.love-Coverage-Drilldown-2025-08-21
+
+# other
+scan_links.sh

@@ -71,5 +71,11 @@ pagination:
   sort_field: 'date'
   sort_reverse: true
 
+# Feed Configuration
+feed:
+  path: feed.xml
+  posts_limit: 20
+  excerpt_separator: "<!-- more -->"
+
 # Exclude metadata and development time dependencies (like Grunt plugins)
-exclude: [README.markdown, package.json, grunt.js, Gruntfile.js, Gruntfile.coffee, node_modules, draft_]
+exclude: [README.markdown, package.json, grunt.js, Gruntfile.js, Gruntfile.coffee, node_modules, draft_, '*.sh']
