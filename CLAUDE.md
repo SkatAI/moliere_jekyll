@@ -14,8 +14,8 @@ This is a Jekyll-based website that presents Molière's classic plays in modern 
 
 ## Technical Stack
 - **Static Site Generator**: Jekyll (Ruby-based)
-- **Hosting**: DigitalOcean (automatic deployment on push to master)
-- **Containerization**: Docker & Docker Compose for local development
+- **Hosting**: DigitalOcean App Platform (Docker-based automatic deployment)
+- **Containerization**: Docker (both local development and production)
 - **Plugins**: 
   - jekyll-feed
   - jekyll-sitemap
@@ -41,7 +41,7 @@ moliere_jekyll/
 │   ├── images/            # Images organized by play
 │   ├── css/               # Stylesheets
 │   └── js/                # JavaScript files
-└── _site/                 # Generated site (gitignored)
+└── _site/                 # Generated site (committed to Git for deployment)
 ```
 
 ## Development Workflow
@@ -65,9 +65,13 @@ moliere_jekyll/
    ```
 
 ### Deployment
+The deployment process uses Docker containers both locally and in production:
+
 1. **Build for production**:
    ```bash
-   make jekyll_build_local
+   JEKYLL_ENV=production bundle exec jekyll build
+   # Or use the Makefile shortcut:
+   make jekyll_build_prod
    ```
 
 2. **Deploy**:
@@ -76,7 +80,14 @@ moliere_jekyll/
    git commit -m "Your commit message"
    git push origin master
    ```
-   DigitalOcean automatically detects pushes to master and deploys the site.
+
+3. **Automatic DigitalOcean Deployment**:
+   - DigitalOcean App Platform detects the push to master
+   - Uses the local `Dockerfile` to build a production container
+   - The Dockerfile copies the `_site` folder to an nginx container
+   - Automatically deploys the containerized site
+
+**Important**: The `_site` folder must be committed to Git (it's not gitignored) because DigitalOcean's build process relies on the pre-built Jekyll site.
 
 ## Content Structure
 
@@ -126,11 +137,11 @@ See `ADD_NEW_PLAY.md` for detailed instructions. Key steps:
 ## Commands Reference
 ```bash
 make help                 # Show available commands
-make jekyll_build_local   # Build for production
+make jekyll_build_prod    # Build for production (JEKYLL_ENV=production)
 make jekyll_build_watch   # Build and watch for changes
 make jekyll_serve_local   # Run Jekyll server locally
-make build               # Build Docker image
-make run                 # Run with Docker
+make build               # Build Docker image (for local nginx testing)
+make run                 # Run with Docker (serves _site via nginx)
 make clean               # Remove Docker image
 ```
 

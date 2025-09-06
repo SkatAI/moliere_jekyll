@@ -23,7 +23,7 @@ plugins:
 authors:
     moliere:
       name:           Molière
-      site:           https://moliere.love
+      site:           https://moliere.love/index.html
       avatar:         assets/images/le-medecin-malgre-lui/characters/moliere-circle.png
       bio:            "Molière, l'as du théâtre du XVIIe siècle!"
       email:          jean-baptiste@moliere.love
