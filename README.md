@@ -39,9 +39,40 @@ make jekyll_build_watch  # Watch for changes and rebuild
 3. **Automatic deployment**: DigitalOcean App Platform automatically:
    - Detects the push to master
    - Uses the `Dockerfile` to build a production container
-   - Copies the `_site` folder to nginx
-   - Deploys the site
+   - Copies the custom `nginx.conf` and `_site` folder to nginx
+   - Deploys the site with optimized performance and SEO settings
 
+## Architecture & SSL Configuration
+
+### Infrastructure Overview
+```
+User → Cloudflare (CDN/SSL) → DigitalOcean App Platform → nginx container (HTTP)
+```
+
+### SSL/HTTPS Handling
+- **HTTPS termination**: Handled by Cloudflare (upstream)
+- **HTTP to HTTPS redirect**: Automatic 301 redirect by Cloudflare
+- **nginx configuration**: Only listens on port 80 (receives HTTP from Cloudflare)
+- **SSL certificates**: Managed automatically by Cloudflare
+
+### Why nginx.conf Only Uses HTTP
+The nginx container receives HTTP traffic from Cloudflare, which has already:
+- Terminated SSL/TLS connections
+- Performed HTTPS redirects
+- Added security headers
+- Provided CDN caching
+
+### Verification
+Test the setup:
+```bash
+# Should return 301 redirect to HTTPS
+curl -I http://moliere.love
+
+# Should return 200 OK with Cloudflare headers
+curl -I https://moliere.love
+```
+
+This architecture provides optimal SEO performance with HTTPS, HTTP/2 support, and global CDN caching.
 
 ## URL Parameters for Testing
 

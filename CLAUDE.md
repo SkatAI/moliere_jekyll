@@ -84,8 +84,8 @@ The deployment process uses Docker containers both locally and in production:
 3. **Automatic DigitalOcean Deployment**:
    - DigitalOcean App Platform detects the push to master
    - Uses the local `Dockerfile` to build a production container
-   - The Dockerfile copies the `_site` folder to an nginx container
-   - Automatically deploys the containerized site
+   - The Dockerfile copies the custom `nginx.conf` and `_site` folder to an nginx container
+   - Automatically deploys the containerized site with optimized nginx configuration
 
 **Important**: The `_site` folder must be committed to Git (it's not gitignored) because DigitalOcean's build process relies on the pre-built Jekyll site.
 
