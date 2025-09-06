@@ -1,6 +1,7 @@
 ---
 title: "Contact"
 permalink: "/contact.html"
+description: "Contactez-nous"
 ---
 
 # CONTACT

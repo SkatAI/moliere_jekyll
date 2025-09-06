@@ -1,6 +1,7 @@
 ---
 title: "Conditions Générales d'Utilisation"
 permalink: "/cgu.html"
+description: "Conditions Générales d'Utilisation"
 ---
 
 # CONDITIONS GÉNÉRALES D'UTILISATION

@@ -1,6 +1,7 @@
 ---
-title: "Molière.love - App Mobile"
+title: "Molière.love - App store et google play"
 permalink: "/moliere_app_store.html"
+description: "Moliere.love est disponible sur l'App store et sur Google Play."
 ---
 
 ## 🎭 Molière.love

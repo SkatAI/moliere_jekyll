@@ -1,7 +1,7 @@
 # Site
 name: 'Moliere en français moderne'
-description: 'Les pièces de Molière en français moderne'
-tagline: 'en français moderne'
+description: "Les pièces de Molière en français d'aujourd'hui, textes originaux et traduction contemporaine côte à côte. Résumés, fiches des personnages et analyse."
+tagline: 'Pour enfin comprendre Molière!'
 logo: 'assets/images/logo.png'
 favicon: 'assets/images/favicon.ico'
 url: 'https://moliere.love'

@@ -1,6 +1,7 @@
 ---
 title: "Politique de confidentialité"
 permalink: "/confidentialite.html"
+description" : "Politique de confidentialité du site Moliere.love"
 ---
 
 # POLITIQUE DE CONFIDENTIALITÉ DU SITE:

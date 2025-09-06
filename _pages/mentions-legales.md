@@ -1,6 +1,7 @@
 ---
 title: "Mentions Légales"
 permalink: "/mentions-legales.html"
+description: "Mentions légales du site Moliere.love, les pieces de Moliere en francais moderne."
 ---
 
 # MENTIONS LÉGALES
