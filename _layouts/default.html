@@ -98,8 +98,11 @@
 
     {% include tracking-header.html %}
 
+    {% if site.compliance_mode == 'full' %}
+    <!-- Direct AdSense loading - only in full compliance mode -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990"
     crossorigin="anonymous"></script>
+    {% endif %}
 </head>
 
 <body class="{% if page.url == "/" %} homefirstpage {% endif %}">
@@ -265,6 +268,7 @@
             <div>
                 <a href="/cgu.html" title="conditions générales d'utilisation">CGU</a>
             </div>
+            {% if site.compliance_mode == 'full' %}
             <div>
                 <a id="footer-cookie-settings"
                    href="javascript:void(0)"
@@ -274,6 +278,7 @@
                     Paramètres des cookies
                 </a>
             </div>
+            {% endif %}
             <div style="display: flex; align-items: center; gap: 12px;">
                 <a href="https://apple.co/3Vd6TzW" target="_blank"
                    style="text-decoration: none; transition: transform 0.2s ease;"

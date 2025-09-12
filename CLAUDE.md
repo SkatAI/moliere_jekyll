@@ -129,6 +129,114 @@ See `ADD_NEW_PLAY.md` for detailed instructions. Key steps:
 - **Docker-based development**: Use Docker commands for consistency
 - **SEO is critical**: Always consider search optimization when making changes
 
+## Dual Compliance Mode System
+
+The website supports two compliance modes for testing the impact of GDPR requirements on analytics collection:
+
+### Compliance Modes
+
+#### Full Mode (Default - `compliance_mode: 'full'`)
+- **Complete GDPR compliance** with user consent banners
+- **Cookie consent required** before analytics loading
+- **AdSense enabled** (when user consents)
+- **Granular cookie controls** (Accept/Reject/Customize options)
+- **User choice persistence** with localStorage
+- **Settings modal** for preference management
+- **Footer settings link** for changing preferences
+
+#### Simple Mode (`compliance_mode: 'simple'`)
+- **Basic informational notice** about cookie usage
+- **No consent required** - analytics load automatically
+- **AdSense completely disabled** (no ad scripts loaded)
+- **Simple dismissible notice** with "Compris" button
+- **Analytics granted by default** for maximum data collection
+- **Minimal user friction** for comparison testing
+
+### Switching Between Modes
+
+**1. Edit Configuration** (Primary Method):
+```yaml
+# In _config.yml, change this line:
+compliance_mode: 'full'    # Full GDPR compliance
+# OR
+compliance_mode: 'simple'  # Simple mode for testing
+```
+
+**2. Rebuild Site**:
+```bash
+# For local testing:
+make jekyll_build_watch
+
+# For production deployment:
+make jekyll_build_prod
+```
+
+### Files Affected by Mode Switch
+
+**Core Implementation Files** (automatically switch based on config):
+- `_includes/tracking-header.html` - Analytics loading logic
+- `_includes/cookie-consent.html` - Cookie banner/notice display  
+- `_layouts/default.html` - AdSense script inclusion + footer links
+
+**Protected GDPR Code**:
+All GDPR compliance code is wrapped with protective comments:
+```html
+<!-- *** PROTECTED GDPR CODE - DO NOT DELETE *** -->
+[GDPR implementation code]
+<!-- *** END PROTECTED GDPR CODE *** -->
+```
+
+### Testing & Validation
+
+**Testing Simple Mode**:
+- Analytics should load immediately on page load
+- Simple dismissible notice should appear
+- No consent buttons should be visible  
+- No AdSense scripts should load
+- Google Analytics data collection should be automatic
+
+**Testing Full Mode**:
+- Cookie consent banner should appear
+- Analytics only load after user consent
+- All three consent options should work (Accept/Reject/Customize)
+- AdSense should load after consent (if enabled)
+- Settings modal should be functional
+- Footer settings link should appear after consent
+
+**Reset Testing**:
+Both modes support URL parameters for testing:
+- `?reset-cookies=true` - Clears consent/notice preferences
+- Useful for testing both modes from fresh state
+
+### Analytics Impact Testing
+
+**Purpose**: Compare analytics data collection between modes:
+
+1. **Baseline Period**: Run in simple mode for X days
+2. **Comparison Period**: Switch to full mode for X days  
+3. **Analysis**: Compare user numbers, session data, bounce rates
+4. **Decision**: Keep mode that best balances compliance and data quality
+
+### Important Notes
+
+⚠️ **Before Switching to Production**:
+- Test both modes locally first
+- Clear browser data when switching for testing
+- Verify analytics tracking in both modes
+- Check that ads are properly disabled in simple mode
+
+⚠️ **Code Protection**:
+- All GDPR code is preserved when in simple mode
+- Protected comments prevent accidental deletion
+- Easy to switch back to full compliance
+- No code rewriting required for mode switches
+
+⚠️ **Legal Considerations**:
+- Simple mode may not be GDPR compliant for EU traffic
+- Use only for temporary testing periods
+- Consider geographic analytics data when evaluating
+- Consult legal advice for compliance requirements
+
 ## Future Plans
 - Complete rewrite in React + TypeScript (planned but not immediate)
 - Modernization of the build process

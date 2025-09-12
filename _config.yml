@@ -7,6 +7,11 @@ favicon: 'assets/images/favicon.ico'
 url: 'https://moliere.love'
 # baseurl: 'https://moliere.love'
 email: 'jean-baptiste@moliere.love'
+
+# Compliance Mode Configuration
+# 'full' = Complete GDPR compliance with consent banners (default)
+# 'simple' = Simple analytics notice, no consent required, no ads
+compliance_mode: 'simple'
 locale: 'fr_FR'
 author: moliere
 include: ["_pages"]

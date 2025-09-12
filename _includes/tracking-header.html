@@ -1,88 +1,150 @@
-<!-- Google Ads and Analytics - GDPR Compliant Loading -->
-<script>
-  // Initialize gtag function early to prevent errors
-  window.dataLayer = window.dataLayer || [];
-  function gtag() {
-    dataLayer.push(arguments);
-  }
-
-  // Set default consent state for Google services (Consent Mode v2)
-  gtag("consent", "default", {
-    analytics_storage: "denied",
-    ad_storage: "denied",
-    ad_user_data: "denied",
-    ad_personalization: "denied",
-    functionality_storage: "denied",
-    personalization_storage: "denied",
-    security_storage: "granted",
-    wait_for_update: 2000,
-  });
-
-  // Function to load Google Analytics
-  function loadGoogleAnalytics() {
-    if (!window.analyticsLoaded) {
-      window.analyticsLoaded = true;
-
-      const gtagScript = document.createElement("script");
-      gtagScript.async = true;
-      gtagScript.src = "https://www.googletagmanager.com/gtag/js?id=G-1TWLXFT1YQ";
-      document.head.appendChild(gtagScript);
-
-      gtagScript.onload = function () {
-        gtag("js", new Date());
-        gtag("config", "G-1TWLXFT1YQ", {
-          anonymize_ip: true,
-        });
-      };
+<!-- Google Analytics - Dual Compliance Mode Support -->
+{% if site.compliance_mode == 'simple' %}
+  <!-- SIMPLE COMPLIANCE MODE: Direct analytics loading with basic notice -->
+  <!-- No consent required, ads disabled, immediate analytics loading -->
+  <script>
+    // Initialize gtag function early to prevent errors
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
     }
-  }
 
-  // Function to load Google Ads
-  function loadGoogleAds() {
-    if (!window.adsLoaded) {
-      window.adsLoaded = true;
-
-      const adsScript = document.createElement("script");
-      adsScript.async = true;
-      adsScript.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990";
-      adsScript.crossOrigin = "anonymous";
-      document.head.appendChild(adsScript);
-    }
-  }
-
-  // Function to update consent when user makes choice
-  function updateGoogleConsent(analyticsConsent) {
-    gtag("consent", "update", {
-      analytics_storage: analyticsConsent ? "granted" : "denied",
-      ad_storage: analyticsConsent ? "granted" : "denied",
-      ad_user_data: analyticsConsent ? "granted" : "denied",
-      ad_personalization: analyticsConsent ? "granted" : "denied",
-      functionality_storage: analyticsConsent ? "granted" : "denied",
-      personalization_storage: analyticsConsent ? "granted" : "denied",
+    // Simple mode: Grant analytics consent immediately
+    gtag("consent", "default", {
+      analytics_storage: "granted", 
+      ad_storage: "denied",  // No ads in simple mode
+      ad_user_data: "denied",
+      ad_personalization: "denied", 
+      functionality_storage: "granted",
+      personalization_storage: "denied",
+      security_storage: "granted"
     });
 
-    if (analyticsConsent) {
+    // Load Google Analytics immediately in simple mode
+    function loadGoogleAnalytics() {
+      if (!window.analyticsLoaded) {
+        window.analyticsLoaded = true;
+
+        const gtagScript = document.createElement("script");
+        gtagScript.async = true;
+        gtagScript.src = "https://www.googletagmanager.com/gtag/js?id=G-1TWLXFT1YQ";
+        
+        gtagScript.onload = function () {
+          gtag("js", new Date());
+          gtag("config", "G-1TWLXFT1YQ", {
+            anonymize_ip: true,
+          });
+        };
+        
+        document.head.appendChild(gtagScript);
+      }
+    }
+
+    // Auto-load analytics on page load in simple mode  
+    document.addEventListener("DOMContentLoaded", function () {
       loadGoogleAnalytics();
-      loadGoogleAds();
+    });
+  </script>
+{% else %}
+  <!-- FULL COMPLIANCE MODE: Complete GDPR implementation -->
+  <!-- *** PROTECTED GDPR CODE - DO NOT DELETE *** -->
+  <!-- User consent required, conditional loading, full compliance -->
+  <script>
+    // Initialize gtag function early to prevent errors
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
     }
-  }
 
-  // Check for existing consent on page load
-  document.addEventListener("DOMContentLoaded", function () {
-    // Check for Google CMP consent first, fallback to localStorage
-    if (typeof window.googlefc !== "undefined") {
-      // Google CMP is present - let it handle consent
-      return;
+    // Set default consent state for Google services (Consent Mode v2)
+    gtag("consent", "default", {
+      analytics_storage: "denied",
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+      functionality_storage: "denied",
+      personalization_storage: "denied",
+      security_storage: "granted",
+      wait_for_update: 2000,
+    });
+
+    // Function to load Google Analytics
+    function loadGoogleAnalytics() {
+      if (!window.analyticsLoaded) {
+        window.analyticsLoaded = true;
+
+        const gtagScript = document.createElement("script");
+        gtagScript.async = true;
+        gtagScript.src = "https://www.googletagmanager.com/gtag/js?id=G-1TWLXFT1YQ";
+        document.head.appendChild(gtagScript);
+
+        gtagScript.onload = function () {
+          gtag("js", new Date());
+          gtag("config", "G-1TWLXFT1YQ", {
+            anonymize_ip: true,
+          });
+        };
+      }
     }
 
-    // Fallback to localStorage consent
-    const consent = localStorage.getItem("cookie-consent");
-    if (consent) {
-      const settings = JSON.parse(consent);
-      updateGoogleConsent(settings.analytics);
-    }
-  });
+    // Function to load Google Ads (full compliance mode only)
+    function loadGoogleAds() {
+      if (!window.adsLoaded) {
+        window.adsLoaded = true;
 
-  // Make updateGoogleConsent available globally for cookie consent banner
-  window.updateGoogleConsent = updateGoogleConsent;
-</script>
+        const adsScript = document.createElement("script");
+        adsScript.async = true;
+        adsScript.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990";
+        adsScript.crossOrigin = "anonymous";
+        
+        // Add error handling for ad blocker or loading failures
+        adsScript.onerror = function() {
+          console.warn("AdSense script blocked or failed to load (ad blocker?)");
+        };
+        
+        adsScript.onload = function() {
+          console.log("AdSense script loaded successfully");
+        };
+        
+        document.head.appendChild(adsScript);
+      }
+    }
+
+    // Function to update consent when user makes choice
+    function updateGoogleConsent(analyticsConsent) {
+      gtag("consent", "update", {
+        analytics_storage: analyticsConsent ? "granted" : "denied",
+        ad_storage: analyticsConsent ? "granted" : "denied",
+        ad_user_data: analyticsConsent ? "granted" : "denied",
+        ad_personalization: analyticsConsent ? "granted" : "denied",
+        functionality_storage: analyticsConsent ? "granted" : "denied",
+        personalization_storage: analyticsConsent ? "granted" : "denied",
+      });
+
+      if (analyticsConsent) {
+        loadGoogleAnalytics();
+        loadGoogleAds();
+      }
+    }
+
+    // Check for existing consent on page load
+    document.addEventListener("DOMContentLoaded", function () {
+      // Check for Google CMP consent first, fallback to localStorage
+      if (typeof window.googlefc !== "undefined") {
+        // Google CMP is present - let it handle consent
+        return;
+      }
+
+      // Fallback to localStorage consent
+      const consent = localStorage.getItem("cookie-consent");
+      if (consent) {
+        const settings = JSON.parse(consent);
+        updateGoogleConsent(settings.analytics);
+      }
+    });
+
+    // Make updateGoogleConsent available globally for cookie consent banner
+    window.updateGoogleConsent = updateGoogleConsent;
+  </script>
+  <!-- *** END PROTECTED GDPR CODE *** -->
+{% endif %}

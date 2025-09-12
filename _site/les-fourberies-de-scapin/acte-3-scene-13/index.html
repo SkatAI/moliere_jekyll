@@ -117,98 +117,57 @@
 <!-- This prevents duplicate loading and ensures GDPR compliance -->
 
 
-    <!-- Google Ads and Analytics - GDPR Compliant Loading -->
-<script>
-  // Initialize gtag function early to prevent errors
-  window.dataLayer = window.dataLayer || [];
-  function gtag() {
-    dataLayer.push(arguments);
-  }
+    <!-- Google Analytics - Dual Compliance Mode Support -->
 
-  // Set default consent state for Google services (Consent Mode v2)
-  gtag("consent", "default", {
-    analytics_storage: "denied",
-    ad_storage: "denied",
-    ad_user_data: "denied",
-    ad_personalization: "denied",
-    functionality_storage: "denied",
-    personalization_storage: "denied",
-    security_storage: "granted",
-    wait_for_update: 2000,
-  });
-
-  // Function to load Google Analytics
-  function loadGoogleAnalytics() {
-    if (!window.analyticsLoaded) {
-      window.analyticsLoaded = true;
-
-      const gtagScript = document.createElement("script");
-      gtagScript.async = true;
-      gtagScript.src = "https://www.googletagmanager.com/gtag/js?id=G-1TWLXFT1YQ";
-      document.head.appendChild(gtagScript);
-
-      gtagScript.onload = function () {
-        gtag("js", new Date());
-        gtag("config", "G-1TWLXFT1YQ", {
-          anonymize_ip: true,
-        });
-      };
+  <!-- SIMPLE COMPLIANCE MODE: Direct analytics loading with basic notice -->
+  <!-- No consent required, ads disabled, immediate analytics loading -->
+  <script>
+    // Initialize gtag function early to prevent errors
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
     }
-  }
 
-  // Function to load Google Ads
-  function loadGoogleAds() {
-    if (!window.adsLoaded) {
-      window.adsLoaded = true;
-
-      const adsScript = document.createElement("script");
-      adsScript.async = true;
-      adsScript.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990";
-      adsScript.crossOrigin = "anonymous";
-      document.head.appendChild(adsScript);
-    }
-  }
-
-  // Function to update consent when user makes choice
-  function updateGoogleConsent(analyticsConsent) {
-    gtag("consent", "update", {
-      analytics_storage: analyticsConsent ? "granted" : "denied",
-      ad_storage: analyticsConsent ? "granted" : "denied",
-      ad_user_data: analyticsConsent ? "granted" : "denied",
-      ad_personalization: analyticsConsent ? "granted" : "denied",
-      functionality_storage: analyticsConsent ? "granted" : "denied",
-      personalization_storage: analyticsConsent ? "granted" : "denied",
+    // Simple mode: Grant analytics consent immediately
+    gtag("consent", "default", {
+      analytics_storage: "granted", 
+      ad_storage: "denied",  // No ads in simple mode
+      ad_user_data: "denied",
+      ad_personalization: "denied", 
+      functionality_storage: "granted",
+      personalization_storage: "denied",
+      security_storage: "granted"
     });
 
-    if (analyticsConsent) {
+    // Load Google Analytics immediately in simple mode
+    function loadGoogleAnalytics() {
+      if (!window.analyticsLoaded) {
+        window.analyticsLoaded = true;
+
+        const gtagScript = document.createElement("script");
+        gtagScript.async = true;
+        gtagScript.src = "https://www.googletagmanager.com/gtag/js?id=G-1TWLXFT1YQ";
+        
+        gtagScript.onload = function () {
+          gtag("js", new Date());
+          gtag("config", "G-1TWLXFT1YQ", {
+            anonymize_ip: true,
+          });
+        };
+        
+        document.head.appendChild(gtagScript);
+      }
+    }
+
+    // Auto-load analytics on page load in simple mode  
+    document.addEventListener("DOMContentLoaded", function () {
       loadGoogleAnalytics();
-      loadGoogleAds();
-    }
-  }
-
-  // Check for existing consent on page load
-  document.addEventListener("DOMContentLoaded", function () {
-    // Check for Google CMP consent first, fallback to localStorage
-    if (typeof window.googlefc !== "undefined") {
-      // Google CMP is present - let it handle consent
-      return;
-    }
-
-    // Fallback to localStorage consent
-    const consent = localStorage.getItem("cookie-consent");
-    if (consent) {
-      const settings = JSON.parse(consent);
-      updateGoogleConsent(settings.analytics);
-    }
-  });
-
-  // Make updateGoogleConsent available globally for cookie consent banner
-  window.updateGoogleConsent = updateGoogleConsent;
-</script>
+    });
+  </script>
 
 
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5373572566880990"
-    crossorigin="anonymous"></script>
+
+    
 </head>
 
 <body class="">
@@ -1078,15 +1037,7 @@
             <div>
                 <a href="/cgu.html" title="conditions générales d'utilisation">CGU</a>
             </div>
-            <div>
-                <a id="footer-cookie-settings"
-                   href="javascript:void(0)"
-                   onclick="showCookieSettings()"
-                   title="Gérer les préférences de cookies"
-                   style="display: none;">
-                    Paramètres des cookies
-                </a>
-            </div>
+            
             <div style="display: flex; align-items: center; gap: 12px;">
                 <a href="https://apple.co/3Vd6TzW" target="_blank"
                    style="text-decoration: none; transition: transform 0.2s ease;"
@@ -1114,426 +1065,127 @@
         </div>
     </footer>
     <!-- New GDPR-Compliant Cookie Consent Banner -->
-    <!-- GDPR-Compliant Cookie Consent Banner -->
-<div
-  id="cookie-consent-banner"
-  style="
-    display: none;
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    z-index: 9999;
-    background: white;
-    border-top: 2px solid #e9ecef;
-    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15);
-    padding: 20px 0;
-    animation: slideUp 0.3s ease-out;
-  "
->
-  <div class="container">
-    <div class="row align-items-center">
-      <div class="col-lg-8 col-md-7">
-        <div class="d-flex align-items-start">
-          <div style="margin-right: 15px; margin-top: 2px">🍪</div>
-          <div>
-            <h6 style="margin: 0 0 8px 0; font-weight: 600; color: #333">Cookies et confidentialité</h6>
-            <p style="margin: 0; font-size: 0.9rem; color: #666; line-height: 1.4">
-              Nous utilisons des cookies pour améliorer votre expérience sur Molière.love et analyser le trafic du site.
-              <a href="/confidentialite.html" target="_blank" style="color: #007bff; text-decoration: none"
-                >En savoir plus</a
-              >
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-4 col-md-5">
-        <div class="d-flex flex-column flex-md-row align-items-stretch" style="gap: 8px">
-          <button
-            id="accept-all-cookies"
-            style="
-              background: #28a745;
-              color: white;
-              border: none;
-              padding: 10px 16px;
-              border-radius: 6px;
-              font-weight: 500;
-              font-size: 0.9rem;
-              cursor: pointer;
-              transition: all 0.2s;
-              flex: 1;
-              white-space: nowrap;
-            "
-            onmouseover="this.style.background='#218838'"
-            onmouseout="this.style.background='#28a745'"
-          >
-            Accepter tout
-          </button>
-          <button
-            id="reject-all-cookies"
-            style="
-              background: transparent;
-              color: #6c757d;
-              border: 2px solid #dee2e6;
-              padding: 8px 16px;
-              border-radius: 6px;
-              font-weight: 500;
-              font-size: 0.9rem;
-              cursor: pointer;
-              transition: all 0.2s;
-              flex: 1;
-              white-space: nowrap;
-            "
-            onmouseover="this.style.borderColor='#adb5bd'; this.style.color='#495057'"
-            onmouseout="this.style.borderColor='#dee2e6'; this.style.color='#6c757d'"
-          >
-            Rejeter tout
-          </button>
-          <button
-            id="customize-cookies"
-            style="
-              background: transparent;
-              color: #007bff;
-              border: 2px solid #007bff;
-              padding: 8px 16px;
-              border-radius: 6px;
-              font-weight: 500;
-              font-size: 0.9rem;
-              cursor: pointer;
-              transition: all 0.2s;
-              flex: 1;
-              white-space: nowrap;
-            "
-            onmouseover="this.style.borderColor='#0056b3'; this.style.color='#0056b3'"
-            onmouseout="this.style.borderColor='#007bff'; this.style.color='#007bff'"
-          >
-            Personnaliser
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+    <!-- Cookie Notice - Dual Compliance Mode Support -->
 
-<!-- Cookie Settings Modal -->
-<div
-  id="cookie-settings-modal"
-  style="
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 10000;
-    background: rgba(0, 0, 0, 0.5);
-    animation: fadeIn 0.3s ease-out;
-  "
->
+  <!-- SIMPLE COMPLIANCE MODE: Basic informational notice -->
+  <!-- No consent required, analytics automatically enabled -->
   <div
+    id="simple-cookie-notice"
     style="
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      background: white;
-      border-radius: 12px;
-      padding: 30px;
-      max-width: 500px;
-      width: 90%;
-      max-height: 80vh;
-      overflow-y: auto;
-      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 9999;
+      background: #f8f9fa;
+      border-top: 2px solid #dee2e6;
+      box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+      padding: 15px 0;
+      animation: slideUp 0.3s ease-out;
     "
   >
-    <div style="display: flex; justify-content: between; align-items: center; margin-bottom: 20px">
-      <h5 style="margin: 0; color: #333">Paramètres des cookies</h5>
-      <button
-        id="close-settings"
-        style="
-          background: none;
-          border: none;
-          font-size: 24px;
-          cursor: pointer;
-          color: #6c757d;
-          padding: 0;
-          margin-left: auto;
-        "
-      >
-        &times;
-      </button>
-    </div>
-
-    <div style="margin-bottom: 20px">
-      <div style="border: 1px solid #e9ecef; border-radius: 8px; padding: 15px; margin-bottom: 15px">
-        <div style="display: flex; justify-content: between; align-items: center; margin-bottom: 8px">
-          <strong style="color: #333">Cookies essentiels</strong>
-          <span
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-10">
+          <div class="d-flex align-items-start">
+            <div style="margin-right: 12px; margin-top: 1px">📊</div>
+            <div>
+              <p style="margin: 0; font-size: 0.9rem; color: #666; line-height: 1.4">
+                <strong style="color: #333">Information cookies :</strong> 
+                Nous utilisons des cookies d'analyse pour comprendre l'utilisation du site et l'améliorer.
+                <a href="/confidentialite.html" target="_blank" style="color: #007bff; text-decoration: none">
+                  En savoir plus
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-2 text-right">
+          <button
+            id="dismiss-simple-notice"
             style="
-              background: #28a745;
+              background: #6c757d;
               color: white;
-              padding: 2px 8px;
-              border-radius: 12px;
-              font-size: 0.75rem;
-              font-weight: 500;
+              border: none;
+              padding: 8px 16px;
+              border-radius: 4px;
+              font-size: 0.85rem;
+              cursor: pointer;
+              transition: all 0.2s;
             "
-            >Obligatoire</span
+            onmouseover="this.style.background='#5a6268'"
+            onmouseout="this.style.background='#6c757d'"
           >
+            Compris
+          </button>
         </div>
-        <p style="margin: 0; font-size: 0.85rem; color: #666">
-          Nécessaires au fonctionnement du site (navigation, sécurité, préférences).
-        </p>
       </div>
-
-      <div style="border: 1px solid #e9ecef; border-radius: 8px; padding: 15px">
-        <div style="display: flex; justify-content: between; align-items: center; margin-bottom: 8px">
-          <strong style="color: #333">Cookies d'analyse</strong>
-          <label style="position: relative; display: inline-block; width: 50px; height: 24px">
-            <input type="checkbox" id="analytics-toggle" style="opacity: 0; width: 0; height: 0" />
-            <span
-              style="
-                position: absolute;
-                cursor: pointer;
-                top: 0;
-                left: 0;
-                right: 0;
-                bottom: 0;
-                background-color: #ccc;
-                transition: 0.2s;
-                border-radius: 24px;
-              "
-            ></span>
-            <span
-              style="
-                position: absolute;
-                content: &quot;&quot;;
-                height: 18px;
-                width: 18px;
-                left: 3px;
-                bottom: 3px;
-                background-color: white;
-                transition: 0.2s;
-                border-radius: 50%;
-              "
-            ></span>
-          </label>
-        </div>
-        <p style="margin: 0; font-size: 0.85rem; color: #666">
-          Nous aident à comprendre comment vous utilisez notre site pour l'améliorer.
-        </p>
-      </div>
-    </div>
-
-    <div style="display: flex; gap: 10px">
-      <button
-        id="save-settings"
-        style="
-          background: #007bff;
-          color: white;
-          border: none;
-          padding: 10px 20px;
-          border-radius: 6px;
-          font-weight: 500;
-          cursor: pointer;
-          transition: all 0.2s;
-          flex: 1;
-        "
-        onmouseover="this.style.background='#0056b3'"
-        onmouseout="this.style.background='#007bff'"
-      >
-        Sauvegarder
-      </button>
-      <button
-        id="cancel-settings"
-        style="
-          background: transparent;
-          color: #6c757d;
-          border: 2px solid #dee2e6;
-          padding: 8px 20px;
-          border-radius: 6px;
-          font-weight: 500;
-          cursor: pointer;
-          transition: all 0.2s;
-        "
-        onmouseover="this.style.borderColor='#adb5bd'; this.style.color='#495057'"
-        onmouseout="this.style.borderColor='#dee2e6'; this.style.color='#6c757d'"
-      >
-        Annuler
-      </button>
     </div>
   </div>
-</div>
 
-<!-- Cookie Settings Link (shown after consent) - now moved to footer -->
-
-<style>
-  @keyframes slideUp {
-    from {
-      transform: translateY(100%);
+  <style>
+    @keyframes slideUp {
+      from {
+        transform: translateY(100%);
+      }
+      to {
+        transform: translateY(0);
+      }
     }
-    to {
-      transform: translateY(0);
-    }
-  }
+  </style>
 
-  @keyframes fadeIn {
-    from {
-      opacity: 0;
-    }
-    to {
-      opacity: 1;
-    }
-  }
+  <script>
+    // Simple mode: Show notice once and allow dismissal
+    function initializeSimpleNotice() {
+      console.log("Initializing simple notice...");
+      
+      // Check URL parameters for reset
+      const urlParams = new URLSearchParams(window.location.search);
+      const resetCookies = urlParams.get("reset-cookies") === "true";
+      
+      if (resetCookies) {
+        localStorage.removeItem("simple-notice-dismissed");
+      }
 
-  /* Toggle switch styling */
-  #analytics-toggle:checked + span {
-    background-color: #007bff;
-  }
-
-  #analytics-toggle:checked + span + span {
-    transform: translateX(26px);
-  }
-</style>
-
-<script>
-  // Cookie consent management
-  function getCookieConsent() {
-    return localStorage.getItem("cookie-consent");
-  }
-
-  function setCookieConsent(consent) {
-    localStorage.setItem("cookie-consent", JSON.stringify(consent));
-  }
-
-  function showCookieBanner() {
-    document.getElementById("cookie-consent-banner").style.display = "block";
-  }
-
-  function hideCookieBanner() {
-    document.getElementById("cookie-consent-banner").style.display = "none";
-  }
-
-  function showCookieSettings() {
-    // Load current settings
-    const consent = getCookieConsent();
-    if (consent) {
-      const settings = JSON.parse(consent);
-      document.getElementById("analytics-toggle").checked = settings.analytics;
-    }
-    document.getElementById("cookie-settings-modal").style.display = "block";
-  }
-
-  function hideCookieSettings() {
-    document.getElementById("cookie-settings-modal").style.display = "none";
-  }
-
-  function showCookieSettingsLink() {
-    const footerLink = document.getElementById("footer-cookie-settings");
-    if (footerLink) {
-      footerLink.style.display = "inline";
-    }
-  }
-
-  function acceptAllCookies() {
-    const consent = {
-      essential: true,
-      analytics: true,
-      timestamp: Date.now(),
-    };
-    setCookieConsent(consent);
-    hideCookieBanner();
-    showCookieSettingsLink();
-    enableAnalytics();
-  }
-
-  function rejectAllCookies() {
-    const consent = {
-      essential: true,
-      analytics: false,
-      timestamp: Date.now(),
-    };
-    setCookieConsent(consent);
-    hideCookieBanner();
-    showCookieSettingsLink();
-    disableAnalytics();
-  }
-
-  function saveCustomSettings() {
-    const analyticsEnabled = document.getElementById("analytics-toggle").checked;
-    const consent = {
-      essential: true,
-      analytics: analyticsEnabled,
-      timestamp: Date.now(),
-    };
-    setCookieConsent(consent);
-    hideCookieSettings();
-    hideCookieBanner();
-    showCookieSettingsLink();
-
-    if (analyticsEnabled) {
-      enableAnalytics();
-    } else {
-      disableAnalytics();
-    }
-  }
-
-  function enableAnalytics() {
-    // Enable Google Analytics and Ads tracking with proper consent
-    console.log("Analytics cookies enabled");
-    if (typeof window.updateGoogleConsent === "function") {
-      window.updateGoogleConsent(true);
-    }
-  }
-
-  function disableAnalytics() {
-    // Disable Google Analytics and Ads tracking with proper consent
-    console.log("Analytics cookies disabled");
-    if (typeof window.updateGoogleConsent === "function") {
-      window.updateGoogleConsent(false);
-    }
-  }
-
-  // Event listeners
-  document.addEventListener("DOMContentLoaded", function () {
-    // Check URL parameters
-    const urlParams = new URLSearchParams(window.location.search);
-    const resetCookies = urlParams.get("reset-cookies") === "true";
-
-    if (resetCookies) {
-      localStorage.removeItem("cookie-consent");
-      showCookieBanner();
-      return;
-    }
-
-    // Check existing consent
-    const existingConsent = getCookieConsent();
-    if (!existingConsent) {
-      showCookieBanner();
-    } else {
-      showCookieSettingsLink();
-      const settings = JSON.parse(existingConsent);
-      if (settings.analytics) {
-        enableAnalytics();
+      // Show notice if not previously dismissed
+      const noticeDismissed = localStorage.getItem("simple-notice-dismissed");
+      const noticeElement = document.getElementById("simple-cookie-notice");
+      
+      if (noticeElement) {
+        if (resetCookies || !noticeDismissed) {
+          console.log("Showing simple notice");
+          noticeElement.style.display = "block";
+        }
+        
+        // Setup dismiss button handler
+        const dismissButton = document.getElementById("dismiss-simple-notice");
+        if (dismissButton) {
+          console.log("Setting up dismiss button listener");
+          dismissButton.onclick = function() {
+            console.log("Dismiss button clicked - hiding notice");
+            noticeElement.style.display = "none";
+            localStorage.setItem("simple-notice-dismissed", Date.now().toString());
+            console.log("Simple notice dismissed and saved to localStorage");
+          };
+        } else {
+          console.error("Dismiss button not found");
+        }
+      } else {
+        console.error("Simple notice element not found");
       }
     }
 
-    // Button event listeners
-    document.getElementById("accept-all-cookies").addEventListener("click", acceptAllCookies);
-    document.getElementById("reject-all-cookies").addEventListener("click", rejectAllCookies);
-    document.getElementById("customize-cookies").addEventListener("click", showCookieSettings);
+    // Try to initialize immediately if DOM is ready, otherwise wait
+    if (document.readyState === 'loading') {
+      document.addEventListener("DOMContentLoaded", initializeSimpleNotice);
+    } else {
+      // DOM is already ready
+      initializeSimpleNotice();
+    }
+  </script>
 
-    document.getElementById("save-settings").addEventListener("click", saveCustomSettings);
-    document.getElementById("cancel-settings").addEventListener("click", hideCookieSettings);
-    document.getElementById("close-settings").addEventListener("click", hideCookieSettings);
 
-    // Close modal when clicking outside
-    document.getElementById("cookie-settings-modal").addEventListener("click", function (e) {
-      if (e.target === this) {
-        hideCookieSettings();
-      }
-    });
-  });
-</script>
 
 
 </body>

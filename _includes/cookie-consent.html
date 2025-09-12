@@ -1,4 +1,126 @@
-<!-- GDPR-Compliant Cookie Consent Banner -->
+<!-- Cookie Notice - Dual Compliance Mode Support -->
+{% if site.compliance_mode == 'simple' %}
+  <!-- SIMPLE COMPLIANCE MODE: Basic informational notice -->
+  <!-- No consent required, analytics automatically enabled -->
+  <div
+    id="simple-cookie-notice"
+    style="
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 9999;
+      background: #f8f9fa;
+      border-top: 2px solid #dee2e6;
+      box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+      padding: 15px 0;
+      animation: slideUp 0.3s ease-out;
+    "
+  >
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-10">
+          <div class="d-flex align-items-start">
+            <div style="margin-right: 12px; margin-top: 1px">📊</div>
+            <div>
+              <p style="margin: 0; font-size: 0.9rem; color: #666; line-height: 1.4">
+                <strong style="color: #333">Information cookies :</strong> 
+                Nous utilisons des cookies d'analyse pour comprendre l'utilisation du site et l'améliorer.
+                <a href="/confidentialite.html" target="_blank" style="color: #007bff; text-decoration: none">
+                  En savoir plus
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-2 text-right">
+          <button
+            id="dismiss-simple-notice"
+            style="
+              background: #6c757d;
+              color: white;
+              border: none;
+              padding: 8px 16px;
+              border-radius: 4px;
+              font-size: 0.85rem;
+              cursor: pointer;
+              transition: all 0.2s;
+            "
+            onmouseover="this.style.background='#5a6268'"
+            onmouseout="this.style.background='#6c757d'"
+          >
+            Compris
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <style>
+    @keyframes slideUp {
+      from {
+        transform: translateY(100%);
+      }
+      to {
+        transform: translateY(0);
+      }
+    }
+  </style>
+
+  <script>
+    // Simple mode: Show notice once and allow dismissal
+    function initializeSimpleNotice() {
+      console.log("Initializing simple notice...");
+      
+      // Check URL parameters for reset
+      const urlParams = new URLSearchParams(window.location.search);
+      const resetCookies = urlParams.get("reset-cookies") === "true";
+      
+      if (resetCookies) {
+        localStorage.removeItem("simple-notice-dismissed");
+      }
+
+      // Show notice if not previously dismissed
+      const noticeDismissed = localStorage.getItem("simple-notice-dismissed");
+      const noticeElement = document.getElementById("simple-cookie-notice");
+      
+      if (noticeElement) {
+        if (resetCookies || !noticeDismissed) {
+          console.log("Showing simple notice");
+          noticeElement.style.display = "block";
+        }
+        
+        // Setup dismiss button handler
+        const dismissButton = document.getElementById("dismiss-simple-notice");
+        if (dismissButton) {
+          console.log("Setting up dismiss button listener");
+          dismissButton.onclick = function() {
+            console.log("Dismiss button clicked - hiding notice");
+            noticeElement.style.display = "none";
+            localStorage.setItem("simple-notice-dismissed", Date.now().toString());
+            console.log("Simple notice dismissed and saved to localStorage");
+          };
+        } else {
+          console.error("Dismiss button not found");
+        }
+      } else {
+        console.error("Simple notice element not found");
+      }
+    }
+
+    // Try to initialize immediately if DOM is ready, otherwise wait
+    if (document.readyState === 'loading') {
+      document.addEventListener("DOMContentLoaded", initializeSimpleNotice);
+    } else {
+      // DOM is already ready
+      initializeSimpleNotice();
+    }
+  </script>
+
+{% else %}
+  <!-- FULL COMPLIANCE MODE: Complete GDPR implementation -->
+  <!-- *** PROTECTED GDPR CODE - DO NOT DELETE *** -->
 <div
   id="cookie-consent-banner"
   style="
@@ -377,44 +499,180 @@
     }
   }
 
-  // Event listeners
-  document.addEventListener("DOMContentLoaded", function () {
-    // Check URL parameters
-    const urlParams = new URLSearchParams(window.location.search);
-    const resetCookies = urlParams.get("reset-cookies") === "true";
+  // Event listeners with improved error handling
+  function initializeFullCompliance() {
+    console.log("Initializing full compliance mode...");
+    
+    try {
+      // Check URL parameters
+      const urlParams = new URLSearchParams(window.location.search);
+      const resetCookies = urlParams.get("reset-cookies") === "true";
 
-    if (resetCookies) {
-      localStorage.removeItem("cookie-consent");
-      showCookieBanner();
-      return;
-    }
-
-    // Check existing consent
-    const existingConsent = getCookieConsent();
-    if (!existingConsent) {
-      showCookieBanner();
-    } else {
-      showCookieSettingsLink();
-      const settings = JSON.parse(existingConsent);
-      if (settings.analytics) {
-        enableAnalytics();
+      if (resetCookies) {
+        console.log("Resetting cookies per URL parameter");
+        localStorage.removeItem("cookie-consent");
+        showCookieBanner();
+        return;
       }
+
+      // Check existing consent
+      const existingConsent = getCookieConsent();
+      if (!existingConsent) {
+        console.log("No existing consent - showing banner");
+        showCookieBanner();
+      } else {
+        console.log("Existing consent found:", existingConsent);
+        showCookieSettingsLink();
+        try {
+          const settings = JSON.parse(existingConsent);
+          if (settings.analytics) {
+            enableAnalytics();
+          }
+        } catch (parseError) {
+          console.error("Error parsing existing consent:", parseError);
+          // Clear invalid consent and show banner
+          localStorage.removeItem("cookie-consent");
+          showCookieBanner();
+        }
+      }
+
+      // Wait a bit for DOM to be fully ready, then setup buttons
+      setTimeout(() => {
+        setupButtonHandlers();
+      }, 100);
+      
+    } catch (error) {
+      console.error("Error initializing full compliance:", error);
+    }
+  }
+  
+  function setupButtonHandlers() {
+    console.log("Setting up button handlers...");
+    
+    // Button event listeners with error checking
+    const acceptButton = document.getElementById("accept-all-cookies");
+    const rejectButton = document.getElementById("reject-all-cookies");
+    const customizeButton = document.getElementById("customize-cookies");
+    const saveButton = document.getElementById("save-settings");
+    const cancelButton = document.getElementById("cancel-settings");
+    const closeButton = document.getElementById("close-settings");
+    const modal = document.getElementById("cookie-settings-modal");
+
+    if (acceptButton) {
+      console.log("Setting up accept button - element found:", !!acceptButton);
+      acceptButton.onclick = function(e) {
+        e.preventDefault();
+        console.log("Accept all cookies clicked");
+        try {
+          acceptAllCookies();
+        } catch (error) {
+          console.error("Error accepting cookies:", error);
+        }
+      };
+    } else {
+      console.error("Accept button not found in DOM");
     }
 
-    // Button event listeners
-    document.getElementById("accept-all-cookies").addEventListener("click", acceptAllCookies);
-    document.getElementById("reject-all-cookies").addEventListener("click", rejectAllCookies);
-    document.getElementById("customize-cookies").addEventListener("click", showCookieSettings);
+    if (rejectButton) {
+      console.log("Setting up reject button - element found:", !!rejectButton);
+      rejectButton.onclick = function(e) {
+        e.preventDefault();
+        console.log("Reject all cookies clicked");
+        try {
+          rejectAllCookies();
+        } catch (error) {
+          console.error("Error rejecting cookies:", error);
+        }
+      };
+    } else {
+      console.error("Reject button not found in DOM");
+    }
 
-    document.getElementById("save-settings").addEventListener("click", saveCustomSettings);
-    document.getElementById("cancel-settings").addEventListener("click", hideCookieSettings);
-    document.getElementById("close-settings").addEventListener("click", hideCookieSettings);
+    if (customizeButton) {
+      console.log("Setting up customize button - element found:", !!customizeButton);
+      customizeButton.onclick = function(e) {
+        e.preventDefault();
+        console.log("Customize cookies clicked");
+        try {
+          showCookieSettings();
+        } catch (error) {
+          console.error("Error showing settings:", error);
+        }
+      };
+    } else {
+      console.error("Customize button not found in DOM");
+    }
+
+    if (saveButton) {
+      console.log("Setting up save button - element found:", !!saveButton);
+      saveButton.onclick = function(e) {
+        e.preventDefault();
+        console.log("Save settings clicked");
+        try {
+          saveCustomSettings();
+        } catch (error) {
+          console.error("Error saving settings:", error);
+        }
+      };
+    } else {
+      console.error("Save button not found in DOM");
+    }
+
+    if (cancelButton) {
+      console.log("Setting up cancel button - element found:", !!cancelButton);
+      cancelButton.onclick = function(e) {
+        e.preventDefault();
+        console.log("Cancel settings clicked");
+        try {
+          hideCookieSettings();
+        } catch (error) {
+          console.error("Error hiding settings:", error);
+        }
+      };
+    } else {
+      console.error("Cancel button not found in DOM");
+    }
+
+    if (closeButton) {
+      console.log("Setting up close button - element found:", !!closeButton);
+      closeButton.onclick = function(e) {
+        e.preventDefault();
+        console.log("Close settings clicked");
+        try {
+          hideCookieSettings();
+        } catch (error) {
+          console.error("Error closing settings:", error);
+        }
+      };
+    } else {
+      console.error("Close button not found in DOM");
+    }
 
     // Close modal when clicking outside
-    document.getElementById("cookie-settings-modal").addEventListener("click", function (e) {
-      if (e.target === this) {
-        hideCookieSettings();
-      }
-    });
-  });
+    if (modal) {
+      console.log("Setting up modal backdrop handler - element found:", !!modal);
+      modal.onclick = function(e) {
+        if (e.target === this) {
+          console.log("Modal backdrop clicked");
+          try {
+            hideCookieSettings();
+          } catch (error) {
+            console.error("Error closing modal:", error);
+          }
+        }
+      };
+    } else {
+      console.error("Modal not found in DOM");
+    }
+  }
+
+  // Try to initialize immediately if DOM is ready, otherwise wait
+  if (document.readyState === 'loading') {
+    document.addEventListener("DOMContentLoaded", initializeFullCompliance);
+  } else {
+    // DOM is already ready
+    initializeFullCompliance();
+  }
 </script>
+  <!-- *** END PROTECTED GDPR CODE *** -->
+{% endif %}
