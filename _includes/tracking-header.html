@@ -40,6 +40,11 @@
       }
     }
 
+    // Ensure no ad functions exist in simple mode
+    window.loadGoogleAds = function() {
+      // Silently block ad loading in simple mode
+    };
+    
     // Auto-load analytics on page load in simple mode  
     document.addEventListener("DOMContentLoaded", function () {
       loadGoogleAnalytics();
@@ -100,10 +105,6 @@
         // Add error handling for ad blocker or loading failures
         adsScript.onerror = function() {
           console.warn("AdSense script blocked or failed to load (ad blocker?)");
-        };
-        
-        adsScript.onload = function() {
-          console.log("AdSense script loaded successfully");
         };
         
         document.head.appendChild(adsScript);

@@ -161,6 +161,11 @@
       }
     }
 
+    // Ensure no ad functions exist in simple mode
+    window.loadGoogleAds = function() {
+      // Silently block ad loading in simple mode
+    };
+    
     // Auto-load analytics on page load in simple mode  
     document.addEventListener("DOMContentLoaded", function () {
       loadGoogleAnalytics();
@@ -1878,8 +1883,6 @@ Son cœur prend feu dès ce moment, il ne sauroit plus vivre, qu’il n’aille 
   <script>
     // Simple mode: Show notice once and allow dismissal
     function initializeSimpleNotice() {
-      console.log("Initializing simple notice...");
-      
       // Check URL parameters for reset
       const urlParams = new URLSearchParams(window.location.search);
       const resetCookies = urlParams.get("reset-cookies") === "true";
@@ -1894,25 +1897,17 @@ Son cœur prend feu dès ce moment, il ne sauroit plus vivre, qu’il n’aille 
       
       if (noticeElement) {
         if (resetCookies || !noticeDismissed) {
-          console.log("Showing simple notice");
           noticeElement.style.display = "block";
         }
         
         // Setup dismiss button handler
         const dismissButton = document.getElementById("dismiss-simple-notice");
         if (dismissButton) {
-          console.log("Setting up dismiss button listener");
           dismissButton.onclick = function() {
-            console.log("Dismiss button clicked - hiding notice");
             noticeElement.style.display = "none";
             localStorage.setItem("simple-notice-dismissed", Date.now().toString());
-            console.log("Simple notice dismissed and saved to localStorage");
           };
-        } else {
-          console.error("Dismiss button not found");
         }
-      } else {
-        console.error("Simple notice element not found");
       }
     }
 
